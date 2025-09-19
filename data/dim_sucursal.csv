@@ -1,0 +1,9 @@
+Sucursal_key,CodigoSucursal,NombreSucursal,Direccion,Ciudad,Departamento,Region,Metros2,FechaApertura,TipoFormato,NumEmpleados,Activa
+1,A1-CAL-01,A1 Cali Centro 1,"Calle 133 # 90-4 Este, Apartamento 5, 151819, El Espino, Boyacá",Cali,Valle,Suroccidente,666,2022-01-21,Express,17,True
+2,A1-CAL-02,A1 Cali Norte,"Cr. 21 # 6-55, Oficina 490, 976542, Yavaraté, Vaupés",Cali,Valle,Suroccidente,405,2022-12-08,Compacto,23,True
+3,A1-CAL-03,A1 Cali Sur,"Cr. 23C # 6-37 Sur, 709310, Galeras, Sucre",Cali,Valle,Suroccidente,1067,2022-11-14,Express,17,True
+4,A1-BOG-01,A1 Bogotá Centro 1,"Cl. 40 # 6Z-7 Sur, Torre 5 apartamento 2, 527648, Cuaspud Carlosama, Nariño",Bogotá,Cundinamarca,Centro,1119,2022-03-25,Express,23,True
+5,A1-BOG-02,A1 Bogotá Norte,"Carrera 79 # 9-82, 082388, Piojó, Atlántico",Bogotá,Cundinamarca,Centro,483,2022-01-13,Tradicional,20,True
+6,A1-MED-01,A1 Medellín Centro 1,"Tr. 91 Sur # 55-71, Apto. 39, 056697, San Pedro de Urabá, Antioquia",Medellín,Antioquia,Antioquia,721,2023-02-05,Tradicional,17,True
+7,A1-CAR-01,A1 Cartagena Centro 1,"Calle 18 # 17-2 Sur, 688932, Vetas, Santander",Cartagena,Bolívar,Caribe,463,2022-05-17,Tradicional,13,True
+8,A1-PAL-01,A1 Palmira Centro 1,"Transversal 94F # 9N-43 Este, 411822, Rivera, Huila",Palmira,Valle,Suroccidente,1193,2022-07-15,Express,25,True

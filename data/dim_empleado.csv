@@ -1,0 +1,121 @@
+Empleado_key,CodigoEmpleado,Nombre,Apellido,Cargo,FechaIngreso,TipoContrato,Telefono,Email,Sucursal_key,SalarioBase,Activo
+1,EMP-0001,Milena,Vega,Cajero,2022-07-08,Término Indefinido,(+57) 323 519 88 38,fernanda.soto1@a1.com,1,1300000,True
+2,EMP-0002,Germán,Prieto,Auxiliar,2020-08-12,Término Indefinido,+573290692482,carmen.ramírez2@a1.com,2,1200000,True
+3,EMP-0003,María,Valderrama,Cajero,2020-07-31,Término Fijo,153 86 48,maría.molina3@a1.com,3,1300000,True
+4,EMP-0004,María,Camargo,Cajero,2020-11-25,Término Fijo,(+57) 321 340 18 24,mario.medina4@a1.com,4,1300000,True
+5,EMP-0005,Juan,Herrera,Cajero,2022-07-25,Prestación Servicios,57 328 471 10 25,felipe.ojeda5@a1.com,5,1300000,True
+6,EMP-0006,Sara,Pérez,Cajero,2021-01-29,Término Fijo,(+57) 304 003 31 10,paula.sánchez6@a1.com,6,1300000,True
+7,EMP-0007,Stella,Cabrera,Gerente,2020-07-08,Término Fijo,+57 318 714 39 84,julio.garcía7@a1.com,7,4000000,True
+8,EMP-0008,Edwin,Ojeda,Cajero,2020-12-04,Prestación Servicios,(+57) 313 727 15 48,adriana.arias8@a1.com,8,1300000,True
+9,EMP-0009,Jorge,Guzmán,Almacenista,2022-08-07,Prestación Servicios,305 691 96 37,johana.gutiérrez9@a1.com,1,1400000,True
+10,EMP-0010,Luisa,Luna,Cajero,2020-05-05,Término Indefinido,+57 328 498 43 28,freddy.quiroz10@a1.com,2,1300000,True
+11,EMP-0011,Javier,Salamanca,Auxiliar,2020-08-28,Término Fijo,(+57) 309 726 85 27,david.medina11@a1.com,3,1200000,True
+12,EMP-0012,Laura,Gómez,Auxiliar,2020-06-30,Término Indefinido,3265008496,lizeth.rentería12@a1.com,4,1200000,True
+13,EMP-0013,Luz,Ortiz,Almacenista,2021-09-07,Término Indefinido,57 313 623 87 07,ernesto.bedoya13@a1.com,5,1400000,True
+14,EMP-0014,Luis,González,Cajero,2021-09-23,Prestación Servicios,3279955530,alex.castellanos14@a1.com,6,1300000,True
+15,EMP-0015,Alberto,Moreno,Cajero,2021-04-23,Término Fijo,6016407728,elvira.gonzález15@a1.com,7,1300000,True
+16,EMP-0016,Alberto,Moreno,Supervisor,2022-01-19,Prestación Servicios,309 555 69 64,samuel.rojas16@a1.com,8,2500000,True
+17,EMP-0017,Antonio,Bravo,Supervisor,2021-11-30,Prestación Servicios,318 483 00 40,ángela.martínez17@a1.com,1,2500000,True
+18,EMP-0018,Brayan,Castañeda,Auxiliar,2021-12-28,Término Indefinido,+57 318 818 51 87,martha.moreno18@a1.com,2,1200000,True
+19,EMP-0019,Augusto,Rubio,Cajero,2022-01-16,Prestación Servicios,+57 302 736 28 22,zulma.gómez19@a1.com,3,1300000,True
+20,EMP-0020,Carlos,Acosta,Cajero,2020-06-26,Término Indefinido,(+57)3018615529,raquel.moreno20@a1.com,4,1300000,True
+21,EMP-0021,Cecilia,Quintero,Supervisor,2020-11-22,Prestación Servicios,(+57)3212189127,felipe.díaz21@a1.com,5,2500000,True
+22,EMP-0022,Alejandro,Mena,Auxiliar,2021-07-18,Término Indefinido,329 06 21,josé.blanco22@a1.com,6,1200000,True
+23,EMP-0023,María,Galindo,Auxiliar,2022-01-15,Término Indefinido,3049678186,alejandra.ramírez23@a1.com,7,1200000,True
+24,EMP-0024,Marcela,Oviedo,Cajero,2022-03-23,Término Fijo,+576037674883,ana.pacheco24@a1.com,8,1300000,True
+25,EMP-0025,Oswaldo,Quintero,Cajero,2020-04-21,Prestación Servicios,989 19 73,helena.salcedo25@a1.com,1,1300000,True
+26,EMP-0026,Octavio,Moreno,Almacenista,2022-05-13,Término Indefinido,(+57) 313 765 62 33,maría.hurtado26@a1.com,2,1400000,True
+27,EMP-0027,Lina,Palacio,Supervisor,2021-07-10,Término Fijo,5044944,germán.galvis27@a1.com,3,2500000,True
+28,EMP-0028,Carmen,Álvarez,Cajero,2020-12-16,Prestación Servicios,573093696816,janneth.ortiz28@a1.com,4,1300000,True
+29,EMP-0029,Cristian,Henao,Almacenista,2020-11-05,Término Fijo,+573217813834,leonor.ruiz29@a1.com,5,1400000,True
+30,EMP-0030,Eugenia,Castro,Auxiliar,2020-04-24,Término Fijo,3075863435,anderson.navarro30@a1.com,6,1200000,True
+31,EMP-0031,Luis,Ordóñez,Cajero,2021-12-31,Término Indefinido,(+57) 318 662 33 35,cecilia.valencia31@a1.com,7,1300000,True
+32,EMP-0032,Mauricio,Correa,Cajero,2022-08-25,Prestación Servicios,603 582 19 97,alberto.gómez32@a1.com,8,1300000,True
+33,EMP-0033,David,Jaramillo,Supervisor,2020-08-30,Término Fijo,6051280867,marco.gonzález33@a1.com,1,2500000,True
+34,EMP-0034,Adolfo,Valencia,Cajero,2022-07-14,Término Fijo,3122447548,antonio.pérez34@a1.com,2,1300000,True
+35,EMP-0035,Leandro,Castro,Auxiliar,2020-08-31,Término Fijo,3274004241,angie.orozco35@a1.com,3,1200000,True
+36,EMP-0036,Javier,Cruz,Supervisor,2020-06-11,Término Indefinido,+576043241156,césar.rodríguez36@a1.com,4,2500000,True
+37,EMP-0037,Judith,Rodríguez,Cajero,2021-02-02,Prestación Servicios,+576043471567,josé.benavides37@a1.com,5,1300000,True
+38,EMP-0038,Carlos,Hoyos,Almacenista,2021-09-18,Término Indefinido,+57 605 786 84 39,fernando.franco38@a1.com,6,1400000,True
+39,EMP-0039,Sebastián,Buitrago,Cajero,2022-07-06,Término Fijo,01 8002 919 439,natalia.galeano39@a1.com,7,1300000,True
+40,EMP-0040,Janeth,Mora,Auxiliar,2021-01-17,Prestación Servicios,57 318 972 50 30,josé.gómez40@a1.com,8,1200000,True
+41,EMP-0041,Pedro,Ochoa,Auxiliar,2020-08-01,Prestación Servicios,(+57) 301 410 47 96,paola.gómez41@a1.com,1,1200000,True
+42,EMP-0042,Marcela,Rojas,Auxiliar,2021-04-28,Prestación Servicios,(+57)3241544852,maría.castillo42@a1.com,2,1200000,True
+43,EMP-0043,Eugenia,Gómez,Auxiliar,2021-01-26,Prestación Servicios,3010892495,maría.erazo43@a1.com,3,1200000,True
+44,EMP-0044,Karina,Pérez,Auxiliar,2021-08-11,Término Indefinido,+573187493615,alexander.gonzález44@a1.com,4,1200000,True
+45,EMP-0045,Rosa,Lara,Almacenista,2022-07-03,Término Fijo,311 352 84 96,maría.álvarez45@a1.com,5,1400000,True
+46,EMP-0046,José,Sánchez,Supervisor,2021-03-12,Término Fijo,57 607 361 17 87,manuela.miranda46@a1.com,6,2500000,True
+47,EMP-0047,Juan,Rivera,Supervisor,2020-10-24,Término Indefinido,(+57)3241671848,elisa.arteaga47@a1.com,7,2500000,True
+48,EMP-0048,Consuelo,Amaya,Cajero,2021-04-27,Término Fijo,573092472420,maría.carvajal48@a1.com,8,1300000,True
+49,EMP-0049,Humberto,Arévalo,Auxiliar,2020-08-18,Término Indefinido,+57 329 345 97 87,josé.caballero49@a1.com,1,1200000,True
+50,EMP-0050,Isabel,Valencia,Auxiliar,2020-07-09,Término Indefinido,+57 326 560 86 09,arturo.barrios50@a1.com,2,1200000,True
+51,EMP-0051,Laura,Medina,Cajero,2021-08-08,Término Indefinido,6048512672,andrés.bermúdez51@a1.com,3,1300000,True
+52,EMP-0052,María,Vásquez,Supervisor,2022-07-07,Término Indefinido,+576024657337,antonio.rodríguez52@a1.com,4,2500000,True
+53,EMP-0053,Nelly,Córdoba,Cajero,2020-09-06,Término Indefinido,+573264831306,yulieth.rodríguez53@a1.com,5,1300000,True
+54,EMP-0054,Flor,Prieto,Cajero,2021-05-30,Término Indefinido,+573147096195,luis.vargas54@a1.com,6,1300000,True
+55,EMP-0055,Yudy,Sánchez,Cajero,2021-07-15,Término Fijo,01 8007 000 990,eliana.ramírez55@a1.com,7,1300000,True
+56,EMP-0056,Freddy,Molina,Cajero,2021-04-19,Prestación Servicios,+57 318 314 64 92,miguel.morales56@a1.com,8,1300000,True
+57,EMP-0057,Ana,Pérez,Cajero,2020-08-02,Prestación Servicios,8807397,fabiola.delgado57@a1.com,1,1300000,True
+58,EMP-0058,Jaime,Ortega,Auxiliar,2021-08-01,Prestación Servicios,+57 311 000 30 79,martha.soto58@a1.com,2,1200000,True
+59,EMP-0059,Amanda,Montenegro,Auxiliar,2021-05-13,Prestación Servicios,6046321921,juan.gonzález59@a1.com,3,1200000,True
+60,EMP-0060,Fernando,Vargas,Cajero,2022-09-23,Término Indefinido,573164663014,martha.álvarez60@a1.com,4,1300000,True
+61,EMP-0061,Fabio,Ortega,Cajero,2020-09-16,Término Indefinido,3104546507,ximena.chacón61@a1.com,5,1300000,True
+62,EMP-0062,Paola,Rendón,Supervisor,2020-09-03,Prestación Servicios,018001895717,cecilia.torres62@a1.com,6,2500000,True
+63,EMP-0063,Mariana,López,Cajero,2021-07-29,Término Indefinido,+57 303 989 17 85,cindy.henao63@a1.com,7,1300000,True
+64,EMP-0064,Diego,Molano,Auxiliar,2020-11-05,Prestación Servicios,+576071151402,milena.jaimes64@a1.com,8,1200000,True
+65,EMP-0065,Astrid,Morales,Auxiliar,2020-04-27,Término Indefinido,(+57) 308 973 57 69,carlos.orozco65@a1.com,1,1200000,True
+66,EMP-0066,Andrés,Narváez,Auxiliar,2021-03-12,Término Fijo,(+57)6085590473,ana.torres66@a1.com,2,1200000,True
+67,EMP-0067,Arturo,Rodríguez,Almacenista,2020-09-28,Prestación Servicios,018007626886,maría.arévalo67@a1.com,3,1400000,True
+68,EMP-0068,Yesid,Montoya,Auxiliar,2022-09-07,Prestación Servicios,(+57) 328 885 46 46,david.escobar68@a1.com,4,1200000,True
+69,EMP-0069,Mercedes,López,Gerente,2021-09-07,Prestación Servicios,57 324 746 68 48,yaneth.daza69@a1.com,5,4000000,True
+70,EMP-0070,Luz,Estrada,Almacenista,2022-05-10,Término Indefinido,(+57) 328 554 61 70,ismael.gómez70@a1.com,6,1400000,True
+71,EMP-0071,Andrés,Mosquera,Cajero,2021-08-06,Término Indefinido,576021940493,maría.castillo71@a1.com,7,1300000,True
+72,EMP-0072,Claudia,Mosquera,Cajero,2021-01-17,Prestación Servicios,+57 308 894 46 10,edgar.martínez72@a1.com,8,1300000,True
+73,EMP-0073,Yury,Caro,Cajero,2021-09-05,Término Fijo,6061632761,santiago.alzate73@a1.com,1,1300000,True
+74,EMP-0074,Carlos,Rivera,Cajero,2021-04-02,Prestación Servicios,57 314 035 73 58,iván.ortega74@a1.com,2,1300000,True
+75,EMP-0075,Fidel,Sánchez,Auxiliar,2020-12-29,Término Fijo,+57 321 650 86 31,inés.rodríguez75@a1.com,3,1200000,True
+76,EMP-0076,Rafael,Amaya,Cajero,2021-12-15,Prestación Servicios,303 611 87 57,fernando.vega76@a1.com,4,1300000,True
+77,EMP-0077,Alejandra,Sánchez,Cajero,2022-04-08,Prestación Servicios,57 603 768 16 46,fernando.franco77@a1.com,5,1300000,True
+78,EMP-0078,Luisa,Serrano,Cajero,2022-01-28,Prestación Servicios,(+57) 329 729 70 26,juan.guevara78@a1.com,6,1300000,True
+79,EMP-0079,Andrés,Manrique,Auxiliar,2022-01-29,Término Fijo,(+57) 601 698 86 69,fabiola.medina79@a1.com,7,1200000,True
+80,EMP-0080,Carmen,Cruz,Auxiliar,2020-09-06,Término Fijo,(+57)3105314174,beatriz.arango80@a1.com,8,1200000,True
+81,EMP-0081,Estella,Agudelo,Gerente,2021-02-12,Prestación Servicios,(+57)3136726510,carlos.cáceres81@a1.com,1,4000000,True
+82,EMP-0082,Jorge,Trujillo,Cajero,2022-03-17,Término Indefinido,(+57) 320 387 50 13,jesús.sepúlveda82@a1.com,2,1300000,True
+83,EMP-0083,Enrique,Álvarez,Cajero,2021-07-18,Término Indefinido,01 8004 753 843,fernanda.ortiz83@a1.com,3,1300000,True
+84,EMP-0084,Felipe,Medina,Gerente,2020-05-01,Término Fijo,3051851059,claudia.calderón84@a1.com,4,4000000,True
+85,EMP-0085,Andrea,Castañeda,Auxiliar,2021-11-04,Término Indefinido,3068618647,ramón.ospina85@a1.com,5,1200000,True
+86,EMP-0086,Brayan,Rojas,Auxiliar,2020-05-18,Término Indefinido,573084872551,astrid.arias86@a1.com,6,1200000,True
+87,EMP-0087,Augusto,Díaz,Auxiliar,2020-10-27,Término Fijo,57 309 527 21 67,jimena.montenegro87@a1.com,7,1200000,True
+88,EMP-0088,Gilberto,Salazar,Cajero,2020-12-24,Prestación Servicios,1581446,pablo.díaz88@a1.com,8,1300000,True
+89,EMP-0089,Marcela,González,Almacenista,2021-07-18,Término Fijo,3031404882,maría.moreno89@a1.com,1,1400000,True
+90,EMP-0090,Esperanza,Moreno,Auxiliar,2022-04-17,Término Fijo,(+57) 306 420 86 16,linda.rubio90@a1.com,2,1200000,True
+91,EMP-0091,Leidy,Cardozo,Auxiliar,2022-01-07,Término Fijo,302 593 75 36,jesús.herrera91@a1.com,3,1200000,True
+92,EMP-0092,Julio,Zapata,Auxiliar,2021-09-25,Término Fijo,+573076320155,william.calderón92@a1.com,4,1200000,True
+93,EMP-0093,Anderson,Barbosa,Cajero,2022-02-14,Término Fijo,3205917325,margarita.corredor93@a1.com,5,1300000,True
+94,EMP-0094,María,Fernández,Cajero,2021-03-28,Término Indefinido,316 700 78 62,paola.castillo94@a1.com,6,1300000,True
+95,EMP-0095,Claudia,Chaparro,Supervisor,2021-09-03,Término Fijo,609 811 51 51,elena.uribe95@a1.com,7,2500000,True
+96,EMP-0096,Marina,Fuentes,Auxiliar,2021-11-12,Término Indefinido,425 00 18,elías.mesa96@a1.com,8,1200000,True
+97,EMP-0097,Fernando,Ramos,Cajero,2021-11-13,Término Indefinido,+573211120858,luis.barbosa97@a1.com,1,1300000,True
+98,EMP-0098,Freddy,Rivera,Cajero,2020-04-18,Término Fijo,(+57) 313 796 51 62,adriana.díaz98@a1.com,2,1300000,True
+99,EMP-0099,Luz,Castillo,Almacenista,2022-02-17,Prestación Servicios,504 33 17,adriana.castro99@a1.com,3,1400000,True
+100,EMP-0100,Martha,Gaviria,Cajero,2021-01-27,Término Fijo,320 023 69 88,alberto.sánchez100@a1.com,4,1300000,True
+101,EMP-0101,Ricardo,Naranjo,Auxiliar,2022-01-07,Término Indefinido,7362132,lady.mora101@a1.com,5,1200000,True
+102,EMP-0102,Josué,Ramírez,Auxiliar,2020-09-03,Prestación Servicios,590 09 06,adriana.reyes102@a1.com,6,1200000,True
+103,EMP-0103,Lina,Rodríguez,Supervisor,2021-04-29,Término Indefinido,+57 301 537 84 16,arnulfo.sarmiento103@a1.com,7,2500000,True
+104,EMP-0104,Johanna,Montoya,Auxiliar,2022-04-05,Término Indefinido,327 337 72 44,rosa.arango104@a1.com,8,1200000,True
+105,EMP-0105,Paola,Sánchez,Almacenista,2021-06-14,Término Indefinido,+576096213175,cristina.castillo105@a1.com,1,1400000,True
+106,EMP-0106,Hernán,Vargas,Cajero,2020-04-21,Término Indefinido,576067574328,ana.álvarez106@a1.com,2,1300000,True
+107,EMP-0107,Sandra,Ángel,Almacenista,2020-05-29,Término Fijo,57 328 794 46 96,carlos.pabón107@a1.com,3,1400000,True
+108,EMP-0108,Rolando,Mosquera,Almacenista,2022-09-21,Término Fijo,+576097257936,jader.morales108@a1.com,4,1400000,True
+109,EMP-0109,Antonio,Cardona,Auxiliar,2021-10-23,Prestación Servicios,01 8007 449 415,miguel.lópez109@a1.com,5,1200000,True
+110,EMP-0110,José,Forero,Auxiliar,2021-12-29,Término Indefinido,601 159 04 79,agustín.santos110@a1.com,6,1200000,True
+111,EMP-0111,Gabriel,Díaz,Cajero,2022-06-10,Término Fijo,573235938676,nayibe.orozco111@a1.com,7,1300000,True
+112,EMP-0112,Yuliana,Ardila,Auxiliar,2020-08-20,Prestación Servicios,(+57) 312 998 76 76,gloria.herrera112@a1.com,8,1200000,True
+113,EMP-0113,Hugo,Rodríguez,Cajero,2022-04-06,Prestación Servicios,(+57)3185029229,ángel.león113@a1.com,1,1300000,True
+114,EMP-0114,Leidy,Murillo,Cajero,2022-02-04,Prestación Servicios,573049562086,stiven.gonzález114@a1.com,2,1300000,True
+115,EMP-0115,Natalia,Díaz,Gerente,2021-05-19,Prestación Servicios,(+57) 308 655 81 15,edwin.barrera115@a1.com,3,4000000,True
+116,EMP-0116,María,Zapata,Cajero,2022-02-04,Término Indefinido,+57 300 667 87 52,diego.quiroz116@a1.com,4,1300000,True
+117,EMP-0117,Alexander,Torres,Auxiliar,2022-07-01,Prestación Servicios,(+57)3129485094,maría.hernández117@a1.com,5,1200000,True
+118,EMP-0118,Juan,Marín,Cajero,2020-08-19,Prestación Servicios,+57 605 302 51 22,luz.beltrán118@a1.com,6,1300000,True
+119,EMP-0119,Pablo,Pérez,Cajero,2020-10-07,Término Indefinido,(+57) 609 717 37 18,javier.angulo119@a1.com,7,1300000,True
+120,EMP-0120,Jenny,Gómez,Cajero,2021-07-27,Término Indefinido,+576078514676,fernando.pinto120@a1.com,8,1300000,True

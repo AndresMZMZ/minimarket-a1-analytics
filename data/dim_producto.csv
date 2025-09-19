@@ -1,0 +1,1001 @@
+Producto_key,CodBarras,CodigoInterno,Nombre,Marca,Categoria,Subcategoria,UnidadMedida,Empaque,PrecioLista,MarcaPropia,PopularidadScore,Perecedero,Activo
+1,202500000001,A1-ABA-0001,Tradicional P&G Harinas 1,P&G,Abarrotes,Harinas,Mililitros,Botella,5394.87,False,3.11,False,True
+2,202500000002,A1-LÁC-0002,Clásico P&G Quesos 2,P&G,Lácteos,Quesos,Libras,Botella,4617.77,False,1.28,True,True
+3,202500000003,A1-BEB-0003,Especial MarcaA1 Aguas 3,MarcaA1,Bebidas,Aguas,Mililitros,Sobre,7186.12,True,1.12,False,True
+4,202500000004,A1-LÁC-0004,Nestlé Mantequillas 4,Nestlé,Lácteos,Mantequillas,Mililitros,Bolsa,8955.42,False,3.67,True,True
+5,202500000005,A1-LÁC-0005,Especial Unilever Leches 5,Unilever,Lácteos,Leches,Gramos,Paquete,10831.86,False,4.13,True,True
+6,202500000006,A1-BEB-0006,Nestlé Aguas 6,Nestlé,Bebidas,Aguas,Libras,Botella,2229.54,False,1.04,False,True
+7,202500000007,A1-BEB-0007,MarcaA1 Aguas 7,MarcaA1,Bebidas,Aguas,Unidad,Lata,4618.36,True,3.67,False,True
+8,202500000008,A1-PAN-0008,Tradicional MarcaA1 Pasteles 8,MarcaA1,Panadería,Pasteles,Unidad,Paquete,3155.7,True,1.04,True,True
+9,202500000009,A1-LIM-0009,Premium MarcaA1 Desinfectantes 9,MarcaA1,Limpieza,Desinfectantes,Litros,Botella,12284.43,True,2.03,False,True
+10,202500000010,A1-BEB-0010,Premium P&G Aguas 10,P&G,Bebidas,Aguas,Litros,Botella,5980.32,False,3.1,False,True
+11,202500000011,A1-BEB-0011,Especial P&G Aguas 11,P&G,Bebidas,Aguas,Libras,Sobre,6001.36,False,1.13,False,True
+12,202500000012,A1-ABA-0012,Clásico MarcaA1 Condimentos 12,MarcaA1,Abarrotes,Condimentos,Libras,Sobre,9652.95,True,4.39,False,True
+13,202500000013,A1-BEB-0013,Clásico MarcaA1 Energizantes 13,MarcaA1,Bebidas,Energizantes,Kilos,Paquete,6063.91,True,2.24,False,True
+14,202500000014,A1-ABA-0014,Premium Unilever Condimentos 14,Unilever,Abarrotes,Condimentos,Mililitros,Botella,7872.9,False,3.05,False,True
+15,202500000015,A1-LIM-0015,Nestlé Desinfectantes 15,Nestlé,Limpieza,Desinfectantes,Kilos,Sobre,13597.76,False,1.58,False,True
+16,202500000016,A1-LIM-0016,Tradicional MarcaA1 Utensilios 16,MarcaA1,Limpieza,Utensilios,Litros,Caja,14299.76,True,1.54,False,True
+17,202500000017,A1-HIG-0017,Clásico MarcaLocal Papel Higiénico 17,MarcaLocal,Higiene,Papel Higiénico,Litros,Bolsa,16493.5,False,10.0,False,True
+18,202500000018,A1-LIM-0018,MarcaLocal Utensilios 18,MarcaLocal,Limpieza,Utensilios,Mililitros,Bolsa,15309.04,False,4.93,False,True
+19,202500000019,A1-LÁC-0019,Clásico Nestlé Quesos 19,Nestlé,Lácteos,Quesos,Gramos,Caja,8891.56,False,1.39,True,True
+20,202500000020,A1-ABA-0020,Tradicional MarcaLocal Granos 20,MarcaLocal,Abarrotes,Granos,Kilos,Bolsa,3554.56,False,1.13,False,True
+21,202500000021,A1-ABA-0021,Nestlé Conservas 21,Nestlé,Abarrotes,Conservas,Gramos,Sobre,7973.29,False,2.3,False,True
+22,202500000022,A1-ABA-0022,Clásico P&G Conservas 22,P&G,Abarrotes,Conservas,Gramos,Sobre,8932.53,False,6.44,False,True
+23,202500000023,A1-LÁC-0023,Premium Nestlé Leches 23,Nestlé,Lácteos,Leches,Libras,Caja,10980.27,False,1.16,True,True
+24,202500000024,A1-BEB-0024,Unilever Jugos 24,Unilever,Bebidas,Jugos,Libras,Bolsa,6824.66,False,1.11,False,True
+25,202500000025,A1-BEB-0025,Premium MarcaA1 Jugos 25,MarcaA1,Bebidas,Jugos,Libras,Caja,7504.82,True,2.2,False,True
+26,202500000026,A1-LIM-0026,MarcaA1 Aromatizantes 26,MarcaA1,Limpieza,Aromatizantes,Kilos,Botella,18351.55,True,1.04,False,True
+27,202500000027,A1-BEB-0027,MarcaA1 Energizantes 27,MarcaA1,Bebidas,Energizantes,Libras,Paquete,5675.91,True,3.61,False,True
+28,202500000028,A1-BEB-0028,Tradicional Nestlé Energizantes 28,Nestlé,Bebidas,Energizantes,Libras,Botella,7383.25,False,4.12,False,True
+29,202500000029,A1-ABA-0029,Especial MarcaLocal Harinas 29,MarcaLocal,Abarrotes,Harinas,Kilos,Lata,13078.35,False,1.79,False,True
+30,202500000030,A1-PAN-0030,Premium MarcaA1 Pasteles 30,MarcaA1,Panadería,Pasteles,Litros,Botella,3284.88,True,2.34,True,True
+31,202500000031,A1-BEB-0031,Especial MarcaLocal Jugos 31,MarcaLocal,Bebidas,Jugos,Kilos,Bolsa,3630.29,False,1.49,False,True
+32,202500000032,A1-BEB-0032,Tradicional MarcaA1 Jugos 32,MarcaA1,Bebidas,Jugos,Litros,Caja,2904.98,True,1.91,False,True
+33,202500000033,A1-BEB-0033,Tradicional Nestlé Jugos 33,Nestlé,Bebidas,Jugos,Mililitros,Paquete,2385.37,False,1.03,False,True
+34,202500000034,A1-PAN-0034,Clásico P&G Repostería 34,P&G,Panadería,Repostería,Libras,Lata,4202.53,False,1.65,True,True
+35,202500000035,A1-BEB-0035,MarcaA1 Gaseosas 35,MarcaA1,Bebidas,Gaseosas,Libras,Lata,7140.39,True,10.0,False,True
+36,202500000036,A1-LIM-0036,Especial Unilever Detergentes 36,Unilever,Limpieza,Detergentes,Libras,Lata,23854.83,False,8.17,False,True
+37,202500000037,A1-LÁC-0037,Especial MarcaA1 Quesos 37,MarcaA1,Lácteos,Quesos,Libras,Lata,7138.18,True,3.18,True,True
+38,202500000038,A1-ABA-0038,Tradicional MarcaA1 Granos 38,MarcaA1,Abarrotes,Granos,Litros,Caja,7666.29,True,1.47,False,True
+39,202500000039,A1-LIM-0039,P&G Aromatizantes 39,P&G,Limpieza,Aromatizantes,Kilos,Bolsa,23390.83,False,1.36,False,True
+40,202500000040,A1-LIM-0040,Premium MarcaLocal Aromatizantes 40,MarcaLocal,Limpieza,Aromatizantes,Unidad,Sobre,16837.86,False,1.3,False,True
+41,202500000041,A1-BEB-0041,Tradicional MarcaA1 Energizantes 41,MarcaA1,Bebidas,Energizantes,Gramos,Bolsa,2814.2,True,3.17,False,True
+42,202500000042,A1-ABA-0042,Clásico MarcaA1 Condimentos 42,MarcaA1,Abarrotes,Condimentos,Libras,Botella,7549.25,True,2.68,False,True
+43,202500000043,A1-HIG-0043,Tradicional P&G Cremas 43,P&G,Higiene,Cremas,Mililitros,Lata,15940.91,False,3.39,False,True
+44,202500000044,A1-PAN-0044,Tradicional P&G Galletas 44,P&G,Panadería,Galletas,Unidad,Sobre,6926.92,False,2.41,True,True
+45,202500000045,A1-LIM-0045,Especial P&G Detergentes 45,P&G,Limpieza,Detergentes,Gramos,Sobre,24998.16,False,10.0,False,True
+46,202500000046,A1-LIM-0046,Premium MarcaA1 Detergentes 46,MarcaA1,Limpieza,Detergentes,Unidad,Caja,20624.66,True,3.35,False,True
+47,202500000047,A1-LIM-0047,MarcaLocal Desinfectantes 47,MarcaLocal,Limpieza,Desinfectantes,Gramos,Caja,21784.58,False,2.46,False,True
+48,202500000048,A1-ABA-0048,Premium P&G Harinas 48,P&G,Abarrotes,Harinas,Kilos,Caja,8682.73,False,1.64,False,True
+49,202500000049,A1-ABA-0049,Especial Unilever Conservas 49,Unilever,Abarrotes,Conservas,Gramos,Paquete,11393.58,False,10.0,False,True
+50,202500000050,A1-ABA-0050,Clásico Nestlé Granos 50,Nestlé,Abarrotes,Granos,Mililitros,Bolsa,12333.5,False,1.47,False,True
+51,202500000051,A1-HIG-0051,Nestlé Jabones 51,Nestlé,Higiene,Jabones,Litros,Lata,18791.08,False,1.19,False,True
+52,202500000052,A1-ABA-0052,Clásico MarcaA1 Conservas 52,MarcaA1,Abarrotes,Conservas,Unidad,Paquete,14297.65,True,1.14,False,True
+53,202500000053,A1-LÁC-0053,Especial MarcaA1 Quesos 53,MarcaA1,Lácteos,Quesos,Litros,Paquete,3468.06,True,1.8,True,True
+54,202500000054,A1-LÁC-0054,Unilever Leches 54,Unilever,Lácteos,Leches,Unidad,Botella,10064.16,False,1.28,True,True
+55,202500000055,A1-PAN-0055,Premium Unilever Repostería 55,Unilever,Panadería,Repostería,Kilos,Sobre,5799.89,False,4.44,True,True
+56,202500000056,A1-ABA-0056,Tradicional MarcaA1 Condimentos 56,MarcaA1,Abarrotes,Condimentos,Libras,Bolsa,3151.83,True,1.24,False,True
+57,202500000057,A1-LIM-0057,Tradicional Nestlé Aromatizantes 57,Nestlé,Limpieza,Aromatizantes,Litros,Caja,24215.75,False,2.11,False,True
+58,202500000058,A1-LÁC-0058,MarcaLocal Mantequillas 58,MarcaLocal,Lácteos,Mantequillas,Litros,Botella,4173.3,False,2.46,True,True
+59,202500000059,A1-ENL-0059,MarcaA1 Pescados 59,MarcaA1,Enlatados,Pescados,Mililitros,Botella,10508.23,True,3.66,False,True
+60,202500000060,A1-LÁC-0060,Premium MarcaA1 Quesos 60,MarcaA1,Lácteos,Quesos,Mililitros,Lata,10391.94,True,1.23,True,True
+61,202500000061,A1-BEB-0061,MarcaLocal Jugos 61,MarcaLocal,Bebidas,Jugos,Kilos,Sobre,6502.86,False,1.32,False,True
+62,202500000062,A1-ENL-0062,Tradicional P&G Pescados 62,P&G,Enlatados,Pescados,Mililitros,Caja,8709.55,False,1.41,False,True
+63,202500000063,A1-PAN-0063,Especial MarcaA1 Repostería 63,MarcaA1,Panadería,Repostería,Mililitros,Botella,2878.78,True,1.03,True,True
+64,202500000064,A1-PAN-0064,P&G Galletas 64,P&G,Panadería,Galletas,Gramos,Bolsa,5112.64,False,1.69,True,True
+65,202500000065,A1-BEB-0065,Tradicional Unilever Jugos 65,Unilever,Bebidas,Jugos,Kilos,Caja,6320.45,False,2.04,False,True
+66,202500000066,A1-LÁC-0066,Tradicional Nestlé Mantequillas 66,Nestlé,Lácteos,Mantequillas,Libras,Bolsa,8636.08,False,1.54,True,True
+67,202500000067,A1-BEB-0067,Tradicional Unilever Gaseosas 67,Unilever,Bebidas,Gaseosas,Litros,Caja,3765.41,False,6.33,False,True
+68,202500000068,A1-BEB-0068,Especial MarcaA1 Aguas 68,MarcaA1,Bebidas,Aguas,Libras,Paquete,5983.76,True,2.42,False,True
+69,202500000069,A1-LÁC-0069,P&G Yogures 69,P&G,Lácteos,Yogures,Mililitros,Botella,6542.29,False,1.21,True,True
+70,202500000070,A1-ABA-0070,Especial Unilever Conservas 70,Unilever,Abarrotes,Conservas,Gramos,Bolsa,6251.0,False,1.06,False,True
+71,202500000071,A1-PAN-0071,Nestlé Pasteles 71,Nestlé,Panadería,Pasteles,Litros,Caja,3551.06,False,1.1,True,True
+72,202500000072,A1-ENL-0072,Tradicional MarcaA1 Frutas 72,MarcaA1,Enlatados,Frutas,Mililitros,Sobre,7029.38,True,2.81,False,True
+73,202500000073,A1-ABA-0073,Clásico MarcaA1 Condimentos 73,MarcaA1,Abarrotes,Condimentos,Mililitros,Caja,14766.13,True,1.08,False,True
+74,202500000074,A1-ABA-0074,Premium MarcaA1 Condimentos 74,MarcaA1,Abarrotes,Condimentos,Litros,Paquete,5153.3,True,1.21,False,True
+75,202500000075,A1-BEB-0075,Premium Unilever Jugos 75,Unilever,Bebidas,Jugos,Kilos,Botella,3645.87,False,1.82,False,True
+76,202500000076,A1-LIM-0076,Tradicional Nestlé Desinfectantes 76,Nestlé,Limpieza,Desinfectantes,Unidad,Bolsa,17757.39,False,10.0,False,True
+77,202500000077,A1-PAN-0077,Tradicional MarcaA1 Galletas 77,MarcaA1,Panadería,Galletas,Mililitros,Caja,4551.08,True,1.1,True,True
+78,202500000078,A1-ABA-0078,Tradicional MarcaA1 Granos 78,MarcaA1,Abarrotes,Granos,Unidad,Bolsa,6029.74,True,1.32,False,True
+79,202500000079,A1-BEB-0079,MarcaA1 Energizantes 79,MarcaA1,Bebidas,Energizantes,Litros,Sobre,4950.48,True,1.36,False,True
+80,202500000080,A1-BEB-0080,MarcaA1 Gaseosas 80,MarcaA1,Bebidas,Gaseosas,Mililitros,Bolsa,2910.36,True,2.31,False,True
+81,202500000081,A1-ABA-0081,Tradicional MarcaLocal Harinas 81,MarcaLocal,Abarrotes,Harinas,Kilos,Paquete,4421.42,False,1.24,False,True
+82,202500000082,A1-PAN-0082,Tradicional MarcaLocal Pasteles 82,MarcaLocal,Panadería,Pasteles,Libras,Lata,6542.01,False,7.01,True,True
+83,202500000083,A1-PAN-0083,Tradicional P&G Galletas 83,P&G,Panadería,Galletas,Mililitros,Paquete,7091.08,False,4.43,True,True
+84,202500000084,A1-LÁC-0084,Premium MarcaA1 Leches 84,MarcaA1,Lácteos,Leches,Gramos,Sobre,8291.49,True,2.73,True,True
+85,202500000085,A1-BEB-0085,Premium P&G Jugos 85,P&G,Bebidas,Jugos,Gramos,Caja,3587.88,False,1.94,False,True
+86,202500000086,A1-LIM-0086,Clásico Unilever Desinfectantes 86,Unilever,Limpieza,Desinfectantes,Unidad,Lata,16039.84,False,2.18,False,True
+87,202500000087,A1-ABA-0087,Tradicional Nestlé Conservas 87,Nestlé,Abarrotes,Conservas,Mililitros,Bolsa,11272.45,False,1.44,False,True
+88,202500000088,A1-ABA-0088,Especial Nestlé Harinas 88,Nestlé,Abarrotes,Harinas,Litros,Lata,6457.26,False,2.42,False,True
+89,202500000089,A1-LIM-0089,Especial Nestlé Detergentes 89,Nestlé,Limpieza,Detergentes,Litros,Paquete,18747.7,False,1.68,False,True
+90,202500000090,A1-LIM-0090,MarcaLocal Desinfectantes 90,MarcaLocal,Limpieza,Desinfectantes,Gramos,Sobre,13502.78,False,1.42,False,True
+91,202500000091,A1-BEB-0091,Clásico Nestlé Jugos 91,Nestlé,Bebidas,Jugos,Unidad,Bolsa,7450.47,False,1.68,False,True
+92,202500000092,A1-PAN-0092,Unilever Pasteles 92,Unilever,Panadería,Pasteles,Litros,Paquete,6652.09,False,2.28,True,True
+93,202500000093,A1-BEB-0093,Tradicional Unilever Aguas 93,Unilever,Bebidas,Aguas,Litros,Botella,4634.92,False,1.49,False,True
+94,202500000094,A1-LÁC-0094,MarcaA1 Mantequillas 94,MarcaA1,Lácteos,Mantequillas,Kilos,Lata,11455.42,True,1.23,True,True
+95,202500000095,A1-PAN-0095,Premium MarcaA1 Repostería 95,MarcaA1,Panadería,Repostería,Libras,Sobre,2022.87,True,2.61,True,True
+96,202500000096,A1-ABA-0096,Premium Unilever Condimentos 96,Unilever,Abarrotes,Condimentos,Unidad,Caja,10244.56,False,1.08,False,True
+97,202500000097,A1-ENL-0097,Especial MarcaA1 Verduras 97,MarcaA1,Enlatados,Verduras,Kilos,Bolsa,17994.01,True,10.0,False,True
+98,202500000098,A1-PAN-0098,Tradicional Unilever Pasteles 98,Unilever,Panadería,Pasteles,Mililitros,Caja,4558.26,False,2.33,True,True
+99,202500000099,A1-PAN-0099,Tradicional MarcaLocal Repostería 99,MarcaLocal,Panadería,Repostería,Unidad,Lata,5626.1,False,1.89,True,True
+100,202500000100,A1-BEB-0100,Especial MarcaA1 Aguas 100,MarcaA1,Bebidas,Aguas,Litros,Bolsa,4450.09,True,10.0,False,True
+101,202500000101,A1-ABA-0101,Tradicional Unilever Harinas 101,Unilever,Abarrotes,Harinas,Mililitros,Sobre,6957.64,False,1.66,False,True
+102,202500000102,A1-BEB-0102,Nestlé Energizantes 102,Nestlé,Bebidas,Energizantes,Unidad,Lata,6881.4,False,6.05,False,True
+103,202500000103,A1-PAN-0103,Especial Nestlé Pan 103,Nestlé,Panadería,Pan,Unidad,Lata,3544.36,False,3.89,True,True
+104,202500000104,A1-ENL-0104,MarcaA1 Verduras 104,MarcaA1,Enlatados,Verduras,Libras,Lata,13207.25,True,1.6,False,True
+105,202500000105,A1-ABA-0105,Especial Unilever Granos 105,Unilever,Abarrotes,Granos,Kilos,Lata,5250.99,False,1.22,False,True
+106,202500000106,A1-LÁC-0106,Clásico Unilever Mantequillas 106,Unilever,Lácteos,Mantequillas,Mililitros,Paquete,9719.91,False,1.12,True,True
+107,202500000107,A1-PAN-0107,Tradicional P&G Pasteles 107,P&G,Panadería,Pasteles,Litros,Lata,7529.87,False,1.56,True,True
+108,202500000108,A1-LIM-0108,Nestlé Detergentes 108,Nestlé,Limpieza,Detergentes,Gramos,Sobre,5577.39,False,1.19,False,True
+109,202500000109,A1-ABA-0109,Premium MarcaLocal Harinas 109,MarcaLocal,Abarrotes,Harinas,Kilos,Lata,6729.0,False,7.92,False,True
+110,202500000110,A1-LIM-0110,Premium Unilever Detergentes 110,Unilever,Limpieza,Detergentes,Libras,Bolsa,9494.01,False,3.19,False,True
+111,202500000111,A1-ENL-0111,Especial P&G Frutas 111,P&G,Enlatados,Frutas,Kilos,Sobre,10977.26,False,1.52,False,True
+112,202500000112,A1-LIM-0112,Tradicional MarcaLocal Utensilios 112,MarcaLocal,Limpieza,Utensilios,Libras,Caja,13309.81,False,1.91,False,True
+113,202500000113,A1-ENL-0113,Tradicional MarcaA1 Pescados 113,MarcaA1,Enlatados,Pescados,Gramos,Paquete,11717.71,True,2.54,False,True
+114,202500000114,A1-LÁC-0114,Especial MarcaA1 Quesos 114,MarcaA1,Lácteos,Quesos,Libras,Botella,10708.26,True,2.79,True,True
+115,202500000115,A1-LÁC-0115,Especial MarcaA1 Yogures 115,MarcaA1,Lácteos,Yogures,Litros,Botella,10295.22,True,1.6,True,True
+116,202500000116,A1-PAN-0116,Tradicional MarcaA1 Repostería 116,MarcaA1,Panadería,Repostería,Kilos,Lata,7124.19,True,10.0,True,True
+117,202500000117,A1-BEB-0117,Nestlé Aguas 117,Nestlé,Bebidas,Aguas,Libras,Lata,3994.64,False,1.34,False,True
+118,202500000118,A1-PAN-0118,Clásico MarcaA1 Galletas 118,MarcaA1,Panadería,Galletas,Kilos,Lata,7152.41,True,1.45,True,True
+119,202500000119,A1-PAN-0119,Tradicional MarcaA1 Pasteles 119,MarcaA1,Panadería,Pasteles,Unidad,Botella,7064.08,True,4.63,True,True
+120,202500000120,A1-ABA-0120,Tradicional P&G Conservas 120,P&G,Abarrotes,Conservas,Libras,Sobre,11462.73,False,1.05,False,True
+121,202500000121,A1-ABA-0121,Premium MarcaA1 Harinas 121,MarcaA1,Abarrotes,Harinas,Gramos,Paquete,8943.94,True,6.52,False,True
+122,202500000122,A1-ABA-0122,Tradicional MarcaLocal Condimentos 122,MarcaLocal,Abarrotes,Condimentos,Unidad,Paquete,13436.4,False,6.54,False,True
+123,202500000123,A1-ABA-0123,Clásico MarcaA1 Conservas 123,MarcaA1,Abarrotes,Conservas,Libras,Sobre,3184.17,True,1.16,False,True
+124,202500000124,A1-LÁC-0124,Especial P&G Quesos 124,P&G,Lácteos,Quesos,Mililitros,Paquete,3210.87,False,1.36,True,True
+125,202500000125,A1-PAN-0125,Especial MarcaA1 Repostería 125,MarcaA1,Panadería,Repostería,Litros,Paquete,5723.94,True,3.84,True,True
+126,202500000126,A1-ENL-0126,Tradicional P&G Pescados 126,P&G,Enlatados,Pescados,Kilos,Bolsa,17357.95,False,6.96,False,True
+127,202500000127,A1-PAN-0127,Especial MarcaA1 Pan 127,MarcaA1,Panadería,Pan,Gramos,Sobre,3026.01,True,2.03,True,True
+128,202500000128,A1-ABA-0128,Premium Nestlé Granos 128,Nestlé,Abarrotes,Granos,Litros,Sobre,8207.66,False,6.86,False,True
+129,202500000129,A1-LÁC-0129,Especial P&G Leches 129,P&G,Lácteos,Leches,Unidad,Bolsa,6714.95,False,1.24,True,True
+130,202500000130,A1-LÁC-0130,Especial MarcaA1 Yogures 130,MarcaA1,Lácteos,Yogures,Mililitros,Botella,10063.36,True,3.6,True,True
+131,202500000131,A1-LÁC-0131,MarcaLocal Mantequillas 131,MarcaLocal,Lácteos,Mantequillas,Libras,Paquete,3882.91,False,1.51,True,True
+132,202500000132,A1-ABA-0132,Premium Unilever Harinas 132,Unilever,Abarrotes,Harinas,Kilos,Lata,5039.8,False,1.12,False,True
+133,202500000133,A1-PAN-0133,Unilever Pasteles 133,Unilever,Panadería,Pasteles,Gramos,Caja,4734.84,False,1.36,True,True
+134,202500000134,A1-ABA-0134,Tradicional MarcaA1 Conservas 134,MarcaA1,Abarrotes,Conservas,Mililitros,Sobre,10654.86,True,3.32,False,True
+135,202500000135,A1-BEB-0135,Tradicional P&G Gaseosas 135,P&G,Bebidas,Gaseosas,Mililitros,Sobre,7393.45,False,10.0,False,True
+136,202500000136,A1-BEB-0136,Especial MarcaA1 Jugos 136,MarcaA1,Bebidas,Jugos,Kilos,Botella,2443.17,True,10.0,False,True
+137,202500000137,A1-LIM-0137,Tradicional Unilever Aromatizantes 137,Unilever,Limpieza,Aromatizantes,Mililitros,Caja,18806.27,False,1.31,False,True
+138,202500000138,A1-LÁC-0138,Premium MarcaLocal Mantequillas 138,MarcaLocal,Lácteos,Mantequillas,Gramos,Lata,10606.69,False,1.07,True,True
+139,202500000139,A1-BEB-0139,Especial Nestlé Aguas 139,Nestlé,Bebidas,Aguas,Unidad,Sobre,5448.87,False,1.25,False,True
+140,202500000140,A1-ABA-0140,MarcaA1 Conservas 140,MarcaA1,Abarrotes,Conservas,Litros,Sobre,6293.76,True,1.03,False,True
+141,202500000141,A1-LIM-0141,Tradicional Nestlé Detergentes 141,Nestlé,Limpieza,Detergentes,Mililitros,Caja,23212.34,False,2.41,False,True
+142,202500000142,A1-LÁC-0142,Clásico Nestlé Yogures 142,Nestlé,Lácteos,Yogures,Kilos,Botella,4580.54,False,2.56,True,True
+143,202500000143,A1-ABA-0143,Premium Unilever Harinas 143,Unilever,Abarrotes,Harinas,Mililitros,Lata,10538.98,False,1.99,False,True
+144,202500000144,A1-ABA-0144,Clásico Nestlé Granos 144,Nestlé,Abarrotes,Granos,Unidad,Botella,9954.89,False,1.25,False,True
+145,202500000145,A1-ABA-0145,Clásico Unilever Condimentos 145,Unilever,Abarrotes,Condimentos,Gramos,Caja,11969.77,False,1.05,False,True
+146,202500000146,A1-LÁC-0146,Especial Unilever Yogures 146,Unilever,Lácteos,Yogures,Gramos,Botella,7543.1,False,1.1,True,True
+147,202500000147,A1-LIM-0147,Especial P&G Aromatizantes 147,P&G,Limpieza,Aromatizantes,Litros,Botella,24347.68,False,1.31,False,True
+148,202500000148,A1-BEB-0148,Premium Unilever Gaseosas 148,Unilever,Bebidas,Gaseosas,Gramos,Caja,4809.99,False,3.0,False,True
+149,202500000149,A1-BEB-0149,Unilever Energizantes 149,Unilever,Bebidas,Energizantes,Mililitros,Bolsa,7803.62,False,1.18,False,True
+150,202500000150,A1-ENL-0150,Nestlé Pescados 150,Nestlé,Enlatados,Pescados,Unidad,Lata,4194.86,False,1.85,False,True
+151,202500000151,A1-PAN-0151,Especial Nestlé Galletas 151,Nestlé,Panadería,Galletas,Kilos,Lata,5873.38,False,2.76,True,True
+152,202500000152,A1-BEB-0152,Clásico MarcaA1 Aguas 152,MarcaA1,Bebidas,Aguas,Libras,Bolsa,2650.08,True,1.02,False,True
+153,202500000153,A1-PAN-0153,Clásico MarcaA1 Galletas 153,MarcaA1,Panadería,Galletas,Litros,Bolsa,7449.16,True,1.18,True,True
+154,202500000154,A1-LIM-0154,Especial MarcaA1 Aromatizantes 154,MarcaA1,Limpieza,Aromatizantes,Litros,Lata,23187.75,True,1.69,False,True
+155,202500000155,A1-LÁC-0155,Premium MarcaA1 Leches 155,MarcaA1,Lácteos,Leches,Mililitros,Lata,3827.88,True,6.7,True,True
+156,202500000156,A1-PAN-0156,Nestlé Pan 156,Nestlé,Panadería,Pan,Gramos,Lata,2131.75,False,1.43,True,True
+157,202500000157,A1-LÁC-0157,MarcaA1 Mantequillas 157,MarcaA1,Lácteos,Mantequillas,Libras,Paquete,6024.61,True,2.31,True,True
+158,202500000158,A1-ENL-0158,Premium MarcaLocal Frutas 158,MarcaLocal,Enlatados,Frutas,Libras,Paquete,16395.79,False,9.98,False,True
+159,202500000159,A1-LIM-0159,Especial Unilever Aromatizantes 159,Unilever,Limpieza,Aromatizantes,Unidad,Sobre,23781.06,False,2.68,False,True
+160,202500000160,A1-LIM-0160,Tradicional Unilever Utensilios 160,Unilever,Limpieza,Utensilios,Gramos,Botella,9345.39,False,1.01,False,True
+161,202500000161,A1-ABA-0161,Especial Nestlé Granos 161,Nestlé,Abarrotes,Granos,Kilos,Sobre,14771.13,False,1.33,False,True
+162,202500000162,A1-ABA-0162,Especial P&G Condimentos 162,P&G,Abarrotes,Condimentos,Gramos,Bolsa,3726.6,False,1.67,False,True
+163,202500000163,A1-HIG-0163,Clásico MarcaA1 Papel Higiénico 163,MarcaA1,Higiene,Papel Higiénico,Litros,Sobre,4558.45,True,1.62,False,True
+164,202500000164,A1-LIM-0164,Especial MarcaA1 Detergentes 164,MarcaA1,Limpieza,Detergentes,Gramos,Caja,6011.57,True,2.31,False,True
+165,202500000165,A1-BEB-0165,Nestlé Jugos 165,Nestlé,Bebidas,Jugos,Gramos,Paquete,2411.66,False,1.22,False,True
+166,202500000166,A1-ABA-0166,Clásico MarcaLocal Harinas 166,MarcaLocal,Abarrotes,Harinas,Mililitros,Caja,12756.64,False,1.04,False,True
+167,202500000167,A1-ABA-0167,Clásico MarcaA1 Granos 167,MarcaA1,Abarrotes,Granos,Gramos,Paquete,6327.3,True,1.29,False,True
+168,202500000168,A1-BEB-0168,Premium Nestlé Aguas 168,Nestlé,Bebidas,Aguas,Litros,Bolsa,6791.08,False,1.18,False,True
+169,202500000169,A1-ABA-0169,Clásico P&G Harinas 169,P&G,Abarrotes,Harinas,Kilos,Botella,3178.32,False,1.99,False,True
+170,202500000170,A1-LÁC-0170,Premium Unilever Leches 170,Unilever,Lácteos,Leches,Gramos,Sobre,4155.34,False,1.67,True,True
+171,202500000171,A1-ABA-0171,Premium Nestlé Conservas 171,Nestlé,Abarrotes,Conservas,Libras,Lata,9313.03,False,1.77,False,True
+172,202500000172,A1-LIM-0172,Premium P&G Utensilios 172,P&G,Limpieza,Utensilios,Libras,Paquete,15264.76,False,3.12,False,True
+173,202500000173,A1-LÁC-0173,Premium P&G Quesos 173,P&G,Lácteos,Quesos,Litros,Sobre,11481.45,False,10.0,True,True
+174,202500000174,A1-ENL-0174,Premium Unilever Carnes 174,Unilever,Enlatados,Carnes,Unidad,Lata,10412.6,False,5.36,False,True
+175,202500000175,A1-LIM-0175,Premium Nestlé Aromatizantes 175,Nestlé,Limpieza,Aromatizantes,Libras,Sobre,13525.47,False,1.49,False,True
+176,202500000176,A1-ABA-0176,Premium Nestlé Conservas 176,Nestlé,Abarrotes,Conservas,Mililitros,Paquete,3881.89,False,9.33,False,True
+177,202500000177,A1-LÁC-0177,Especial MarcaA1 Quesos 177,MarcaA1,Lácteos,Quesos,Kilos,Sobre,3123.98,True,2.36,True,True
+178,202500000178,A1-ABA-0178,MarcaA1 Condimentos 178,MarcaA1,Abarrotes,Condimentos,Kilos,Botella,7570.85,True,10.0,False,True
+179,202500000179,A1-BEB-0179,Tradicional Nestlé Energizantes 179,Nestlé,Bebidas,Energizantes,Unidad,Sobre,5033.31,False,1.54,False,True
+180,202500000180,A1-ABA-0180,MarcaA1 Granos 180,MarcaA1,Abarrotes,Granos,Litros,Caja,13233.51,True,4.13,False,True
+181,202500000181,A1-LÁC-0181,Clásico MarcaLocal Mantequillas 181,MarcaLocal,Lácteos,Mantequillas,Libras,Botella,6789.77,False,1.79,True,True
+182,202500000182,A1-BEB-0182,Premium P&G Energizantes 182,P&G,Bebidas,Energizantes,Mililitros,Lata,4392.38,False,2.41,False,True
+183,202500000183,A1-LÁC-0183,Especial MarcaLocal Yogures 183,MarcaLocal,Lácteos,Yogures,Gramos,Sobre,8818.52,False,1.59,True,True
+184,202500000184,A1-PAN-0184,Premium MarcaA1 Repostería 184,MarcaA1,Panadería,Repostería,Unidad,Lata,1936.37,True,2.19,True,True
+185,202500000185,A1-BEB-0185,Especial Unilever Gaseosas 185,Unilever,Bebidas,Gaseosas,Gramos,Paquete,6467.53,False,4.91,False,True
+186,202500000186,A1-HIG-0186,MarcaLocal Jabones 186,MarcaLocal,Higiene,Jabones,Kilos,Botella,12969.91,False,1.98,False,True
+187,202500000187,A1-LÁC-0187,Tradicional Unilever Leches 187,Unilever,Lácteos,Leches,Litros,Bolsa,6402.68,False,1.89,True,True
+188,202500000188,A1-ABA-0188,Especial MarcaA1 Condimentos 188,MarcaA1,Abarrotes,Condimentos,Unidad,Paquete,10204.92,True,10.0,False,True
+189,202500000189,A1-BEB-0189,Tradicional MarcaLocal Jugos 189,MarcaLocal,Bebidas,Jugos,Gramos,Bolsa,2928.38,False,10.0,False,True
+190,202500000190,A1-HIG-0190,Especial Nestlé Cremas 190,Nestlé,Higiene,Cremas,Unidad,Botella,17371.35,False,1.73,False,True
+191,202500000191,A1-ABA-0191,Unilever Harinas 191,Unilever,Abarrotes,Harinas,Kilos,Paquete,12686.66,False,2.75,False,True
+192,202500000192,A1-ENL-0192,Especial P&G Verduras 192,P&G,Enlatados,Verduras,Unidad,Caja,12525.93,False,1.04,False,True
+193,202500000193,A1-LIM-0193,Especial MarcaA1 Utensilios 193,MarcaA1,Limpieza,Utensilios,Mililitros,Botella,19053.98,True,1.07,False,True
+194,202500000194,A1-LÁC-0194,Clásico Unilever Leches 194,Unilever,Lácteos,Leches,Kilos,Sobre,4223.35,False,3.89,True,True
+195,202500000195,A1-PAN-0195,Premium Unilever Repostería 195,Unilever,Panadería,Repostería,Unidad,Sobre,1952.31,False,2.22,True,True
+196,202500000196,A1-ABA-0196,Tradicional MarcaA1 Harinas 196,MarcaA1,Abarrotes,Harinas,Mililitros,Caja,7514.33,True,1.22,False,True
+197,202500000197,A1-PAN-0197,Especial MarcaA1 Galletas 197,MarcaA1,Panadería,Galletas,Kilos,Paquete,3525.64,True,2.47,True,True
+198,202500000198,A1-LÁC-0198,Clásico MarcaA1 Leches 198,MarcaA1,Lácteos,Leches,Gramos,Paquete,10891.75,True,9.41,True,True
+199,202500000199,A1-PAN-0199,Especial Unilever Pan 199,Unilever,Panadería,Pan,Libras,Sobre,5880.8,False,1.15,True,True
+200,202500000200,A1-PAN-0200,Tradicional Nestlé Repostería 200,Nestlé,Panadería,Repostería,Libras,Botella,4656.8,False,10.0,True,True
+201,202500000201,A1-LIM-0201,Premium Unilever Desinfectantes 201,Unilever,Limpieza,Desinfectantes,Mililitros,Lata,20098.86,False,1.32,False,True
+202,202500000202,A1-LIM-0202,P&G Detergentes 202,P&G,Limpieza,Detergentes,Libras,Paquete,10664.93,False,2.5,False,True
+203,202500000203,A1-ABA-0203,Tradicional Nestlé Condimentos 203,Nestlé,Abarrotes,Condimentos,Kilos,Bolsa,3545.01,False,1.7,False,True
+204,202500000204,A1-PAN-0204,Clásico MarcaLocal Pan 204,MarcaLocal,Panadería,Pan,Gramos,Botella,2828.75,False,9.23,True,True
+205,202500000205,A1-BEB-0205,Premium MarcaA1 Aguas 205,MarcaA1,Bebidas,Aguas,Libras,Sobre,3968.73,True,4.05,False,True
+206,202500000206,A1-HIG-0206,Tradicional Unilever Papel Higiénico 206,Unilever,Higiene,Papel Higiénico,Kilos,Sobre,5986.81,False,10.0,False,True
+207,202500000207,A1-LIM-0207,Especial MarcaLocal Desinfectantes 207,MarcaLocal,Limpieza,Desinfectantes,Unidad,Lata,15005.25,False,1.66,False,True
+208,202500000208,A1-ABA-0208,Tradicional Nestlé Granos 208,Nestlé,Abarrotes,Granos,Unidad,Botella,8234.64,False,1.36,False,True
+209,202500000209,A1-ABA-0209,Tradicional MarcaA1 Conservas 209,MarcaA1,Abarrotes,Conservas,Mililitros,Bolsa,9880.8,True,1.34,False,True
+210,202500000210,A1-LÁC-0210,Especial Nestlé Mantequillas 210,Nestlé,Lácteos,Mantequillas,Gramos,Paquete,2698.14,False,1.26,True,True
+211,202500000211,A1-ENL-0211,Especial P&G Pescados 211,P&G,Enlatados,Pescados,Unidad,Lata,15648.36,False,3.43,False,True
+212,202500000212,A1-LIM-0212,P&G Detergentes 212,P&G,Limpieza,Detergentes,Libras,Paquete,9866.33,False,1.37,False,True
+213,202500000213,A1-LIM-0213,Especial MarcaLocal Detergentes 213,MarcaLocal,Limpieza,Detergentes,Litros,Botella,12915.33,False,3.22,False,True
+214,202500000214,A1-LÁC-0214,Clásico Unilever Quesos 214,Unilever,Lácteos,Quesos,Unidad,Paquete,5664.15,False,2.73,True,True
+215,202500000215,A1-LIM-0215,Clásico MarcaA1 Detergentes 215,MarcaA1,Limpieza,Detergentes,Mililitros,Botella,15612.1,True,1.36,False,True
+216,202500000216,A1-ABA-0216,Clásico P&G Harinas 216,P&G,Abarrotes,Harinas,Mililitros,Caja,5835.23,False,1.09,False,True
+217,202500000217,A1-BEB-0217,Premium P&G Jugos 217,P&G,Bebidas,Jugos,Gramos,Sobre,5614.39,False,1.51,False,True
+218,202500000218,A1-BEB-0218,Nestlé Energizantes 218,Nestlé,Bebidas,Energizantes,Kilos,Lata,4783.72,False,1.95,False,True
+219,202500000219,A1-ENL-0219,Especial P&G Carnes 219,P&G,Enlatados,Carnes,Gramos,Lata,16099.46,False,1.86,False,True
+220,202500000220,A1-BEB-0220,Especial MarcaA1 Gaseosas 220,MarcaA1,Bebidas,Gaseosas,Mililitros,Paquete,4813.53,True,4.14,False,True
+221,202500000221,A1-ENL-0221,Premium Nestlé Verduras 221,Nestlé,Enlatados,Verduras,Mililitros,Lata,8927.19,False,3.9,False,True
+222,202500000222,A1-ABA-0222,Especial MarcaLocal Conservas 222,MarcaLocal,Abarrotes,Conservas,Mililitros,Bolsa,3451.29,False,1.06,False,True
+223,202500000223,A1-ABA-0223,MarcaA1 Granos 223,MarcaA1,Abarrotes,Granos,Libras,Lata,10380.1,True,1.05,False,True
+224,202500000224,A1-BEB-0224,Nestlé Gaseosas 224,Nestlé,Bebidas,Gaseosas,Litros,Caja,4698.4,False,2.49,False,True
+225,202500000225,A1-ABA-0225,MarcaA1 Condimentos 225,MarcaA1,Abarrotes,Condimentos,Gramos,Bolsa,10260.07,True,1.23,False,True
+226,202500000226,A1-ABA-0226,Especial Unilever Conservas 226,Unilever,Abarrotes,Conservas,Litros,Bolsa,4242.02,False,1.51,False,True
+227,202500000227,A1-LIM-0227,Tradicional Nestlé Desinfectantes 227,Nestlé,Limpieza,Desinfectantes,Libras,Paquete,5782.84,False,1.18,False,True
+228,202500000228,A1-ABA-0228,Especial MarcaA1 Harinas 228,MarcaA1,Abarrotes,Harinas,Libras,Lata,7366.78,True,2.8,False,True
+229,202500000229,A1-ABA-0229,Premium Nestlé Condimentos 229,Nestlé,Abarrotes,Condimentos,Litros,Sobre,11146.77,False,1.83,False,True
+230,202500000230,A1-LIM-0230,Premium Nestlé Utensilios 230,Nestlé,Limpieza,Utensilios,Kilos,Sobre,6318.24,False,4.83,False,True
+231,202500000231,A1-PAN-0231,MarcaA1 Repostería 231,MarcaA1,Panadería,Repostería,Gramos,Botella,3346.96,True,1.14,True,True
+232,202500000232,A1-ABA-0232,Clásico Nestlé Granos 232,Nestlé,Abarrotes,Granos,Mililitros,Botella,9992.87,False,1.65,False,True
+233,202500000233,A1-ABA-0233,Premium Nestlé Conservas 233,Nestlé,Abarrotes,Conservas,Mililitros,Paquete,4547.42,False,1.41,False,True
+234,202500000234,A1-ABA-0234,Especial Nestlé Conservas 234,Nestlé,Abarrotes,Conservas,Gramos,Sobre,10721.92,False,1.81,False,True
+235,202500000235,A1-ABA-0235,Tradicional MarcaA1 Granos 235,MarcaA1,Abarrotes,Granos,Kilos,Botella,10752.3,True,1.78,False,True
+236,202500000236,A1-ENL-0236,Clásico MarcaA1 Verduras 236,MarcaA1,Enlatados,Verduras,Gramos,Botella,9076.37,True,1.06,False,True
+237,202500000237,A1-ABA-0237,Clásico MarcaA1 Conservas 237,MarcaA1,Abarrotes,Conservas,Gramos,Bolsa,5304.06,True,2.36,False,True
+238,202500000238,A1-ABA-0238,Premium Unilever Condimentos 238,Unilever,Abarrotes,Condimentos,Kilos,Paquete,13133.14,False,8.77,False,True
+239,202500000239,A1-PAN-0239,MarcaA1 Pan 239,MarcaA1,Panadería,Pan,Gramos,Paquete,5802.54,True,1.21,True,True
+240,202500000240,A1-LÁC-0240,Clásico MarcaA1 Mantequillas 240,MarcaA1,Lácteos,Mantequillas,Litros,Paquete,3965.4,True,10.0,True,True
+241,202500000241,A1-PAN-0241,Premium MarcaA1 Pasteles 241,MarcaA1,Panadería,Pasteles,Libras,Botella,6187.69,True,5.6,True,True
+242,202500000242,A1-BEB-0242,Unilever Jugos 242,Unilever,Bebidas,Jugos,Mililitros,Sobre,7817.53,False,1.52,False,True
+243,202500000243,A1-PAN-0243,Clásico Nestlé Repostería 243,Nestlé,Panadería,Repostería,Mililitros,Lata,3021.02,False,8.5,True,True
+244,202500000244,A1-LÁC-0244,MarcaA1 Quesos 244,MarcaA1,Lácteos,Quesos,Libras,Lata,5994.49,True,1.54,True,True
+245,202500000245,A1-LIM-0245,MarcaA1 Utensilios 245,MarcaA1,Limpieza,Utensilios,Kilos,Lata,20562.48,True,1.01,False,True
+246,202500000246,A1-LIM-0246,MarcaA1 Desinfectantes 246,MarcaA1,Limpieza,Desinfectantes,Gramos,Botella,21337.82,True,1.24,False,True
+247,202500000247,A1-LÁC-0247,Especial Unilever Leches 247,Unilever,Lácteos,Leches,Kilos,Bolsa,8591.2,False,7.94,True,True
+248,202500000248,A1-LIM-0248,Clásico P&G Detergentes 248,P&G,Limpieza,Detergentes,Mililitros,Lata,10701.26,False,2.69,False,True
+249,202500000249,A1-ABA-0249,Premium MarcaA1 Harinas 249,MarcaA1,Abarrotes,Harinas,Gramos,Lata,12972.56,True,2.54,False,True
+250,202500000250,A1-ABA-0250,Tradicional Nestlé Condimentos 250,Nestlé,Abarrotes,Condimentos,Unidad,Lata,14165.66,False,3.43,False,True
+251,202500000251,A1-ABA-0251,Premium MarcaA1 Condimentos 251,MarcaA1,Abarrotes,Condimentos,Mililitros,Caja,5829.34,True,5.37,False,True
+252,202500000252,A1-ABA-0252,Premium P&G Granos 252,P&G,Abarrotes,Granos,Litros,Sobre,6824.22,False,3.76,False,True
+253,202500000253,A1-BEB-0253,Clásico Unilever Aguas 253,Unilever,Bebidas,Aguas,Unidad,Botella,6748.28,False,1.16,False,True
+254,202500000254,A1-ABA-0254,Clásico Unilever Conservas 254,Unilever,Abarrotes,Conservas,Litros,Lata,11352.86,False,1.09,False,True
+255,202500000255,A1-LÁC-0255,Premium P&G Mantequillas 255,P&G,Lácteos,Mantequillas,Unidad,Botella,8345.81,False,1.03,True,True
+256,202500000256,A1-BEB-0256,MarcaA1 Jugos 256,MarcaA1,Bebidas,Jugos,Litros,Paquete,7009.78,True,1.19,False,True
+257,202500000257,A1-LIM-0257,Especial Unilever Aromatizantes 257,Unilever,Limpieza,Aromatizantes,Gramos,Botella,7223.74,False,10.0,False,True
+258,202500000258,A1-LIM-0258,Tradicional Unilever Detergentes 258,Unilever,Limpieza,Detergentes,Litros,Paquete,5954.99,False,1.29,False,True
+259,202500000259,A1-BEB-0259,Tradicional P&G Energizantes 259,P&G,Bebidas,Energizantes,Kilos,Paquete,2376.84,False,3.43,False,True
+260,202500000260,A1-BEB-0260,Nestlé Gaseosas 260,Nestlé,Bebidas,Gaseosas,Gramos,Sobre,5791.73,False,1.02,False,True
+261,202500000261,A1-PAN-0261,Premium Nestlé Pasteles 261,Nestlé,Panadería,Pasteles,Kilos,Botella,3393.27,False,5.92,True,True
+262,202500000262,A1-ABA-0262,Clásico P&G Harinas 262,P&G,Abarrotes,Harinas,Litros,Sobre,9847.96,False,1.74,False,True
+263,202500000263,A1-LÁC-0263,Especial MarcaA1 Leches 263,MarcaA1,Lácteos,Leches,Unidad,Paquete,7473.1,True,3.47,True,True
+264,202500000264,A1-ABA-0264,Tradicional MarcaA1 Granos 264,MarcaA1,Abarrotes,Granos,Unidad,Sobre,7685.44,True,10.0,False,True
+265,202500000265,A1-ENL-0265,Especial MarcaA1 Pescados 265,MarcaA1,Enlatados,Pescados,Litros,Bolsa,17734.55,True,10.0,False,True
+266,202500000266,A1-LÁC-0266,Especial P&G Yogures 266,P&G,Lácteos,Yogures,Gramos,Sobre,9990.94,False,1.06,True,True
+267,202500000267,A1-BEB-0267,Especial Unilever Gaseosas 267,Unilever,Bebidas,Gaseosas,Gramos,Bolsa,6629.01,False,1.81,False,True
+268,202500000268,A1-PAN-0268,Clásico Unilever Galletas 268,Unilever,Panadería,Galletas,Litros,Lata,5049.09,False,1.14,True,True
+269,202500000269,A1-ENL-0269,Clásico P&G Pescados 269,P&G,Enlatados,Pescados,Unidad,Sobre,12844.3,False,1.85,False,True
+270,202500000270,A1-ABA-0270,Clásico MarcaA1 Conservas 270,MarcaA1,Abarrotes,Conservas,Unidad,Caja,3443.81,True,1.35,False,True
+271,202500000271,A1-ABA-0271,Especial MarcaLocal Granos 271,MarcaLocal,Abarrotes,Granos,Kilos,Lata,6787.15,False,1.18,False,True
+272,202500000272,A1-LÁC-0272,Clásico P&G Mantequillas 272,P&G,Lácteos,Mantequillas,Mililitros,Botella,4906.48,False,2.57,True,True
+273,202500000273,A1-LIM-0273,Especial Unilever Detergentes 273,Unilever,Limpieza,Detergentes,Mililitros,Bolsa,22315.97,False,1.17,False,True
+274,202500000274,A1-BEB-0274,Tradicional Unilever Aguas 274,Unilever,Bebidas,Aguas,Litros,Lata,4621.71,False,10.0,False,True
+275,202500000275,A1-BEB-0275,Clásico MarcaA1 Energizantes 275,MarcaA1,Bebidas,Energizantes,Libras,Sobre,4034.22,True,1.16,False,True
+276,202500000276,A1-LIM-0276,MarcaA1 Aromatizantes 276,MarcaA1,Limpieza,Aromatizantes,Mililitros,Bolsa,12346.94,True,1.5,False,True
+277,202500000277,A1-LÁC-0277,Nestlé Mantequillas 277,Nestlé,Lácteos,Mantequillas,Gramos,Paquete,3249.81,False,1.21,True,True
+278,202500000278,A1-ABA-0278,Premium P&G Condimentos 278,P&G,Abarrotes,Condimentos,Mililitros,Sobre,6854.54,False,4.3,False,True
+279,202500000279,A1-LIM-0279,MarcaA1 Utensilios 279,MarcaA1,Limpieza,Utensilios,Litros,Lata,11129.92,True,1.3,False,True
+280,202500000280,A1-BEB-0280,Especial Nestlé Jugos 280,Nestlé,Bebidas,Jugos,Libras,Bolsa,6138.59,False,2.26,False,True
+281,202500000281,A1-ABA-0281,Tradicional Nestlé Condimentos 281,Nestlé,Abarrotes,Condimentos,Mililitros,Sobre,10378.22,False,4.29,False,True
+282,202500000282,A1-LÁC-0282,Tradicional Nestlé Leches 282,Nestlé,Lácteos,Leches,Mililitros,Paquete,3212.89,False,1.72,True,True
+283,202500000283,A1-LIM-0283,Clásico MarcaA1 Desinfectantes 283,MarcaA1,Limpieza,Desinfectantes,Kilos,Sobre,24055.79,True,4.19,False,True
+284,202500000284,A1-PAN-0284,Premium MarcaLocal Repostería 284,MarcaLocal,Panadería,Repostería,Gramos,Sobre,1726.19,False,1.98,True,True
+285,202500000285,A1-ABA-0285,MarcaA1 Condimentos 285,MarcaA1,Abarrotes,Condimentos,Unidad,Paquete,7345.81,True,1.73,False,True
+286,202500000286,A1-BEB-0286,Especial MarcaA1 Jugos 286,MarcaA1,Bebidas,Jugos,Mililitros,Lata,6074.37,True,1.91,False,True
+287,202500000287,A1-LÁC-0287,Nestlé Leches 287,Nestlé,Lácteos,Leches,Mililitros,Lata,7952.26,False,1.39,True,True
+288,202500000288,A1-LIM-0288,Clásico MarcaA1 Utensilios 288,MarcaA1,Limpieza,Utensilios,Unidad,Bolsa,17991.21,True,1.25,False,True
+289,202500000289,A1-BEB-0289,Tradicional Unilever Jugos 289,Unilever,Bebidas,Jugos,Kilos,Bolsa,4994.26,False,1.59,False,True
+290,202500000290,A1-LIM-0290,Tradicional Nestlé Utensilios 290,Nestlé,Limpieza,Utensilios,Gramos,Paquete,20499.29,False,3.28,False,True
+291,202500000291,A1-LÁC-0291,Tradicional MarcaA1 Yogures 291,MarcaA1,Lácteos,Yogures,Gramos,Bolsa,9092.82,True,3.11,True,True
+292,202500000292,A1-ABA-0292,Tradicional P&G Harinas 292,P&G,Abarrotes,Harinas,Gramos,Sobre,13233.92,False,1.14,False,True
+293,202500000293,A1-LIM-0293,Especial P&G Aromatizantes 293,P&G,Limpieza,Aromatizantes,Litros,Botella,24945.25,False,1.13,False,True
+294,202500000294,A1-BEB-0294,Especial Nestlé Gaseosas 294,Nestlé,Bebidas,Gaseosas,Mililitros,Caja,5299.98,False,1.32,False,True
+295,202500000295,A1-LÁC-0295,P&G Quesos 295,P&G,Lácteos,Quesos,Gramos,Bolsa,10040.12,False,9.78,True,True
+296,202500000296,A1-LIM-0296,Clásico Nestlé Desinfectantes 296,Nestlé,Limpieza,Desinfectantes,Libras,Bolsa,20841.31,False,1.9,False,True
+297,202500000297,A1-ABA-0297,Especial MarcaA1 Condimentos 297,MarcaA1,Abarrotes,Condimentos,Libras,Paquete,9648.26,True,3.37,False,True
+298,202500000298,A1-PAN-0298,Premium P&G Pasteles 298,P&G,Panadería,Pasteles,Unidad,Botella,5477.66,False,1.86,True,True
+299,202500000299,A1-BEB-0299,Tradicional Nestlé Energizantes 299,Nestlé,Bebidas,Energizantes,Kilos,Lata,7997.57,False,4.0,False,True
+300,202500000300,A1-BEB-0300,Premium MarcaA1 Energizantes 300,MarcaA1,Bebidas,Energizantes,Gramos,Botella,6940.04,True,1.03,False,True
+301,202500000301,A1-ENL-0301,Nestlé Verduras 301,Nestlé,Enlatados,Verduras,Mililitros,Caja,10299.64,False,5.46,False,True
+302,202500000302,A1-ABA-0302,Clásico Unilever Harinas 302,Unilever,Abarrotes,Harinas,Libras,Paquete,12213.38,False,1.31,False,True
+303,202500000303,A1-LIM-0303,MarcaA1 Detergentes 303,MarcaA1,Limpieza,Detergentes,Gramos,Botella,21627.82,True,1.33,False,True
+304,202500000304,A1-ENL-0304,Clásico Nestlé Frutas 304,Nestlé,Enlatados,Frutas,Mililitros,Paquete,6267.54,False,1.65,False,True
+305,202500000305,A1-BEB-0305,Especial Nestlé Aguas 305,Nestlé,Bebidas,Aguas,Gramos,Sobre,7075.6,False,1.41,False,True
+306,202500000306,A1-ABA-0306,Especial MarcaLocal Condimentos 306,MarcaLocal,Abarrotes,Condimentos,Kilos,Paquete,4502.04,False,1.98,False,True
+307,202500000307,A1-LÁC-0307,Clásico Nestlé Leches 307,Nestlé,Lácteos,Leches,Kilos,Paquete,7274.44,False,1.55,True,True
+308,202500000308,A1-ENL-0308,Nestlé Frutas 308,Nestlé,Enlatados,Frutas,Litros,Paquete,6396.81,False,1.11,False,True
+309,202500000309,A1-LIM-0309,P&G Utensilios 309,P&G,Limpieza,Utensilios,Unidad,Bolsa,21850.6,False,2.98,False,True
+310,202500000310,A1-LÁC-0310,P&G Leches 310,P&G,Lácteos,Leches,Mililitros,Sobre,2931.89,False,1.87,True,True
+311,202500000311,A1-ENL-0311,Tradicional Nestlé Frutas 311,Nestlé,Enlatados,Frutas,Kilos,Sobre,14737.43,False,3.37,False,True
+312,202500000312,A1-ABA-0312,MarcaLocal Granos 312,MarcaLocal,Abarrotes,Granos,Mililitros,Sobre,8976.46,False,2.59,False,True
+313,202500000313,A1-ABA-0313,Tradicional Nestlé Condimentos 313,Nestlé,Abarrotes,Condimentos,Mililitros,Lata,8795.34,False,1.12,False,True
+314,202500000314,A1-ABA-0314,Clásico Unilever Granos 314,Unilever,Abarrotes,Granos,Libras,Lata,11263.36,False,1.46,False,True
+315,202500000315,A1-ENL-0315,Especial Nestlé Pescados 315,Nestlé,Enlatados,Pescados,Kilos,Caja,10502.19,False,10.0,False,True
+316,202500000316,A1-BEB-0316,Especial Unilever Aguas 316,Unilever,Bebidas,Aguas,Litros,Botella,7168.91,False,2.2,False,True
+317,202500000317,A1-BEB-0317,Especial MarcaLocal Energizantes 317,MarcaLocal,Bebidas,Energizantes,Kilos,Paquete,2784.6,False,2.11,False,True
+318,202500000318,A1-ABA-0318,Tradicional Unilever Granos 318,Unilever,Abarrotes,Granos,Unidad,Botella,6829.39,False,7.22,False,True
+319,202500000319,A1-ABA-0319,Premium Nestlé Conservas 319,Nestlé,Abarrotes,Conservas,Unidad,Botella,5975.03,False,10.0,False,True
+320,202500000320,A1-LÁC-0320,Tradicional MarcaLocal Mantequillas 320,MarcaLocal,Lácteos,Mantequillas,Gramos,Caja,10709.56,False,1.38,True,True
+321,202500000321,A1-LÁC-0321,Especial Nestlé Yogures 321,Nestlé,Lácteos,Yogures,Gramos,Caja,11370.64,False,1.58,True,True
+322,202500000322,A1-LIM-0322,Tradicional Unilever Aromatizantes 322,Unilever,Limpieza,Aromatizantes,Libras,Botella,24919.39,False,2.09,False,True
+323,202500000323,A1-BEB-0323,Tradicional Unilever Energizantes 323,Unilever,Bebidas,Energizantes,Kilos,Lata,2139.06,False,3.96,False,True
+324,202500000324,A1-ENL-0324,Especial Nestlé Frutas 324,Nestlé,Enlatados,Frutas,Unidad,Bolsa,7012.02,False,1.39,False,True
+325,202500000325,A1-LIM-0325,Tradicional Nestlé Utensilios 325,Nestlé,Limpieza,Utensilios,Mililitros,Paquete,14897.88,False,1.12,False,True
+326,202500000326,A1-ABA-0326,Tradicional MarcaA1 Granos 326,MarcaA1,Abarrotes,Granos,Gramos,Botella,13166.07,True,1.99,False,True
+327,202500000327,A1-LÁC-0327,Especial Unilever Yogures 327,Unilever,Lácteos,Yogures,Unidad,Lata,9756.64,False,1.06,True,True
+328,202500000328,A1-LIM-0328,Clásico MarcaA1 Detergentes 328,MarcaA1,Limpieza,Detergentes,Mililitros,Paquete,16405.63,True,2.92,False,True
+329,202500000329,A1-PAN-0329,MarcaA1 Galletas 329,MarcaA1,Panadería,Galletas,Libras,Paquete,1977.96,True,1.72,True,True
+330,202500000330,A1-ABA-0330,MarcaA1 Condimentos 330,MarcaA1,Abarrotes,Condimentos,Litros,Paquete,12903.74,True,1.38,False,True
+331,202500000331,A1-LIM-0331,Premium Unilever Detergentes 331,Unilever,Limpieza,Detergentes,Libras,Botella,7573.27,False,4.02,False,True
+332,202500000332,A1-ABA-0332,Especial Nestlé Condimentos 332,Nestlé,Abarrotes,Condimentos,Gramos,Caja,9693.98,False,5.02,False,True
+333,202500000333,A1-ENL-0333,Premium Unilever Pescados 333,Unilever,Enlatados,Pescados,Unidad,Caja,11001.09,False,1.24,False,True
+334,202500000334,A1-LÁC-0334,Nestlé Yogures 334,Nestlé,Lácteos,Yogures,Libras,Caja,10137.68,False,2.52,True,True
+335,202500000335,A1-LIM-0335,Unilever Desinfectantes 335,Unilever,Limpieza,Desinfectantes,Mililitros,Caja,11559.32,False,1.07,False,True
+336,202500000336,A1-BEB-0336,Especial P&G Energizantes 336,P&G,Bebidas,Energizantes,Kilos,Botella,7943.69,False,4.53,False,True
+337,202500000337,A1-BEB-0337,Especial MarcaLocal Energizantes 337,MarcaLocal,Bebidas,Energizantes,Libras,Bolsa,6252.44,False,2.06,False,True
+338,202500000338,A1-LIM-0338,Premium Nestlé Utensilios 338,Nestlé,Limpieza,Utensilios,Libras,Paquete,11624.79,False,1.06,False,True
+339,202500000339,A1-LÁC-0339,Premium Nestlé Yogures 339,Nestlé,Lácteos,Yogures,Kilos,Lata,10069.17,False,1.33,True,True
+340,202500000340,A1-ENL-0340,MarcaLocal Carnes 340,MarcaLocal,Enlatados,Carnes,Kilos,Caja,17538.99,False,2.81,False,True
+341,202500000341,A1-HIG-0341,Clásico Unilever Jabones 341,Unilever,Higiene,Jabones,Kilos,Sobre,12919.9,False,1.71,False,True
+342,202500000342,A1-LÁC-0342,Clásico Nestlé Mantequillas 342,Nestlé,Lácteos,Mantequillas,Unidad,Paquete,3903.87,False,1.87,True,True
+343,202500000343,A1-ABA-0343,Tradicional Unilever Granos 343,Unilever,Abarrotes,Granos,Mililitros,Lata,5289.41,False,2.08,False,True
+344,202500000344,A1-LIM-0344,Clásico Unilever Desinfectantes 344,Unilever,Limpieza,Desinfectantes,Libras,Paquete,13259.2,False,1.24,False,True
+345,202500000345,A1-ABA-0345,Premium P&G Conservas 345,P&G,Abarrotes,Conservas,Litros,Caja,13473.81,False,2.21,False,True
+346,202500000346,A1-ABA-0346,Tradicional MarcaA1 Harinas 346,MarcaA1,Abarrotes,Harinas,Kilos,Lata,9730.64,True,1.53,False,True
+347,202500000347,A1-PAN-0347,Tradicional P&G Galletas 347,P&G,Panadería,Galletas,Kilos,Botella,7718.46,False,1.55,True,True
+348,202500000348,A1-LÁC-0348,Especial MarcaA1 Yogures 348,MarcaA1,Lácteos,Yogures,Kilos,Lata,8920.75,True,1.68,True,True
+349,202500000349,A1-HIG-0349,Especial MarcaA1 Shampoos 349,MarcaA1,Higiene,Shampoos,Kilos,Botella,19274.74,True,1.45,False,True
+350,202500000350,A1-BEB-0350,Especial Unilever Jugos 350,Unilever,Bebidas,Jugos,Mililitros,Sobre,7648.91,False,1.79,False,True
+351,202500000351,A1-HIG-0351,Tradicional MarcaA1 Shampoos 351,MarcaA1,Higiene,Shampoos,Mililitros,Lata,14734.08,True,1.67,False,True
+352,202500000352,A1-PAN-0352,Especial MarcaA1 Galletas 352,MarcaA1,Panadería,Galletas,Mililitros,Bolsa,5143.17,True,9.84,True,True
+353,202500000353,A1-LÁC-0353,Tradicional MarcaA1 Mantequillas 353,MarcaA1,Lácteos,Mantequillas,Mililitros,Caja,11009.72,True,6.39,True,True
+354,202500000354,A1-ABA-0354,Premium Nestlé Condimentos 354,Nestlé,Abarrotes,Condimentos,Mililitros,Lata,3504.8,False,1.43,False,True
+355,202500000355,A1-BEB-0355,Clásico Unilever Aguas 355,Unilever,Bebidas,Aguas,Gramos,Paquete,6484.03,False,1.74,False,True
+356,202500000356,A1-HIG-0356,Especial MarcaLocal Cremas 356,MarcaLocal,Higiene,Cremas,Gramos,Bolsa,18861.41,False,5.08,False,True
+357,202500000357,A1-ABA-0357,Unilever Harinas 357,Unilever,Abarrotes,Harinas,Gramos,Sobre,5909.5,False,2.41,False,True
+358,202500000358,A1-LIM-0358,Tradicional Nestlé Desinfectantes 358,Nestlé,Limpieza,Desinfectantes,Mililitros,Sobre,6049.82,False,1.51,False,True
+359,202500000359,A1-ABA-0359,Clásico Unilever Conservas 359,Unilever,Abarrotes,Conservas,Unidad,Paquete,4206.54,False,1.55,False,True
+360,202500000360,A1-PAN-0360,Tradicional P&G Pasteles 360,P&G,Panadería,Pasteles,Libras,Sobre,4144.9,False,2.78,True,True
+361,202500000361,A1-BEB-0361,Especial Nestlé Jugos 361,Nestlé,Bebidas,Jugos,Mililitros,Botella,6535.47,False,3.34,False,True
+362,202500000362,A1-PAN-0362,Premium Nestlé Pan 362,Nestlé,Panadería,Pan,Litros,Paquete,7401.59,False,6.41,True,True
+363,202500000363,A1-ABA-0363,Premium P&G Harinas 363,P&G,Abarrotes,Harinas,Gramos,Lata,9421.83,False,1.1,False,True
+364,202500000364,A1-ABA-0364,Premium Nestlé Harinas 364,Nestlé,Abarrotes,Harinas,Libras,Lata,14207.07,False,1.15,False,True
+365,202500000365,A1-ABA-0365,Especial MarcaA1 Harinas 365,MarcaA1,Abarrotes,Harinas,Unidad,Bolsa,14239.3,True,1.33,False,True
+366,202500000366,A1-LÁC-0366,Premium MarcaA1 Yogures 366,MarcaA1,Lácteos,Yogures,Mililitros,Botella,7895.64,True,2.21,True,True
+367,202500000367,A1-PAN-0367,MarcaA1 Repostería 367,MarcaA1,Panadería,Repostería,Kilos,Lata,7929.15,True,1.34,True,True
+368,202500000368,A1-PAN-0368,Tradicional P&G Pasteles 368,P&G,Panadería,Pasteles,Mililitros,Caja,7031.89,False,1.86,True,True
+369,202500000369,A1-PAN-0369,Tradicional MarcaA1 Pan 369,MarcaA1,Panadería,Pan,Litros,Botella,3649.45,True,3.8,True,True
+370,202500000370,A1-LÁC-0370,Especial MarcaA1 Quesos 370,MarcaA1,Lácteos,Quesos,Mililitros,Paquete,2633.8,True,1.37,True,True
+371,202500000371,A1-BEB-0371,Tradicional P&G Jugos 371,P&G,Bebidas,Jugos,Libras,Paquete,3052.97,False,3.99,False,True
+372,202500000372,A1-LIM-0372,Premium MarcaA1 Utensilios 372,MarcaA1,Limpieza,Utensilios,Gramos,Caja,6734.76,True,1.27,False,True
+373,202500000373,A1-LÁC-0373,Clásico MarcaA1 Mantequillas 373,MarcaA1,Lácteos,Mantequillas,Unidad,Botella,5574.22,True,1.01,True,True
+374,202500000374,A1-ABA-0374,Especial MarcaA1 Conservas 374,MarcaA1,Abarrotes,Conservas,Mililitros,Botella,5826.26,True,1.37,False,True
+375,202500000375,A1-LIM-0375,Especial MarcaLocal Detergentes 375,MarcaLocal,Limpieza,Detergentes,Litros,Caja,10231.06,False,1.07,False,True
+376,202500000376,A1-LÁC-0376,Tradicional Nestlé Leches 376,Nestlé,Lácteos,Leches,Mililitros,Caja,8843.97,False,1.78,True,True
+377,202500000377,A1-PAN-0377,Especial MarcaLocal Repostería 377,MarcaLocal,Panadería,Repostería,Litros,Bolsa,5959.48,False,3.39,True,True
+378,202500000378,A1-ABA-0378,Clásico MarcaA1 Condimentos 378,MarcaA1,Abarrotes,Condimentos,Gramos,Caja,7410.53,True,10.0,False,True
+379,202500000379,A1-LIM-0379,Unilever Aromatizantes 379,Unilever,Limpieza,Aromatizantes,Mililitros,Lata,8063.71,False,2.12,False,True
+380,202500000380,A1-BEB-0380,Clásico P&G Energizantes 380,P&G,Bebidas,Energizantes,Gramos,Sobre,6544.1,False,8.49,False,True
+381,202500000381,A1-ABA-0381,MarcaA1 Granos 381,MarcaA1,Abarrotes,Granos,Litros,Botella,9306.08,True,1.47,False,True
+382,202500000382,A1-BEB-0382,Premium MarcaA1 Gaseosas 382,MarcaA1,Bebidas,Gaseosas,Unidad,Paquete,7503.47,True,2.6,False,True
+383,202500000383,A1-LÁC-0383,Clásico P&G Quesos 383,P&G,Lácteos,Quesos,Gramos,Botella,7940.67,False,1.46,True,True
+384,202500000384,A1-LIM-0384,Clásico MarcaA1 Aromatizantes 384,MarcaA1,Limpieza,Aromatizantes,Litros,Paquete,7324.8,True,2.5,False,True
+385,202500000385,A1-LIM-0385,Unilever Aromatizantes 385,Unilever,Limpieza,Aromatizantes,Libras,Bolsa,6818.83,False,10.0,False,True
+386,202500000386,A1-ABA-0386,Tradicional MarcaA1 Conservas 386,MarcaA1,Abarrotes,Conservas,Libras,Paquete,4583.33,True,1.58,False,True
+387,202500000387,A1-PAN-0387,Especial Unilever Pan 387,Unilever,Panadería,Pan,Litros,Bolsa,5132.18,False,1.58,True,True
+388,202500000388,A1-PAN-0388,Premium Nestlé Repostería 388,Nestlé,Panadería,Repostería,Litros,Caja,3153.97,False,1.54,True,True
+389,202500000389,A1-ENL-0389,Especial MarcaA1 Verduras 389,MarcaA1,Enlatados,Verduras,Litros,Bolsa,4634.06,True,1.11,False,True
+390,202500000390,A1-BEB-0390,Premium MarcaA1 Gaseosas 390,MarcaA1,Bebidas,Gaseosas,Libras,Bolsa,7607.5,True,4.44,False,True
+391,202500000391,A1-ABA-0391,Clásico MarcaA1 Condimentos 391,MarcaA1,Abarrotes,Condimentos,Litros,Sobre,7906.4,True,1.16,False,True
+392,202500000392,A1-BEB-0392,Tradicional MarcaA1 Energizantes 392,MarcaA1,Bebidas,Energizantes,Libras,Lata,4246.77,True,1.63,False,True
+393,202500000393,A1-PAN-0393,Nestlé Repostería 393,Nestlé,Panadería,Repostería,Gramos,Sobre,2021.62,False,1.51,True,True
+394,202500000394,A1-ABA-0394,Nestlé Condimentos 394,Nestlé,Abarrotes,Condimentos,Libras,Paquete,4423.6,False,1.6,False,True
+395,202500000395,A1-LÁC-0395,Clásico MarcaA1 Quesos 395,MarcaA1,Lácteos,Quesos,Unidad,Bolsa,9414.65,True,10.0,True,True
+396,202500000396,A1-ENL-0396,MarcaA1 Carnes 396,MarcaA1,Enlatados,Carnes,Libras,Paquete,10482.05,True,1.08,False,True
+397,202500000397,A1-ABA-0397,Clásico Unilever Conservas 397,Unilever,Abarrotes,Conservas,Libras,Botella,12880.33,False,1.08,False,True
+398,202500000398,A1-PAN-0398,Premium P&G Pasteles 398,P&G,Panadería,Pasteles,Unidad,Sobre,3291.72,False,4.22,True,True
+399,202500000399,A1-BEB-0399,Premium MarcaLocal Energizantes 399,MarcaLocal,Bebidas,Energizantes,Gramos,Caja,5689.54,False,1.28,False,True
+400,202500000400,A1-BEB-0400,Premium Nestlé Gaseosas 400,Nestlé,Bebidas,Gaseosas,Libras,Paquete,2605.38,False,6.08,False,True
+401,202500000401,A1-BEB-0401,Premium P&G Gaseosas 401,P&G,Bebidas,Gaseosas,Libras,Lata,3468.4,False,1.91,False,True
+402,202500000402,A1-HIG-0402,Premium Nestlé Shampoos 402,Nestlé,Higiene,Shampoos,Gramos,Paquete,12175.92,False,10.0,False,True
+403,202500000403,A1-HIG-0403,Nestlé Cremas 403,Nestlé,Higiene,Cremas,Mililitros,Paquete,6980.75,False,2.99,False,True
+404,202500000404,A1-BEB-0404,Clásico MarcaA1 Aguas 404,MarcaA1,Bebidas,Aguas,Litros,Paquete,3421.42,True,1.62,False,True
+405,202500000405,A1-ABA-0405,Especial MarcaA1 Harinas 405,MarcaA1,Abarrotes,Harinas,Unidad,Paquete,7962.72,True,1.29,False,True
+406,202500000406,A1-BEB-0406,Tradicional Nestlé Jugos 406,Nestlé,Bebidas,Jugos,Kilos,Lata,5755.96,False,1.35,False,True
+407,202500000407,A1-BEB-0407,Tradicional Unilever Gaseosas 407,Unilever,Bebidas,Gaseosas,Kilos,Botella,7833.74,False,1.7,False,True
+408,202500000408,A1-ENL-0408,Especial Nestlé Pescados 408,Nestlé,Enlatados,Pescados,Libras,Caja,9715.63,False,1.29,False,True
+409,202500000409,A1-BEB-0409,Clásico Unilever Energizantes 409,Unilever,Bebidas,Energizantes,Mililitros,Sobre,3445.81,False,2.44,False,True
+410,202500000410,A1-LÁC-0410,Premium Unilever Quesos 410,Unilever,Lácteos,Quesos,Kilos,Lata,10154.87,False,3.0,True,True
+411,202500000411,A1-LIM-0411,Clásico Nestlé Aromatizantes 411,Nestlé,Limpieza,Aromatizantes,Libras,Caja,16145.74,False,1.32,False,True
+412,202500000412,A1-ABA-0412,Premium Unilever Condimentos 412,Unilever,Abarrotes,Condimentos,Libras,Botella,5440.04,False,1.4,False,True
+413,202500000413,A1-ABA-0413,Clásico Unilever Granos 413,Unilever,Abarrotes,Granos,Unidad,Botella,9427.63,False,4.3,False,True
+414,202500000414,A1-LIM-0414,P&G Aromatizantes 414,P&G,Limpieza,Aromatizantes,Unidad,Bolsa,18473.44,False,4.49,False,True
+415,202500000415,A1-BEB-0415,Unilever Jugos 415,Unilever,Bebidas,Jugos,Litros,Sobre,6827.9,False,1.18,False,True
+416,202500000416,A1-ENL-0416,Especial Nestlé Frutas 416,Nestlé,Enlatados,Frutas,Mililitros,Bolsa,10711.52,False,1.16,False,True
+417,202500000417,A1-ABA-0417,Premium MarcaA1 Harinas 417,MarcaA1,Abarrotes,Harinas,Litros,Lata,14245.92,True,1.41,False,True
+418,202500000418,A1-BEB-0418,Clásico MarcaA1 Jugos 418,MarcaA1,Bebidas,Jugos,Libras,Caja,6173.76,True,3.17,False,True
+419,202500000419,A1-PAN-0419,Tradicional Nestlé Galletas 419,Nestlé,Panadería,Galletas,Libras,Paquete,6540.84,False,3.17,True,True
+420,202500000420,A1-ABA-0420,Especial P&G Condimentos 420,P&G,Abarrotes,Condimentos,Kilos,Lata,6701.07,False,1.28,False,True
+421,202500000421,A1-PAN-0421,Tradicional Nestlé Repostería 421,Nestlé,Panadería,Repostería,Mililitros,Caja,2140.95,False,4.48,True,True
+422,202500000422,A1-LIM-0422,Premium MarcaA1 Utensilios 422,MarcaA1,Limpieza,Utensilios,Kilos,Caja,11258.44,True,10.0,False,True
+423,202500000423,A1-BEB-0423,Nestlé Jugos 423,Nestlé,Bebidas,Jugos,Kilos,Paquete,2097.32,False,4.42,False,True
+424,202500000424,A1-HIG-0424,Clásico P&G Papel Higiénico 424,P&G,Higiene,Papel Higiénico,Mililitros,Caja,8018.27,False,2.59,False,True
+425,202500000425,A1-BEB-0425,Clásico P&G Energizantes 425,P&G,Bebidas,Energizantes,Libras,Paquete,5418.74,False,1.66,False,True
+426,202500000426,A1-ABA-0426,Tradicional P&G Condimentos 426,P&G,Abarrotes,Condimentos,Litros,Sobre,6087.92,False,3.17,False,True
+427,202500000427,A1-BEB-0427,Especial MarcaLocal Energizantes 427,MarcaLocal,Bebidas,Energizantes,Gramos,Caja,4764.97,False,1.44,False,True
+428,202500000428,A1-BEB-0428,Nestlé Energizantes 428,Nestlé,Bebidas,Energizantes,Litros,Bolsa,3104.29,False,1.63,False,True
+429,202500000429,A1-ABA-0429,Premium P&G Granos 429,P&G,Abarrotes,Granos,Litros,Bolsa,13068.82,False,4.86,False,True
+430,202500000430,A1-LIM-0430,Clásico Nestlé Detergentes 430,Nestlé,Limpieza,Detergentes,Unidad,Sobre,13247.84,False,1.41,False,True
+431,202500000431,A1-ABA-0431,Nestlé Harinas 431,Nestlé,Abarrotes,Harinas,Libras,Botella,3109.7,False,2.74,False,True
+432,202500000432,A1-LÁC-0432,MarcaA1 Leches 432,MarcaA1,Lácteos,Leches,Libras,Sobre,8369.43,True,2.36,True,True
+433,202500000433,A1-LIM-0433,Unilever Aromatizantes 433,Unilever,Limpieza,Aromatizantes,Kilos,Lata,5314.64,False,1.03,False,True
+434,202500000434,A1-BEB-0434,Especial Nestlé Gaseosas 434,Nestlé,Bebidas,Gaseosas,Kilos,Botella,2100.36,False,1.34,False,True
+435,202500000435,A1-ABA-0435,Tradicional MarcaA1 Granos 435,MarcaA1,Abarrotes,Granos,Gramos,Bolsa,9026.59,True,1.62,False,True
+436,202500000436,A1-ABA-0436,Clásico MarcaLocal Granos 436,MarcaLocal,Abarrotes,Granos,Gramos,Paquete,9292.62,False,1.44,False,True
+437,202500000437,A1-PAN-0437,Especial MarcaLocal Galletas 437,MarcaLocal,Panadería,Galletas,Libras,Bolsa,6798.89,False,1.13,True,True
+438,202500000438,A1-LÁC-0438,Tradicional P&G Yogures 438,P&G,Lácteos,Yogures,Kilos,Caja,11613.33,False,4.25,True,True
+439,202500000439,A1-BEB-0439,Premium Nestlé Jugos 439,Nestlé,Bebidas,Jugos,Litros,Sobre,3799.85,False,1.01,False,True
+440,202500000440,A1-BEB-0440,Tradicional MarcaLocal Gaseosas 440,MarcaLocal,Bebidas,Gaseosas,Libras,Paquete,2561.0,False,2.89,False,True
+441,202500000441,A1-ABA-0441,Premium Unilever Conservas 441,Unilever,Abarrotes,Conservas,Litros,Caja,3673.38,False,1.38,False,True
+442,202500000442,A1-ENL-0442,Tradicional MarcaA1 Verduras 442,MarcaA1,Enlatados,Verduras,Litros,Botella,10998.02,True,10.0,False,True
+443,202500000443,A1-PAN-0443,Premium MarcaA1 Pan 443,MarcaA1,Panadería,Pan,Gramos,Caja,7316.14,True,1.1,True,True
+444,202500000444,A1-PAN-0444,Premium MarcaA1 Repostería 444,MarcaA1,Panadería,Repostería,Litros,Botella,3262.12,True,1.4,True,True
+445,202500000445,A1-ENL-0445,Especial Unilever Verduras 445,Unilever,Enlatados,Verduras,Unidad,Caja,6510.96,False,2.23,False,True
+446,202500000446,A1-BEB-0446,Tradicional MarcaA1 Jugos 446,MarcaA1,Bebidas,Jugos,Unidad,Botella,6513.53,True,8.66,False,True
+447,202500000447,A1-LIM-0447,MarcaA1 Desinfectantes 447,MarcaA1,Limpieza,Desinfectantes,Libras,Sobre,16279.16,True,1.3,False,True
+448,202500000448,A1-HIG-0448,Clásico MarcaA1 Cremas 448,MarcaA1,Higiene,Cremas,Litros,Sobre,9525.39,True,9.22,False,True
+449,202500000449,A1-LÁC-0449,Especial P&G Leches 449,P&G,Lácteos,Leches,Unidad,Bolsa,7257.53,False,8.6,True,True
+450,202500000450,A1-ABA-0450,Premium P&G Conservas 450,P&G,Abarrotes,Conservas,Mililitros,Paquete,5785.73,False,4.2,False,True
+451,202500000451,A1-BEB-0451,Especial P&G Energizantes 451,P&G,Bebidas,Energizantes,Unidad,Sobre,7813.52,False,2.7,False,True
+452,202500000452,A1-LÁC-0452,Tradicional Nestlé Yogures 452,Nestlé,Lácteos,Yogures,Libras,Caja,9943.71,False,2.31,True,True
+453,202500000453,A1-LIM-0453,Tradicional Nestlé Utensilios 453,Nestlé,Limpieza,Utensilios,Libras,Caja,16060.75,False,2.52,False,True
+454,202500000454,A1-ABA-0454,MarcaA1 Conservas 454,MarcaA1,Abarrotes,Conservas,Mililitros,Caja,4028.33,True,3.44,False,True
+455,202500000455,A1-BEB-0455,Clásico MarcaLocal Gaseosas 455,MarcaLocal,Bebidas,Gaseosas,Libras,Sobre,2492.23,False,1.83,False,True
+456,202500000456,A1-ABA-0456,Especial MarcaA1 Harinas 456,MarcaA1,Abarrotes,Harinas,Mililitros,Bolsa,11875.86,True,1.18,False,True
+457,202500000457,A1-HIG-0457,Especial MarcaA1 Jabones 457,MarcaA1,Higiene,Jabones,Libras,Botella,3088.32,True,1.4,False,True
+458,202500000458,A1-ENL-0458,Premium MarcaLocal Carnes 458,MarcaLocal,Enlatados,Carnes,Gramos,Lata,5431.24,False,1.45,False,True
+459,202500000459,A1-ABA-0459,MarcaA1 Conservas 459,MarcaA1,Abarrotes,Conservas,Libras,Bolsa,9683.82,True,1.24,False,True
+460,202500000460,A1-ABA-0460,Unilever Granos 460,Unilever,Abarrotes,Granos,Unidad,Paquete,4075.43,False,2.18,False,True
+461,202500000461,A1-BEB-0461,Premium Unilever Aguas 461,Unilever,Bebidas,Aguas,Mililitros,Lata,7182.31,False,1.62,False,True
+462,202500000462,A1-PAN-0462,Unilever Repostería 462,Unilever,Panadería,Repostería,Gramos,Paquete,6564.6,False,1.83,True,True
+463,202500000463,A1-ENL-0463,Clásico Nestlé Frutas 463,Nestlé,Enlatados,Frutas,Gramos,Botella,13594.42,False,1.37,False,True
+464,202500000464,A1-ABA-0464,Clásico Nestlé Condimentos 464,Nestlé,Abarrotes,Condimentos,Unidad,Caja,6220.88,False,1.42,False,True
+465,202500000465,A1-LIM-0465,Especial P&G Aromatizantes 465,P&G,Limpieza,Aromatizantes,Libras,Bolsa,10519.24,False,2.71,False,True
+466,202500000466,A1-ABA-0466,Clásico Nestlé Condimentos 466,Nestlé,Abarrotes,Condimentos,Litros,Sobre,6020.4,False,4.72,False,True
+467,202500000467,A1-LÁC-0467,Clásico Nestlé Mantequillas 467,Nestlé,Lácteos,Mantequillas,Libras,Bolsa,8141.16,False,1.05,True,True
+468,202500000468,A1-LÁC-0468,Tradicional MarcaA1 Quesos 468,MarcaA1,Lácteos,Quesos,Mililitros,Paquete,5394.25,True,10.0,True,True
+469,202500000469,A1-ABA-0469,Especial MarcaA1 Conservas 469,MarcaA1,Abarrotes,Conservas,Libras,Botella,12648.92,True,7.33,False,True
+470,202500000470,A1-BEB-0470,Nestlé Energizantes 470,Nestlé,Bebidas,Energizantes,Gramos,Botella,6892.85,False,1.66,False,True
+471,202500000471,A1-HIG-0471,Clásico Nestlé Cremas 471,Nestlé,Higiene,Cremas,Libras,Botella,13254.59,False,2.12,False,True
+472,202500000472,A1-BEB-0472,Especial MarcaA1 Jugos 472,MarcaA1,Bebidas,Jugos,Mililitros,Sobre,7787.45,True,10.0,False,True
+473,202500000473,A1-ABA-0473,Clásico Unilever Conservas 473,Unilever,Abarrotes,Conservas,Mililitros,Lata,14613.16,False,1.04,False,True
+474,202500000474,A1-HIG-0474,Tradicional Nestlé Cremas 474,Nestlé,Higiene,Cremas,Mililitros,Bolsa,16880.41,False,10.0,False,True
+475,202500000475,A1-BEB-0475,MarcaA1 Jugos 475,MarcaA1,Bebidas,Jugos,Gramos,Sobre,5553.36,True,1.12,False,True
+476,202500000476,A1-LÁC-0476,Tradicional P&G Leches 476,P&G,Lácteos,Leches,Litros,Caja,11553.54,False,2.17,True,True
+477,202500000477,A1-LÁC-0477,Premium P&G Mantequillas 477,P&G,Lácteos,Mantequillas,Libras,Sobre,10078.01,False,2.89,True,True
+478,202500000478,A1-LIM-0478,Especial Unilever Aromatizantes 478,Unilever,Limpieza,Aromatizantes,Gramos,Botella,7783.58,False,2.08,False,True
+479,202500000479,A1-HIG-0479,Tradicional Nestlé Shampoos 479,Nestlé,Higiene,Shampoos,Unidad,Lata,15159.02,False,1.91,False,True
+480,202500000480,A1-PAN-0480,Nestlé Repostería 480,Nestlé,Panadería,Repostería,Kilos,Sobre,5284.59,False,4.42,True,True
+481,202500000481,A1-BEB-0481,Especial MarcaA1 Energizantes 481,MarcaA1,Bebidas,Energizantes,Litros,Paquete,5261.87,True,4.88,False,True
+482,202500000482,A1-ABA-0482,Clásico MarcaA1 Granos 482,MarcaA1,Abarrotes,Granos,Litros,Sobre,4312.43,True,2.08,False,True
+483,202500000483,A1-LÁC-0483,P&G Yogures 483,P&G,Lácteos,Yogures,Unidad,Paquete,4080.22,False,2.46,True,True
+484,202500000484,A1-ABA-0484,Especial MarcaLocal Conservas 484,MarcaLocal,Abarrotes,Conservas,Libras,Bolsa,14601.73,False,1.22,False,True
+485,202500000485,A1-ABA-0485,Clásico MarcaA1 Granos 485,MarcaA1,Abarrotes,Granos,Kilos,Sobre,4183.28,True,1.77,False,True
+486,202500000486,A1-PAN-0486,Tradicional P&G Pasteles 486,P&G,Panadería,Pasteles,Libras,Sobre,4397.56,False,2.97,True,True
+487,202500000487,A1-ABA-0487,Premium Nestlé Harinas 487,Nestlé,Abarrotes,Harinas,Libras,Bolsa,7139.61,False,1.86,False,True
+488,202500000488,A1-ABA-0488,Premium MarcaA1 Condimentos 488,MarcaA1,Abarrotes,Condimentos,Unidad,Sobre,7991.71,True,1.46,False,True
+489,202500000489,A1-ABA-0489,Especial Unilever Harinas 489,Unilever,Abarrotes,Harinas,Libras,Caja,7179.94,False,2.49,False,True
+490,202500000490,A1-ABA-0490,Premium Nestlé Conservas 490,Nestlé,Abarrotes,Conservas,Libras,Sobre,7179.6,False,2.04,False,True
+491,202500000491,A1-LÁC-0491,Especial P&G Mantequillas 491,P&G,Lácteos,Mantequillas,Unidad,Sobre,5529.64,False,7.41,True,True
+492,202500000492,A1-PAN-0492,Especial MarcaA1 Pan 492,MarcaA1,Panadería,Pan,Litros,Bolsa,1646.8,True,2.58,True,True
+493,202500000493,A1-ABA-0493,Clásico Nestlé Harinas 493,Nestlé,Abarrotes,Harinas,Kilos,Caja,14159.07,False,1.22,False,True
+494,202500000494,A1-ABA-0494,Tradicional P&G Harinas 494,P&G,Abarrotes,Harinas,Libras,Caja,6971.88,False,2.07,False,True
+495,202500000495,A1-LIM-0495,Clásico MarcaA1 Aromatizantes 495,MarcaA1,Limpieza,Aromatizantes,Litros,Sobre,17595.21,True,2.94,False,True
+496,202500000496,A1-LIM-0496,Nestlé Aromatizantes 496,Nestlé,Limpieza,Aromatizantes,Gramos,Lata,12911.65,False,1.37,False,True
+497,202500000497,A1-LÁC-0497,Clásico MarcaLocal Mantequillas 497,MarcaLocal,Lácteos,Mantequillas,Gramos,Botella,6193.94,False,2.19,True,True
+498,202500000498,A1-LÁC-0498,P&G Leches 498,P&G,Lácteos,Leches,Gramos,Botella,7984.81,False,6.84,True,True
+499,202500000499,A1-ENL-0499,Premium P&G Carnes 499,P&G,Enlatados,Carnes,Mililitros,Sobre,6759.04,False,1.56,False,True
+500,202500000500,A1-ABA-0500,Especial MarcaA1 Conservas 500,MarcaA1,Abarrotes,Conservas,Kilos,Lata,9332.58,True,10.0,False,True
+501,202500000501,A1-BEB-0501,Especial Nestlé Energizantes 501,Nestlé,Bebidas,Energizantes,Mililitros,Lata,5522.03,False,2.28,False,True
+502,202500000502,A1-BEB-0502,Especial P&G Jugos 502,P&G,Bebidas,Jugos,Kilos,Paquete,6882.43,False,1.21,False,True
+503,202500000503,A1-ABA-0503,Especial P&G Granos 503,P&G,Abarrotes,Granos,Unidad,Caja,11065.32,False,10.0,False,True
+504,202500000504,A1-HIG-0504,Especial P&G Cremas 504,P&G,Higiene,Cremas,Litros,Caja,4988.13,False,3.4,False,True
+505,202500000505,A1-LIM-0505,Clásico Nestlé Aromatizantes 505,Nestlé,Limpieza,Aromatizantes,Kilos,Lata,13364.78,False,1.36,False,True
+506,202500000506,A1-LÁC-0506,MarcaLocal Mantequillas 506,MarcaLocal,Lácteos,Mantequillas,Litros,Sobre,4264.66,False,1.31,True,True
+507,202500000507,A1-BEB-0507,Tradicional MarcaA1 Jugos 507,MarcaA1,Bebidas,Jugos,Mililitros,Caja,5329.48,True,1.52,False,True
+508,202500000508,A1-ABA-0508,Tradicional MarcaA1 Harinas 508,MarcaA1,Abarrotes,Harinas,Kilos,Bolsa,6774.96,True,10.0,False,True
+509,202500000509,A1-BEB-0509,Tradicional P&G Aguas 509,P&G,Bebidas,Aguas,Gramos,Caja,7711.05,False,2.33,False,True
+510,202500000510,A1-ABA-0510,MarcaA1 Conservas 510,MarcaA1,Abarrotes,Conservas,Litros,Lata,14565.95,True,1.32,False,True
+511,202500000511,A1-LIM-0511,Tradicional MarcaLocal Aromatizantes 511,MarcaLocal,Limpieza,Aromatizantes,Litros,Lata,18693.93,False,1.42,False,True
+512,202500000512,A1-LÁC-0512,P&G Mantequillas 512,P&G,Lácteos,Mantequillas,Unidad,Caja,4088.91,False,1.57,True,True
+513,202500000513,A1-LIM-0513,Clásico MarcaLocal Utensilios 513,MarcaLocal,Limpieza,Utensilios,Kilos,Botella,5653.9,False,1.52,False,True
+514,202500000514,A1-BEB-0514,Nestlé Jugos 514,Nestlé,Bebidas,Jugos,Litros,Lata,6684.44,False,1.05,False,True
+515,202500000515,A1-LÁC-0515,Especial P&G Leches 515,P&G,Lácteos,Leches,Kilos,Botella,7940.78,False,3.29,True,True
+516,202500000516,A1-PAN-0516,Tradicional MarcaA1 Pan 516,MarcaA1,Panadería,Pan,Kilos,Caja,6440.03,True,1.01,True,True
+517,202500000517,A1-BEB-0517,Clásico MarcaLocal Energizantes 517,MarcaLocal,Bebidas,Energizantes,Mililitros,Bolsa,2614.5,False,1.04,False,True
+518,202500000518,A1-ABA-0518,Premium Nestlé Conservas 518,Nestlé,Abarrotes,Conservas,Libras,Bolsa,6153.78,False,1.19,False,True
+519,202500000519,A1-ABA-0519,Nestlé Harinas 519,Nestlé,Abarrotes,Harinas,Litros,Botella,5518.54,False,2.63,False,True
+520,202500000520,A1-LIM-0520,Clásico MarcaA1 Aromatizantes 520,MarcaA1,Limpieza,Aromatizantes,Gramos,Caja,8319.63,True,2.22,False,True
+521,202500000521,A1-BEB-0521,Nestlé Gaseosas 521,Nestlé,Bebidas,Gaseosas,Mililitros,Paquete,5420.45,False,3.0,False,True
+522,202500000522,A1-LÁC-0522,Especial Unilever Quesos 522,Unilever,Lácteos,Quesos,Mililitros,Paquete,5574.71,False,4.12,True,True
+523,202500000523,A1-BEB-0523,Nestlé Aguas 523,Nestlé,Bebidas,Aguas,Litros,Bolsa,7714.38,False,2.44,False,True
+524,202500000524,A1-LÁC-0524,Tradicional MarcaA1 Quesos 524,MarcaA1,Lácteos,Quesos,Unidad,Botella,11646.33,True,3.54,True,True
+525,202500000525,A1-ABA-0525,Clásico MarcaA1 Harinas 525,MarcaA1,Abarrotes,Harinas,Gramos,Caja,11417.12,True,1.61,False,True
+526,202500000526,A1-LIM-0526,Tradicional P&G Utensilios 526,P&G,Limpieza,Utensilios,Libras,Caja,21569.64,False,5.48,False,True
+527,202500000527,A1-PAN-0527,Tradicional MarcaA1 Galletas 527,MarcaA1,Panadería,Galletas,Libras,Bolsa,5580.78,True,2.66,True,True
+528,202500000528,A1-LIM-0528,Especial MarcaA1 Detergentes 528,MarcaA1,Limpieza,Detergentes,Litros,Botella,13057.02,True,3.14,False,True
+529,202500000529,A1-BEB-0529,Especial MarcaA1 Energizantes 529,MarcaA1,Bebidas,Energizantes,Kilos,Bolsa,7701.52,True,10.0,False,True
+530,202500000530,A1-LIM-0530,Tradicional MarcaA1 Detergentes 530,MarcaA1,Limpieza,Detergentes,Litros,Sobre,19618.64,True,1.07,False,True
+531,202500000531,A1-LÁC-0531,P&G Yogures 531,P&G,Lácteos,Yogures,Libras,Caja,10576.01,False,1.42,True,True
+532,202500000532,A1-ENL-0532,Tradicional P&G Pescados 532,P&G,Enlatados,Pescados,Mililitros,Botella,15547.87,False,1.99,False,True
+533,202500000533,A1-ABA-0533,MarcaA1 Condimentos 533,MarcaA1,Abarrotes,Condimentos,Gramos,Paquete,7053.06,True,8.56,False,True
+534,202500000534,A1-LIM-0534,Premium Unilever Aromatizantes 534,Unilever,Limpieza,Aromatizantes,Unidad,Bolsa,20766.07,False,8.27,False,True
+535,202500000535,A1-ABA-0535,Clásico P&G Conservas 535,P&G,Abarrotes,Conservas,Libras,Lata,3195.38,False,2.68,False,True
+536,202500000536,A1-LÁC-0536,Tradicional Nestlé Leches 536,Nestlé,Lácteos,Leches,Gramos,Sobre,11922.46,False,2.07,True,True
+537,202500000537,A1-BEB-0537,Especial Unilever Jugos 537,Unilever,Bebidas,Jugos,Gramos,Botella,7292.89,False,1.12,False,True
+538,202500000538,A1-LÁC-0538,Especial MarcaA1 Leches 538,MarcaA1,Lácteos,Leches,Unidad,Botella,8718.59,True,1.1,True,True
+539,202500000539,A1-ABA-0539,Especial Nestlé Harinas 539,Nestlé,Abarrotes,Harinas,Litros,Sobre,3621.45,False,10.0,False,True
+540,202500000540,A1-BEB-0540,Premium Nestlé Jugos 540,Nestlé,Bebidas,Jugos,Litros,Bolsa,4575.39,False,10.0,False,True
+541,202500000541,A1-ENL-0541,Premium MarcaA1 Verduras 541,MarcaA1,Enlatados,Verduras,Gramos,Paquete,6987.9,True,2.91,False,True
+542,202500000542,A1-LÁC-0542,Tradicional Nestlé Quesos 542,Nestlé,Lácteos,Quesos,Unidad,Bolsa,7434.72,False,1.16,True,True
+543,202500000543,A1-PAN-0543,Tradicional MarcaLocal Galletas 543,MarcaLocal,Panadería,Galletas,Litros,Caja,6811.21,False,1.88,True,True
+544,202500000544,A1-ENL-0544,Tradicional MarcaLocal Pescados 544,MarcaLocal,Enlatados,Pescados,Unidad,Sobre,4991.6,False,3.58,False,True
+545,202500000545,A1-LÁC-0545,Especial Nestlé Leches 545,Nestlé,Lácteos,Leches,Mililitros,Caja,3480.41,False,10.0,True,True
+546,202500000546,A1-ABA-0546,Clásico Nestlé Conservas 546,Nestlé,Abarrotes,Conservas,Litros,Sobre,12281.53,False,10.0,False,True
+547,202500000547,A1-LIM-0547,P&G Desinfectantes 547,P&G,Limpieza,Desinfectantes,Unidad,Paquete,6368.23,False,2.17,False,True
+548,202500000548,A1-HIG-0548,Clásico P&G Shampoos 548,P&G,Higiene,Shampoos,Litros,Sobre,10481.69,False,2.11,False,True
+549,202500000549,A1-LÁC-0549,Nestlé Quesos 549,Nestlé,Lácteos,Quesos,Litros,Lata,11238.99,False,1.15,True,True
+550,202500000550,A1-LÁC-0550,Premium P&G Quesos 550,P&G,Lácteos,Quesos,Gramos,Bolsa,3323.54,False,1.03,True,True
+551,202500000551,A1-ABA-0551,Tradicional Unilever Conservas 551,Unilever,Abarrotes,Conservas,Mililitros,Caja,7218.43,False,1.39,False,True
+552,202500000552,A1-BEB-0552,Premium MarcaA1 Jugos 552,MarcaA1,Bebidas,Jugos,Gramos,Paquete,3661.81,True,1.34,False,True
+553,202500000553,A1-PAN-0553,Premium MarcaA1 Galletas 553,MarcaA1,Panadería,Galletas,Litros,Botella,6563.3,True,3.64,True,True
+554,202500000554,A1-ENL-0554,MarcaA1 Frutas 554,MarcaA1,Enlatados,Frutas,Gramos,Sobre,11248.49,True,1.65,False,True
+555,202500000555,A1-LIM-0555,Premium P&G Aromatizantes 555,P&G,Limpieza,Aromatizantes,Gramos,Lata,10910.84,False,3.93,False,True
+556,202500000556,A1-PAN-0556,Tradicional MarcaA1 Repostería 556,MarcaA1,Panadería,Repostería,Litros,Paquete,2232.83,True,1.2,True,True
+557,202500000557,A1-LÁC-0557,Premium MarcaA1 Leches 557,MarcaA1,Lácteos,Leches,Mililitros,Botella,7518.72,True,1.37,True,True
+558,202500000558,A1-ABA-0558,MarcaLocal Harinas 558,MarcaLocal,Abarrotes,Harinas,Libras,Botella,7642.06,False,3.71,False,True
+559,202500000559,A1-LÁC-0559,Premium Unilever Quesos 559,Unilever,Lácteos,Quesos,Unidad,Paquete,9745.9,False,1.58,True,True
+560,202500000560,A1-BEB-0560,Clásico Nestlé Gaseosas 560,Nestlé,Bebidas,Gaseosas,Unidad,Bolsa,2082.76,False,3.03,False,True
+561,202500000561,A1-ABA-0561,P&G Conservas 561,P&G,Abarrotes,Conservas,Libras,Lata,9079.33,False,10.0,False,True
+562,202500000562,A1-LIM-0562,Unilever Aromatizantes 562,Unilever,Limpieza,Aromatizantes,Kilos,Paquete,6648.56,False,1.3,False,True
+563,202500000563,A1-HIG-0563,Especial MarcaLocal Shampoos 563,MarcaLocal,Higiene,Shampoos,Unidad,Paquete,7716.95,False,1.85,False,True
+564,202500000564,A1-LIM-0564,Clásico MarcaA1 Desinfectantes 564,MarcaA1,Limpieza,Desinfectantes,Kilos,Botella,24486.27,True,1.57,False,True
+565,202500000565,A1-ABA-0565,Premium MarcaA1 Conservas 565,MarcaA1,Abarrotes,Conservas,Mililitros,Sobre,10037.25,True,1.04,False,True
+566,202500000566,A1-HIG-0566,Clásico MarcaA1 Papel Higiénico 566,MarcaA1,Higiene,Papel Higiénico,Unidad,Caja,15409.29,True,1.05,False,True
+567,202500000567,A1-PAN-0567,Premium Unilever Pan 567,Unilever,Panadería,Pan,Libras,Paquete,7510.08,False,3.05,True,True
+568,202500000568,A1-LÁC-0568,Clásico P&G Leches 568,P&G,Lácteos,Leches,Unidad,Bolsa,5438.26,False,3.2,True,True
+569,202500000569,A1-BEB-0569,Clásico Unilever Jugos 569,Unilever,Bebidas,Jugos,Libras,Botella,6209.0,False,4.3,False,True
+570,202500000570,A1-LIM-0570,Clásico Nestlé Utensilios 570,Nestlé,Limpieza,Utensilios,Litros,Botella,8339.26,False,1.21,False,True
+571,202500000571,A1-PAN-0571,Premium MarcaA1 Pan 571,MarcaA1,Panadería,Pan,Mililitros,Lata,6514.3,True,1.87,True,True
+572,202500000572,A1-ABA-0572,Especial P&G Condimentos 572,P&G,Abarrotes,Condimentos,Litros,Paquete,9286.25,False,1.28,False,True
+573,202500000573,A1-LÁC-0573,P&G Leches 573,P&G,Lácteos,Leches,Mililitros,Bolsa,7213.4,False,1.29,True,True
+574,202500000574,A1-LÁC-0574,Clásico Nestlé Mantequillas 574,Nestlé,Lácteos,Mantequillas,Mililitros,Caja,10663.92,False,1.22,True,True
+575,202500000575,A1-LÁC-0575,MarcaLocal Yogures 575,MarcaLocal,Lácteos,Yogures,Litros,Sobre,9846.63,False,3.51,True,True
+576,202500000576,A1-BEB-0576,MarcaA1 Gaseosas 576,MarcaA1,Bebidas,Gaseosas,Unidad,Bolsa,3370.43,True,1.69,False,True
+577,202500000577,A1-LÁC-0577,Tradicional Unilever Leches 577,Unilever,Lácteos,Leches,Mililitros,Lata,4823.24,False,3.3,True,True
+578,202500000578,A1-ABA-0578,Premium Unilever Harinas 578,Unilever,Abarrotes,Harinas,Kilos,Sobre,5147.53,False,10.0,False,True
+579,202500000579,A1-LÁC-0579,Clásico MarcaA1 Mantequillas 579,MarcaA1,Lácteos,Mantequillas,Libras,Sobre,4632.9,True,2.59,True,True
+580,202500000580,A1-BEB-0580,Premium MarcaA1 Aguas 580,MarcaA1,Bebidas,Aguas,Kilos,Botella,3627.55,True,1.4,False,True
+581,202500000581,A1-BEB-0581,Premium Unilever Gaseosas 581,Unilever,Bebidas,Gaseosas,Gramos,Caja,5012.25,False,1.73,False,True
+582,202500000582,A1-PAN-0582,Premium Nestlé Pan 582,Nestlé,Panadería,Pan,Libras,Botella,7701.52,False,1.92,True,True
+583,202500000583,A1-BEB-0583,Nestlé Aguas 583,Nestlé,Bebidas,Aguas,Libras,Bolsa,3963.81,False,4.7,False,True
+584,202500000584,A1-ENL-0584,Nestlé Carnes 584,Nestlé,Enlatados,Carnes,Mililitros,Sobre,6809.4,False,2.2,False,True
+585,202500000585,A1-LÁC-0585,Unilever Quesos 585,Unilever,Lácteos,Quesos,Libras,Caja,6907.3,False,1.02,True,True
+586,202500000586,A1-BEB-0586,Tradicional Nestlé Jugos 586,Nestlé,Bebidas,Jugos,Unidad,Caja,2903.4,False,10.0,False,True
+587,202500000587,A1-BEB-0587,Premium Nestlé Aguas 587,Nestlé,Bebidas,Aguas,Mililitros,Bolsa,5815.65,False,2.56,False,True
+588,202500000588,A1-BEB-0588,Especial MarcaA1 Energizantes 588,MarcaA1,Bebidas,Energizantes,Unidad,Caja,7094.04,True,1.75,False,True
+589,202500000589,A1-ABA-0589,Premium MarcaA1 Harinas 589,MarcaA1,Abarrotes,Harinas,Gramos,Sobre,8037.79,True,1.87,False,True
+590,202500000590,A1-LÁC-0590,Clásico Unilever Yogures 590,Unilever,Lácteos,Yogures,Kilos,Lata,3383.75,False,1.07,True,True
+591,202500000591,A1-BEB-0591,Premium MarcaA1 Aguas 591,MarcaA1,Bebidas,Aguas,Kilos,Bolsa,4750.75,True,3.05,False,True
+592,202500000592,A1-ABA-0592,Tradicional Unilever Harinas 592,Unilever,Abarrotes,Harinas,Unidad,Paquete,10646.59,False,1.61,False,True
+593,202500000593,A1-LÁC-0593,Clásico Nestlé Leches 593,Nestlé,Lácteos,Leches,Gramos,Botella,6632.34,False,6.66,True,True
+594,202500000594,A1-ABA-0594,Tradicional MarcaLocal Condimentos 594,MarcaLocal,Abarrotes,Condimentos,Litros,Sobre,13210.96,False,1.75,False,True
+595,202500000595,A1-LÁC-0595,Especial P&G Yogures 595,P&G,Lácteos,Yogures,Gramos,Bolsa,5521.55,False,2.0,True,True
+596,202500000596,A1-LIM-0596,MarcaA1 Desinfectantes 596,MarcaA1,Limpieza,Desinfectantes,Unidad,Caja,7722.24,True,6.38,False,True
+597,202500000597,A1-HIG-0597,Tradicional MarcaLocal Jabones 597,MarcaLocal,Higiene,Jabones,Mililitros,Lata,5794.37,False,4.65,False,True
+598,202500000598,A1-LÁC-0598,Clásico P&G Leches 598,P&G,Lácteos,Leches,Libras,Botella,7591.28,False,2.51,True,True
+599,202500000599,A1-ABA-0599,Premium Nestlé Conservas 599,Nestlé,Abarrotes,Conservas,Unidad,Caja,6180.1,False,5.24,False,True
+600,202500000600,A1-LIM-0600,Nestlé Utensilios 600,Nestlé,Limpieza,Utensilios,Unidad,Caja,21527.73,False,10.0,False,True
+601,202500000601,A1-HIG-0601,Clásico MarcaLocal Cremas 601,MarcaLocal,Higiene,Cremas,Mililitros,Lata,5521.5,False,9.4,False,True
+602,202500000602,A1-LIM-0602,Especial Nestlé Detergentes 602,Nestlé,Limpieza,Detergentes,Gramos,Bolsa,18543.67,False,3.88,False,True
+603,202500000603,A1-BEB-0603,Nestlé Energizantes 603,Nestlé,Bebidas,Energizantes,Litros,Paquete,7127.61,False,1.98,False,True
+604,202500000604,A1-BEB-0604,Premium Unilever Jugos 604,Unilever,Bebidas,Jugos,Gramos,Bolsa,2568.35,False,1.23,False,True
+605,202500000605,A1-LIM-0605,Clásico MarcaA1 Detergentes 605,MarcaA1,Limpieza,Detergentes,Gramos,Caja,6233.38,True,1.07,False,True
+606,202500000606,A1-PAN-0606,Premium Nestlé Repostería 606,Nestlé,Panadería,Repostería,Kilos,Paquete,3919.56,False,1.37,True,True
+607,202500000607,A1-LÁC-0607,Premium Unilever Yogures 607,Unilever,Lácteos,Yogures,Unidad,Bolsa,11215.57,False,1.05,True,True
+608,202500000608,A1-LIM-0608,Tradicional MarcaA1 Desinfectantes 608,MarcaA1,Limpieza,Desinfectantes,Gramos,Bolsa,23049.92,True,1.76,False,True
+609,202500000609,A1-LIM-0609,Tradicional MarcaA1 Utensilios 609,MarcaA1,Limpieza,Utensilios,Unidad,Caja,7450.55,True,1.09,False,True
+610,202500000610,A1-BEB-0610,Tradicional MarcaA1 Energizantes 610,MarcaA1,Bebidas,Energizantes,Libras,Bolsa,6930.11,True,3.8,False,True
+611,202500000611,A1-ABA-0611,Clásico Unilever Conservas 611,Unilever,Abarrotes,Conservas,Mililitros,Caja,11198.56,False,3.03,False,True
+612,202500000612,A1-BEB-0612,Tradicional MarcaA1 Jugos 612,MarcaA1,Bebidas,Jugos,Gramos,Bolsa,3649.89,True,1.46,False,True
+613,202500000613,A1-PAN-0613,Tradicional MarcaA1 Pasteles 613,MarcaA1,Panadería,Pasteles,Libras,Paquete,5707.31,True,1.39,True,True
+614,202500000614,A1-ENL-0614,Especial Nestlé Pescados 614,Nestlé,Enlatados,Pescados,Libras,Caja,4853.71,False,1.26,False,True
+615,202500000615,A1-ABA-0615,Unilever Conservas 615,Unilever,Abarrotes,Conservas,Gramos,Sobre,5393.49,False,1.48,False,True
+616,202500000616,A1-BEB-0616,Especial MarcaLocal Gaseosas 616,MarcaLocal,Bebidas,Gaseosas,Libras,Paquete,7936.42,False,2.88,False,True
+617,202500000617,A1-LIM-0617,Nestlé Aromatizantes 617,Nestlé,Limpieza,Aromatizantes,Kilos,Botella,11880.68,False,1.42,False,True
+618,202500000618,A1-ABA-0618,Premium MarcaA1 Conservas 618,MarcaA1,Abarrotes,Conservas,Mililitros,Paquete,6245.23,True,1.14,False,True
+619,202500000619,A1-LÁC-0619,Especial MarcaA1 Quesos 619,MarcaA1,Lácteos,Quesos,Unidad,Lata,2778.38,True,1.25,True,True
+620,202500000620,A1-LÁC-0620,Clásico Unilever Yogures 620,Unilever,Lácteos,Yogures,Gramos,Bolsa,9785.0,False,1.14,True,True
+621,202500000621,A1-PAN-0621,Especial Unilever Pasteles 621,Unilever,Panadería,Pasteles,Kilos,Sobre,5769.62,False,1.3,True,True
+622,202500000622,A1-BEB-0622,Clásico Unilever Gaseosas 622,Unilever,Bebidas,Gaseosas,Kilos,Lata,6584.3,False,3.32,False,True
+623,202500000623,A1-ABA-0623,Clásico MarcaA1 Condimentos 623,MarcaA1,Abarrotes,Condimentos,Gramos,Caja,14222.47,True,1.89,False,True
+624,202500000624,A1-BEB-0624,Especial MarcaA1 Aguas 624,MarcaA1,Bebidas,Aguas,Kilos,Bolsa,6837.26,True,2.95,False,True
+625,202500000625,A1-ENL-0625,MarcaA1 Carnes 625,MarcaA1,Enlatados,Carnes,Gramos,Paquete,17265.82,True,1.31,False,True
+626,202500000626,A1-ABA-0626,Tradicional MarcaLocal Harinas 626,MarcaLocal,Abarrotes,Harinas,Kilos,Botella,13040.36,False,10.0,False,True
+627,202500000627,A1-ABA-0627,Premium P&G Harinas 627,P&G,Abarrotes,Harinas,Unidad,Caja,8885.24,False,1.66,False,True
+628,202500000628,A1-ENL-0628,Tradicional MarcaLocal Frutas 628,MarcaLocal,Enlatados,Frutas,Unidad,Botella,4278.99,False,4.05,False,True
+629,202500000629,A1-ABA-0629,Especial P&G Harinas 629,P&G,Abarrotes,Harinas,Litros,Caja,12677.34,False,1.18,False,True
+630,202500000630,A1-LÁC-0630,Clásico Nestlé Yogures 630,Nestlé,Lácteos,Yogures,Kilos,Sobre,3065.78,False,1.24,True,True
+631,202500000631,A1-ABA-0631,Unilever Harinas 631,Unilever,Abarrotes,Harinas,Mililitros,Bolsa,12292.4,False,1.1,False,True
+632,202500000632,A1-LÁC-0632,Tradicional P&G Yogures 632,P&G,Lácteos,Yogures,Kilos,Bolsa,9193.11,False,1.56,True,True
+633,202500000633,A1-BEB-0633,Clásico Nestlé Aguas 633,Nestlé,Bebidas,Aguas,Gramos,Sobre,3810.59,False,1.69,False,True
+634,202500000634,A1-LÁC-0634,Tradicional Nestlé Mantequillas 634,Nestlé,Lácteos,Mantequillas,Litros,Botella,10022.5,False,1.34,True,True
+635,202500000635,A1-ABA-0635,Nestlé Harinas 635,Nestlé,Abarrotes,Harinas,Litros,Paquete,11486.2,False,3.35,False,True
+636,202500000636,A1-LÁC-0636,MarcaA1 Yogures 636,MarcaA1,Lácteos,Yogures,Gramos,Lata,4620.75,True,1.4,True,True
+637,202500000637,A1-LIM-0637,Especial P&G Utensilios 637,P&G,Limpieza,Utensilios,Gramos,Caja,19679.9,False,1.14,False,True
+638,202500000638,A1-LÁC-0638,MarcaLocal Leches 638,MarcaLocal,Lácteos,Leches,Libras,Paquete,11513.49,False,1.09,True,True
+639,202500000639,A1-LÁC-0639,Especial MarcaLocal Leches 639,MarcaLocal,Lácteos,Leches,Kilos,Caja,4229.78,False,1.9,True,True
+640,202500000640,A1-ABA-0640,Clásico Unilever Granos 640,Unilever,Abarrotes,Granos,Mililitros,Sobre,14240.25,False,1.96,False,True
+641,202500000641,A1-ABA-0641,Especial Nestlé Granos 641,Nestlé,Abarrotes,Granos,Gramos,Sobre,5855.95,False,3.55,False,True
+642,202500000642,A1-LIM-0642,Especial Nestlé Detergentes 642,Nestlé,Limpieza,Detergentes,Libras,Bolsa,21433.24,False,4.88,False,True
+643,202500000643,A1-BEB-0643,Premium P&G Aguas 643,P&G,Bebidas,Aguas,Mililitros,Botella,3258.11,False,1.17,False,True
+644,202500000644,A1-ENL-0644,Premium Unilever Verduras 644,Unilever,Enlatados,Verduras,Libras,Lata,14085.79,False,1.14,False,True
+645,202500000645,A1-PAN-0645,Tradicional Nestlé Repostería 645,Nestlé,Panadería,Repostería,Libras,Lata,7799.16,False,1.11,True,True
+646,202500000646,A1-ABA-0646,Premium Unilever Condimentos 646,Unilever,Abarrotes,Condimentos,Libras,Paquete,9552.29,False,1.01,False,True
+647,202500000647,A1-LIM-0647,Premium MarcaA1 Desinfectantes 647,MarcaA1,Limpieza,Desinfectantes,Unidad,Botella,8253.13,True,1.66,False,True
+648,202500000648,A1-BEB-0648,Premium Nestlé Gaseosas 648,Nestlé,Bebidas,Gaseosas,Unidad,Botella,3912.3,False,1.19,False,True
+649,202500000649,A1-ABA-0649,Clásico Unilever Harinas 649,Unilever,Abarrotes,Harinas,Litros,Bolsa,13655.18,False,1.59,False,True
+650,202500000650,A1-LÁC-0650,MarcaA1 Leches 650,MarcaA1,Lácteos,Leches,Libras,Sobre,5710.53,True,1.02,True,True
+651,202500000651,A1-ABA-0651,Clásico Nestlé Granos 651,Nestlé,Abarrotes,Granos,Kilos,Lata,8175.88,False,1.09,False,True
+652,202500000652,A1-PAN-0652,Especial Nestlé Pasteles 652,Nestlé,Panadería,Pasteles,Gramos,Caja,1848.11,False,1.36,True,True
+653,202500000653,A1-BEB-0653,MarcaA1 Energizantes 653,MarcaA1,Bebidas,Energizantes,Mililitros,Sobre,6183.18,True,2.32,False,True
+654,202500000654,A1-LIM-0654,Premium Nestlé Utensilios 654,Nestlé,Limpieza,Utensilios,Unidad,Lata,10948.01,False,1.07,False,True
+655,202500000655,A1-PAN-0655,Especial MarcaLocal Repostería 655,MarcaLocal,Panadería,Repostería,Unidad,Lata,2498.33,False,1.02,True,True
+656,202500000656,A1-LÁC-0656,P&G Leches 656,P&G,Lácteos,Leches,Libras,Caja,5298.22,False,1.09,True,True
+657,202500000657,A1-PAN-0657,Clásico Unilever Pan 657,Unilever,Panadería,Pan,Litros,Botella,1667.28,False,1.77,True,True
+658,202500000658,A1-HIG-0658,Premium MarcaA1 Jabones 658,MarcaA1,Higiene,Jabones,Mililitros,Lata,11050.7,True,1.31,False,True
+659,202500000659,A1-BEB-0659,Especial MarcaA1 Energizantes 659,MarcaA1,Bebidas,Energizantes,Unidad,Sobre,4934.58,True,1.58,False,True
+660,202500000660,A1-HIG-0660,Tradicional MarcaA1 Papel Higiénico 660,MarcaA1,Higiene,Papel Higiénico,Mililitros,Caja,6142.98,True,6.59,False,True
+661,202500000661,A1-PAN-0661,Tradicional Nestlé Repostería 661,Nestlé,Panadería,Repostería,Libras,Botella,1790.01,False,2.65,True,True
+662,202500000662,A1-HIG-0662,Nestlé Shampoos 662,Nestlé,Higiene,Shampoos,Unidad,Caja,17230.34,False,1.27,False,True
+663,202500000663,A1-ABA-0663,Especial MarcaLocal Granos 663,MarcaLocal,Abarrotes,Granos,Kilos,Lata,4028.49,False,1.07,False,True
+664,202500000664,A1-BEB-0664,Tradicional MarcaA1 Jugos 664,MarcaA1,Bebidas,Jugos,Kilos,Lata,5321.61,True,3.05,False,True
+665,202500000665,A1-ENL-0665,Clásico Nestlé Pescados 665,Nestlé,Enlatados,Pescados,Libras,Botella,12018.0,False,3.13,False,True
+666,202500000666,A1-LIM-0666,Premium Nestlé Detergentes 666,Nestlé,Limpieza,Detergentes,Kilos,Paquete,12896.09,False,2.96,False,True
+667,202500000667,A1-BEB-0667,Tradicional MarcaA1 Jugos 667,MarcaA1,Bebidas,Jugos,Gramos,Caja,2721.69,True,3.4,False,True
+668,202500000668,A1-LIM-0668,Clásico Nestlé Desinfectantes 668,Nestlé,Limpieza,Desinfectantes,Unidad,Lata,21169.21,False,4.92,False,True
+669,202500000669,A1-ABA-0669,Tradicional Nestlé Granos 669,Nestlé,Abarrotes,Granos,Gramos,Sobre,14859.36,False,1.13,False,True
+670,202500000670,A1-LIM-0670,Especial MarcaA1 Desinfectantes 670,MarcaA1,Limpieza,Desinfectantes,Mililitros,Sobre,21682.16,True,1.49,False,True
+671,202500000671,A1-ABA-0671,Unilever Granos 671,Unilever,Abarrotes,Granos,Libras,Paquete,4044.33,False,1.14,False,True
+672,202500000672,A1-LIM-0672,Nestlé Utensilios 672,Nestlé,Limpieza,Utensilios,Libras,Bolsa,22132.48,False,1.41,False,True
+673,202500000673,A1-BEB-0673,Clásico Nestlé Energizantes 673,Nestlé,Bebidas,Energizantes,Gramos,Paquete,2675.11,False,5.31,False,True
+674,202500000674,A1-BEB-0674,MarcaA1 Gaseosas 674,MarcaA1,Bebidas,Gaseosas,Unidad,Botella,7549.57,True,1.12,False,True
+675,202500000675,A1-BEB-0675,Especial MarcaA1 Aguas 675,MarcaA1,Bebidas,Aguas,Libras,Sobre,7267.36,True,1.3,False,True
+676,202500000676,A1-LÁC-0676,Tradicional MarcaA1 Mantequillas 676,MarcaA1,Lácteos,Mantequillas,Unidad,Caja,7934.22,True,2.1,True,True
+677,202500000677,A1-ENL-0677,Unilever Carnes 677,Unilever,Enlatados,Carnes,Kilos,Sobre,9641.64,False,1.48,False,True
+678,202500000678,A1-LÁC-0678,Especial MarcaLocal Mantequillas 678,MarcaLocal,Lácteos,Mantequillas,Litros,Caja,2868.43,False,1.44,True,True
+679,202500000679,A1-ABA-0679,Especial Nestlé Granos 679,Nestlé,Abarrotes,Granos,Mililitros,Bolsa,11949.0,False,1.9,False,True
+680,202500000680,A1-ABA-0680,Especial Unilever Condimentos 680,Unilever,Abarrotes,Condimentos,Mililitros,Botella,12808.63,False,1.04,False,True
+681,202500000681,A1-ENL-0681,Premium MarcaA1 Pescados 681,MarcaA1,Enlatados,Pescados,Gramos,Caja,16015.29,True,1.08,False,True
+682,202500000682,A1-ABA-0682,Tradicional MarcaA1 Condimentos 682,MarcaA1,Abarrotes,Condimentos,Mililitros,Botella,14690.63,True,1.4,False,True
+683,202500000683,A1-ABA-0683,Premium MarcaA1 Conservas 683,MarcaA1,Abarrotes,Conservas,Gramos,Lata,10259.75,True,1.16,False,True
+684,202500000684,A1-LIM-0684,Tradicional Nestlé Desinfectantes 684,Nestlé,Limpieza,Desinfectantes,Litros,Lata,23268.66,False,2.18,False,True
+685,202500000685,A1-LIM-0685,MarcaA1 Utensilios 685,MarcaA1,Limpieza,Utensilios,Gramos,Bolsa,21420.35,True,1.01,False,True
+686,202500000686,A1-ABA-0686,Tradicional P&G Condimentos 686,P&G,Abarrotes,Condimentos,Gramos,Paquete,11514.83,False,10.0,False,True
+687,202500000687,A1-BEB-0687,Clásico Nestlé Gaseosas 687,Nestlé,Bebidas,Gaseosas,Unidad,Caja,3042.42,False,10.0,False,True
+688,202500000688,A1-LÁC-0688,Especial P&G Leches 688,P&G,Lácteos,Leches,Litros,Caja,6836.26,False,8.39,True,True
+689,202500000689,A1-BEB-0689,Tradicional P&G Aguas 689,P&G,Bebidas,Aguas,Kilos,Lata,4210.11,False,3.8,False,True
+690,202500000690,A1-LIM-0690,Clásico MarcaLocal Detergentes 690,MarcaLocal,Limpieza,Detergentes,Mililitros,Lata,18623.49,False,1.24,False,True
+691,202500000691,A1-HIG-0691,Tradicional P&G Papel Higiénico 691,P&G,Higiene,Papel Higiénico,Kilos,Paquete,6018.92,False,1.14,False,True
+692,202500000692,A1-LÁC-0692,Especial MarcaA1 Yogures 692,MarcaA1,Lácteos,Yogures,Litros,Sobre,5770.37,True,1.71,True,True
+693,202500000693,A1-PAN-0693,Tradicional Unilever Pan 693,Unilever,Panadería,Pan,Unidad,Caja,3352.95,False,10.0,True,True
+694,202500000694,A1-ABA-0694,Clásico MarcaA1 Harinas 694,MarcaA1,Abarrotes,Harinas,Litros,Caja,13285.33,True,1.46,False,True
+695,202500000695,A1-ABA-0695,Nestlé Condimentos 695,Nestlé,Abarrotes,Condimentos,Unidad,Sobre,10819.05,False,1.1,False,True
+696,202500000696,A1-LIM-0696,Clásico Nestlé Detergentes 696,Nestlé,Limpieza,Detergentes,Litros,Caja,14481.94,False,10.0,False,True
+697,202500000697,A1-LIM-0697,P&G Detergentes 697,P&G,Limpieza,Detergentes,Mililitros,Sobre,9475.4,False,1.55,False,True
+698,202500000698,A1-LIM-0698,Tradicional Nestlé Utensilios 698,Nestlé,Limpieza,Utensilios,Mililitros,Lata,13476.14,False,1.38,False,True
+699,202500000699,A1-LIM-0699,Especial Nestlé Utensilios 699,Nestlé,Limpieza,Utensilios,Litros,Paquete,9364.18,False,1.25,False,True
+700,202500000700,A1-LIM-0700,Premium Unilever Aromatizantes 700,Unilever,Limpieza,Aromatizantes,Kilos,Sobre,16689.74,False,1.93,False,True
+701,202500000701,A1-PAN-0701,MarcaA1 Galletas 701,MarcaA1,Panadería,Galletas,Kilos,Botella,5149.47,True,1.63,True,True
+702,202500000702,A1-PAN-0702,Tradicional MarcaLocal Galletas 702,MarcaLocal,Panadería,Galletas,Unidad,Botella,5948.69,False,10.0,True,True
+703,202500000703,A1-ABA-0703,Especial Nestlé Condimentos 703,Nestlé,Abarrotes,Condimentos,Mililitros,Sobre,10687.14,False,1.08,False,True
+704,202500000704,A1-PAN-0704,Unilever Galletas 704,Unilever,Panadería,Galletas,Gramos,Bolsa,2724.34,False,1.36,True,True
+705,202500000705,A1-ENL-0705,Clásico MarcaA1 Pescados 705,MarcaA1,Enlatados,Pescados,Litros,Bolsa,13247.42,True,1.61,False,True
+706,202500000706,A1-LÁC-0706,Especial MarcaA1 Mantequillas 706,MarcaA1,Lácteos,Mantequillas,Libras,Lata,11975.96,True,3.2,True,True
+707,202500000707,A1-PAN-0707,MarcaA1 Repostería 707,MarcaA1,Panadería,Repostería,Litros,Paquete,6288.76,True,1.15,True,True
+708,202500000708,A1-LIM-0708,Clásico Unilever Desinfectantes 708,Unilever,Limpieza,Desinfectantes,Litros,Paquete,11863.34,False,1.47,False,True
+709,202500000709,A1-ENL-0709,Especial P&G Pescados 709,P&G,Enlatados,Pescados,Kilos,Botella,16691.37,False,1.05,False,True
+710,202500000710,A1-LIM-0710,Unilever Desinfectantes 710,Unilever,Limpieza,Desinfectantes,Gramos,Botella,21812.77,False,1.12,False,True
+711,202500000711,A1-BEB-0711,Especial MarcaA1 Gaseosas 711,MarcaA1,Bebidas,Gaseosas,Litros,Paquete,4824.69,True,1.22,False,True
+712,202500000712,A1-HIG-0712,Especial Nestlé Shampoos 712,Nestlé,Higiene,Shampoos,Litros,Bolsa,19097.7,False,2.25,False,True
+713,202500000713,A1-BEB-0713,Especial MarcaLocal Jugos 713,MarcaLocal,Bebidas,Jugos,Libras,Botella,4131.7,False,1.27,False,True
+714,202500000714,A1-ABA-0714,Especial MarcaLocal Condimentos 714,MarcaLocal,Abarrotes,Condimentos,Libras,Bolsa,6126.71,False,1.8,False,True
+715,202500000715,A1-LIM-0715,Nestlé Aromatizantes 715,Nestlé,Limpieza,Aromatizantes,Kilos,Paquete,6073.54,False,6.34,False,True
+716,202500000716,A1-BEB-0716,Clásico MarcaA1 Gaseosas 716,MarcaA1,Bebidas,Gaseosas,Kilos,Bolsa,4833.32,True,2.46,False,True
+717,202500000717,A1-LIM-0717,Tradicional Unilever Aromatizantes 717,Unilever,Limpieza,Aromatizantes,Unidad,Caja,15596.77,False,1.11,False,True
+718,202500000718,A1-ABA-0718,Especial Unilever Harinas 718,Unilever,Abarrotes,Harinas,Libras,Paquete,14908.17,False,1.46,False,True
+719,202500000719,A1-LÁC-0719,Clásico MarcaA1 Mantequillas 719,MarcaA1,Lácteos,Mantequillas,Unidad,Lata,3860.63,True,7.21,True,True
+720,202500000720,A1-LÁC-0720,Clásico P&G Yogures 720,P&G,Lácteos,Yogures,Mililitros,Sobre,8494.81,False,1.09,True,True
+721,202500000721,A1-LIM-0721,Especial Nestlé Detergentes 721,Nestlé,Limpieza,Detergentes,Gramos,Caja,5094.27,False,1.24,False,True
+722,202500000722,A1-LIM-0722,Premium MarcaA1 Desinfectantes 722,MarcaA1,Limpieza,Desinfectantes,Gramos,Paquete,14791.54,True,1.24,False,True
+723,202500000723,A1-LIM-0723,Tradicional Nestlé Aromatizantes 723,Nestlé,Limpieza,Aromatizantes,Libras,Lata,17669.75,False,1.17,False,True
+724,202500000724,A1-LIM-0724,Unilever Aromatizantes 724,Unilever,Limpieza,Aromatizantes,Gramos,Sobre,5093.38,False,5.94,False,True
+725,202500000725,A1-LIM-0725,Especial Nestlé Utensilios 725,Nestlé,Limpieza,Utensilios,Kilos,Caja,24001.37,False,10.0,False,True
+726,202500000726,A1-LIM-0726,Clásico Unilever Detergentes 726,Unilever,Limpieza,Detergentes,Gramos,Sobre,18534.96,False,10.0,False,True
+727,202500000727,A1-BEB-0727,Premium MarcaLocal Aguas 727,MarcaLocal,Bebidas,Aguas,Libras,Paquete,3872.55,False,3.42,False,True
+728,202500000728,A1-ABA-0728,Premium Nestlé Condimentos 728,Nestlé,Abarrotes,Condimentos,Mililitros,Botella,5004.24,False,1.91,False,True
+729,202500000729,A1-HIG-0729,Nestlé Papel Higiénico 729,Nestlé,Higiene,Papel Higiénico,Kilos,Botella,15373.14,False,1.18,False,True
+730,202500000730,A1-BEB-0730,Clásico MarcaA1 Energizantes 730,MarcaA1,Bebidas,Energizantes,Mililitros,Lata,7327.84,True,1.13,False,True
+731,202500000731,A1-BEB-0731,Clásico Unilever Aguas 731,Unilever,Bebidas,Aguas,Libras,Bolsa,6500.69,False,5.94,False,True
+732,202500000732,A1-LÁC-0732,Clásico Unilever Quesos 732,Unilever,Lácteos,Quesos,Gramos,Sobre,4631.05,False,1.42,True,True
+733,202500000733,A1-PAN-0733,Clásico P&G Pan 733,P&G,Panadería,Pan,Unidad,Botella,5333.0,False,1.0,True,True
+734,202500000734,A1-BEB-0734,Especial MarcaA1 Gaseosas 734,MarcaA1,Bebidas,Gaseosas,Kilos,Paquete,4251.15,True,4.58,False,True
+735,202500000735,A1-LÁC-0735,Premium Nestlé Leches 735,Nestlé,Lácteos,Leches,Litros,Bolsa,8142.28,False,2.43,True,True
+736,202500000736,A1-LIM-0736,Premium Unilever Detergentes 736,Unilever,Limpieza,Detergentes,Libras,Lata,5964.7,False,1.14,False,True
+737,202500000737,A1-ABA-0737,Especial P&G Conservas 737,P&G,Abarrotes,Conservas,Libras,Sobre,4483.14,False,4.15,False,True
+738,202500000738,A1-ABA-0738,Premium MarcaA1 Harinas 738,MarcaA1,Abarrotes,Harinas,Mililitros,Lata,5465.94,True,2.56,False,True
+739,202500000739,A1-LÁC-0739,Especial Unilever Leches 739,Unilever,Lácteos,Leches,Kilos,Paquete,8793.59,False,2.41,True,True
+740,202500000740,A1-LIM-0740,Premium MarcaA1 Desinfectantes 740,MarcaA1,Limpieza,Desinfectantes,Kilos,Sobre,13376.52,True,4.77,False,True
+741,202500000741,A1-ABA-0741,Premium MarcaA1 Granos 741,MarcaA1,Abarrotes,Granos,Libras,Caja,6392.48,True,6.59,False,True
+742,202500000742,A1-ENL-0742,P&G Frutas 742,P&G,Enlatados,Frutas,Gramos,Botella,14891.42,False,2.01,False,True
+743,202500000743,A1-BEB-0743,Premium Nestlé Energizantes 743,Nestlé,Bebidas,Energizantes,Kilos,Lata,3772.11,False,1.27,False,True
+744,202500000744,A1-BEB-0744,Tradicional Nestlé Jugos 744,Nestlé,Bebidas,Jugos,Mililitros,Caja,6129.22,False,4.69,False,True
+745,202500000745,A1-PAN-0745,Premium MarcaLocal Pan 745,MarcaLocal,Panadería,Pan,Unidad,Paquete,1582.87,False,1.17,True,True
+746,202500000746,A1-LIM-0746,Premium MarcaA1 Aromatizantes 746,MarcaA1,Limpieza,Aromatizantes,Kilos,Bolsa,7982.89,True,1.34,False,True
+747,202500000747,A1-LIM-0747,Clásico MarcaA1 Detergentes 747,MarcaA1,Limpieza,Detergentes,Libras,Botella,23095.59,True,10.0,False,True
+748,202500000748,A1-BEB-0748,Premium MarcaLocal Aguas 748,MarcaLocal,Bebidas,Aguas,Gramos,Bolsa,4785.66,False,1.01,False,True
+749,202500000749,A1-ABA-0749,Especial Nestlé Condimentos 749,Nestlé,Abarrotes,Condimentos,Libras,Sobre,7322.58,False,1.02,False,True
+750,202500000750,A1-LIM-0750,Premium MarcaLocal Detergentes 750,MarcaLocal,Limpieza,Detergentes,Unidad,Caja,6899.97,False,1.32,False,True
+751,202500000751,A1-ABA-0751,Tradicional Unilever Harinas 751,Unilever,Abarrotes,Harinas,Kilos,Botella,6943.93,False,2.93,False,True
+752,202500000752,A1-BEB-0752,Especial Nestlé Gaseosas 752,Nestlé,Bebidas,Gaseosas,Gramos,Bolsa,4235.73,False,2.29,False,True
+753,202500000753,A1-ABA-0753,Tradicional Nestlé Conservas 753,Nestlé,Abarrotes,Conservas,Mililitros,Lata,7803.0,False,5.08,False,True
+754,202500000754,A1-PAN-0754,Clásico Nestlé Repostería 754,Nestlé,Panadería,Repostería,Unidad,Caja,6699.34,False,1.24,True,True
+755,202500000755,A1-ABA-0755,Clásico MarcaA1 Granos 755,MarcaA1,Abarrotes,Granos,Unidad,Lata,14778.83,True,1.03,False,True
+756,202500000756,A1-LÁC-0756,Tradicional MarcaA1 Mantequillas 756,MarcaA1,Lácteos,Mantequillas,Gramos,Paquete,10121.52,True,6.6,True,True
+757,202500000757,A1-ABA-0757,P&G Conservas 757,P&G,Abarrotes,Conservas,Unidad,Sobre,12349.97,False,1.64,False,True
+758,202500000758,A1-ABA-0758,Tradicional MarcaA1 Harinas 758,MarcaA1,Abarrotes,Harinas,Unidad,Lata,8796.96,True,1.21,False,True
+759,202500000759,A1-PAN-0759,Especial MarcaA1 Repostería 759,MarcaA1,Panadería,Repostería,Litros,Botella,1798.82,True,2.88,True,True
+760,202500000760,A1-BEB-0760,P&G Gaseosas 760,P&G,Bebidas,Gaseosas,Litros,Paquete,6227.41,False,2.33,False,True
+761,202500000761,A1-BEB-0761,Especial MarcaLocal Jugos 761,MarcaLocal,Bebidas,Jugos,Kilos,Paquete,7867.37,False,1.04,False,True
+762,202500000762,A1-PAN-0762,Clásico MarcaA1 Pan 762,MarcaA1,Panadería,Pan,Libras,Botella,4313.51,True,1.19,True,True
+763,202500000763,A1-PAN-0763,Unilever Repostería 763,Unilever,Panadería,Repostería,Kilos,Bolsa,2466.25,False,2.74,True,True
+764,202500000764,A1-LIM-0764,Clásico Nestlé Detergentes 764,Nestlé,Limpieza,Detergentes,Kilos,Lata,17867.97,False,1.19,False,True
+765,202500000765,A1-BEB-0765,Premium Nestlé Energizantes 765,Nestlé,Bebidas,Energizantes,Libras,Botella,7216.49,False,1.41,False,True
+766,202500000766,A1-LIM-0766,Especial MarcaA1 Desinfectantes 766,MarcaA1,Limpieza,Desinfectantes,Unidad,Paquete,11617.9,True,2.28,False,True
+767,202500000767,A1-ABA-0767,Tradicional P&G Harinas 767,P&G,Abarrotes,Harinas,Libras,Caja,9605.95,False,1.26,False,True
+768,202500000768,A1-ABA-0768,Unilever Granos 768,Unilever,Abarrotes,Granos,Libras,Bolsa,8509.14,False,10.0,False,True
+769,202500000769,A1-ABA-0769,Premium MarcaA1 Conservas 769,MarcaA1,Abarrotes,Conservas,Libras,Sobre,8364.82,True,1.02,False,True
+770,202500000770,A1-ABA-0770,Tradicional P&G Granos 770,P&G,Abarrotes,Granos,Unidad,Paquete,4231.72,False,10.0,False,True
+771,202500000771,A1-ABA-0771,Unilever Granos 771,Unilever,Abarrotes,Granos,Kilos,Sobre,12910.91,False,1.21,False,True
+772,202500000772,A1-BEB-0772,P&G Aguas 772,P&G,Bebidas,Aguas,Gramos,Sobre,7340.67,False,2.23,False,True
+773,202500000773,A1-ABA-0773,Especial Unilever Conservas 773,Unilever,Abarrotes,Conservas,Unidad,Caja,14404.26,False,1.78,False,True
+774,202500000774,A1-ABA-0774,MarcaA1 Conservas 774,MarcaA1,Abarrotes,Conservas,Kilos,Lata,6983.67,True,2.49,False,True
+775,202500000775,A1-BEB-0775,Premium P&G Aguas 775,P&G,Bebidas,Aguas,Unidad,Sobre,6295.48,False,4.62,False,True
+776,202500000776,A1-PAN-0776,Especial P&G Pasteles 776,P&G,Panadería,Pasteles,Litros,Botella,1514.28,False,1.73,True,True
+777,202500000777,A1-BEB-0777,Premium MarcaA1 Aguas 777,MarcaA1,Bebidas,Aguas,Gramos,Lata,6212.58,True,1.75,False,True
+778,202500000778,A1-ENL-0778,Tradicional Unilever Frutas 778,Unilever,Enlatados,Frutas,Unidad,Botella,15505.74,False,1.82,False,True
+779,202500000779,A1-BEB-0779,Tradicional Nestlé Jugos 779,Nestlé,Bebidas,Jugos,Gramos,Lata,3125.26,False,1.71,False,True
+780,202500000780,A1-ABA-0780,Premium MarcaA1 Harinas 780,MarcaA1,Abarrotes,Harinas,Libras,Bolsa,11601.45,True,1.99,False,True
+781,202500000781,A1-ABA-0781,Tradicional MarcaLocal Granos 781,MarcaLocal,Abarrotes,Granos,Libras,Sobre,12265.74,False,1.08,False,True
+782,202500000782,A1-ABA-0782,Premium P&G Harinas 782,P&G,Abarrotes,Harinas,Kilos,Sobre,14566.26,False,1.18,False,True
+783,202500000783,A1-ENL-0783,Tradicional Unilever Verduras 783,Unilever,Enlatados,Verduras,Kilos,Lata,11745.17,False,1.06,False,True
+784,202500000784,A1-LÁC-0784,Clásico Unilever Quesos 784,Unilever,Lácteos,Quesos,Litros,Caja,9072.27,False,2.58,True,True
+785,202500000785,A1-PAN-0785,Unilever Pan 785,Unilever,Panadería,Pan,Kilos,Botella,4018.14,False,10.0,True,True
+786,202500000786,A1-LIM-0786,Unilever Aromatizantes 786,Unilever,Limpieza,Aromatizantes,Litros,Caja,13373.29,False,10.0,False,True
+787,202500000787,A1-BEB-0787,Especial Unilever Aguas 787,Unilever,Bebidas,Aguas,Mililitros,Lata,4387.22,False,3.58,False,True
+788,202500000788,A1-LÁC-0788,MarcaLocal Quesos 788,MarcaLocal,Lácteos,Quesos,Litros,Sobre,3812.71,False,1.08,True,True
+789,202500000789,A1-ABA-0789,Nestlé Condimentos 789,Nestlé,Abarrotes,Condimentos,Mililitros,Sobre,13116.89,False,5.09,False,True
+790,202500000790,A1-BEB-0790,MarcaA1 Jugos 790,MarcaA1,Bebidas,Jugos,Litros,Botella,3205.33,True,1.25,False,True
+791,202500000791,A1-BEB-0791,Clásico Unilever Aguas 791,Unilever,Bebidas,Aguas,Litros,Sobre,7527.15,False,10.0,False,True
+792,202500000792,A1-LÁC-0792,Especial Unilever Quesos 792,Unilever,Lácteos,Quesos,Litros,Bolsa,7286.99,False,10.0,True,True
+793,202500000793,A1-LÁC-0793,Nestlé Yogures 793,Nestlé,Lácteos,Yogures,Kilos,Sobre,7841.66,False,7.57,True,True
+794,202500000794,A1-ABA-0794,MarcaA1 Conservas 794,MarcaA1,Abarrotes,Conservas,Mililitros,Lata,11090.92,True,1.43,False,True
+795,202500000795,A1-PAN-0795,Premium Unilever Pan 795,Unilever,Panadería,Pan,Libras,Caja,4897.74,False,1.06,True,True
+796,202500000796,A1-BEB-0796,Clásico MarcaA1 Gaseosas 796,MarcaA1,Bebidas,Gaseosas,Mililitros,Caja,6021.53,True,10.0,False,True
+797,202500000797,A1-PAN-0797,Clásico Unilever Galletas 797,Unilever,Panadería,Galletas,Unidad,Sobre,5942.04,False,2.0,True,True
+798,202500000798,A1-LIM-0798,Nestlé Utensilios 798,Nestlé,Limpieza,Utensilios,Unidad,Botella,9080.02,False,1.98,False,True
+799,202500000799,A1-LÁC-0799,Nestlé Mantequillas 799,Nestlé,Lácteos,Mantequillas,Gramos,Sobre,3473.56,False,2.68,True,True
+800,202500000800,A1-ABA-0800,Especial MarcaA1 Conservas 800,MarcaA1,Abarrotes,Conservas,Litros,Sobre,5851.15,True,1.22,False,True
+801,202500000801,A1-LIM-0801,Tradicional MarcaLocal Detergentes 801,MarcaLocal,Limpieza,Detergentes,Libras,Sobre,23529.7,False,1.76,False,True
+802,202500000802,A1-ABA-0802,Premium MarcaA1 Condimentos 802,MarcaA1,Abarrotes,Condimentos,Unidad,Sobre,14590.0,True,1.72,False,True
+803,202500000803,A1-PAN-0803,Tradicional Nestlé Galletas 803,Nestlé,Panadería,Galletas,Gramos,Sobre,2820.07,False,2.59,True,True
+804,202500000804,A1-PAN-0804,MarcaA1 Galletas 804,MarcaA1,Panadería,Galletas,Litros,Paquete,6408.2,True,2.25,True,True
+805,202500000805,A1-ENL-0805,Clásico Nestlé Frutas 805,Nestlé,Enlatados,Frutas,Mililitros,Lata,14866.05,False,1.02,False,True
+806,202500000806,A1-ENL-0806,Premium P&G Frutas 806,P&G,Enlatados,Frutas,Gramos,Caja,17768.35,False,4.98,False,True
+807,202500000807,A1-BEB-0807,Tradicional MarcaA1 Gaseosas 807,MarcaA1,Bebidas,Gaseosas,Mililitros,Paquete,4263.19,True,3.7,False,True
+808,202500000808,A1-BEB-0808,MarcaA1 Aguas 808,MarcaA1,Bebidas,Aguas,Mililitros,Bolsa,2780.4,True,9.78,False,True
+809,202500000809,A1-ENL-0809,Clásico P&G Carnes 809,P&G,Enlatados,Carnes,Unidad,Caja,10528.64,False,1.47,False,True
+810,202500000810,A1-ABA-0810,MarcaLocal Condimentos 810,MarcaLocal,Abarrotes,Condimentos,Litros,Botella,10162.56,False,1.91,False,True
+811,202500000811,A1-BEB-0811,Unilever Energizantes 811,Unilever,Bebidas,Energizantes,Mililitros,Bolsa,6739.45,False,3.3,False,True
+812,202500000812,A1-BEB-0812,Clásico MarcaA1 Aguas 812,MarcaA1,Bebidas,Aguas,Kilos,Bolsa,5152.37,True,1.67,False,True
+813,202500000813,A1-ABA-0813,P&G Harinas 813,P&G,Abarrotes,Harinas,Libras,Bolsa,7991.17,False,1.62,False,True
+814,202500000814,A1-ABA-0814,Clásico Nestlé Condimentos 814,Nestlé,Abarrotes,Condimentos,Litros,Botella,5654.38,False,1.51,False,True
+815,202500000815,A1-ABA-0815,Clásico Unilever Condimentos 815,Unilever,Abarrotes,Condimentos,Kilos,Paquete,7329.57,False,1.36,False,True
+816,202500000816,A1-LÁC-0816,Premium MarcaLocal Mantequillas 816,MarcaLocal,Lácteos,Mantequillas,Unidad,Sobre,11968.0,False,1.12,True,True
+817,202500000817,A1-ENL-0817,MarcaLocal Carnes 817,MarcaLocal,Enlatados,Carnes,Kilos,Caja,10239.34,False,10.0,False,True
+818,202500000818,A1-LÁC-0818,Especial Unilever Leches 818,Unilever,Lácteos,Leches,Libras,Bolsa,8984.24,False,2.93,True,True
+819,202500000819,A1-LÁC-0819,Especial MarcaA1 Mantequillas 819,MarcaA1,Lácteos,Mantequillas,Unidad,Paquete,4937.61,True,5.58,True,True
+820,202500000820,A1-BEB-0820,P&G Aguas 820,P&G,Bebidas,Aguas,Libras,Lata,5085.85,False,2.26,False,True
+821,202500000821,A1-ABA-0821,Clásico Nestlé Granos 821,Nestlé,Abarrotes,Granos,Mililitros,Paquete,6557.21,False,1.22,False,True
+822,202500000822,A1-BEB-0822,Clásico Nestlé Gaseosas 822,Nestlé,Bebidas,Gaseosas,Kilos,Paquete,7689.27,False,1.37,False,True
+823,202500000823,A1-BEB-0823,Clásico Nestlé Gaseosas 823,Nestlé,Bebidas,Gaseosas,Litros,Sobre,5761.6,False,1.22,False,True
+824,202500000824,A1-LIM-0824,Tradicional MarcaA1 Desinfectantes 824,MarcaA1,Limpieza,Desinfectantes,Unidad,Caja,22299.02,True,1.31,False,True
+825,202500000825,A1-BEB-0825,Premium Unilever Energizantes 825,Unilever,Bebidas,Energizantes,Litros,Sobre,5879.37,False,2.16,False,True
+826,202500000826,A1-LIM-0826,Especial Unilever Desinfectantes 826,Unilever,Limpieza,Desinfectantes,Unidad,Bolsa,5475.06,False,1.01,False,True
+827,202500000827,A1-LIM-0827,Especial Nestlé Detergentes 827,Nestlé,Limpieza,Detergentes,Kilos,Bolsa,6085.36,False,1.03,False,True
+828,202500000828,A1-LÁC-0828,Tradicional Unilever Quesos 828,Unilever,Lácteos,Quesos,Libras,Lata,11154.37,False,2.06,True,True
+829,202500000829,A1-BEB-0829,Premium Unilever Energizantes 829,Unilever,Bebidas,Energizantes,Libras,Sobre,4598.15,False,1.33,False,True
+830,202500000830,A1-ABA-0830,MarcaA1 Granos 830,MarcaA1,Abarrotes,Granos,Unidad,Sobre,9418.01,True,4.86,False,True
+831,202500000831,A1-HIG-0831,Premium MarcaA1 Jabones 831,MarcaA1,Higiene,Jabones,Mililitros,Paquete,14914.99,True,1.98,False,True
+832,202500000832,A1-LÁC-0832,Especial P&G Leches 832,P&G,Lácteos,Leches,Kilos,Bolsa,5253.45,False,4.25,True,True
+833,202500000833,A1-LÁC-0833,Tradicional Unilever Yogures 833,Unilever,Lácteos,Yogures,Libras,Lata,9770.11,False,1.44,True,True
+834,202500000834,A1-ABA-0834,MarcaLocal Granos 834,MarcaLocal,Abarrotes,Granos,Gramos,Caja,8687.85,False,1.05,False,True
+835,202500000835,A1-PAN-0835,MarcaA1 Repostería 835,MarcaA1,Panadería,Repostería,Mililitros,Sobre,6679.01,True,1.63,True,True
+836,202500000836,A1-ABA-0836,Especial Nestlé Harinas 836,Nestlé,Abarrotes,Harinas,Unidad,Paquete,6576.68,False,1.39,False,True
+837,202500000837,A1-ABA-0837,Premium Nestlé Harinas 837,Nestlé,Abarrotes,Harinas,Kilos,Paquete,4478.82,False,1.54,False,True
+838,202500000838,A1-LÁC-0838,Premium P&G Mantequillas 838,P&G,Lácteos,Mantequillas,Mililitros,Caja,7602.94,False,3.37,True,True
+839,202500000839,A1-ABA-0839,MarcaA1 Condimentos 839,MarcaA1,Abarrotes,Condimentos,Gramos,Caja,5540.84,True,10.0,False,True
+840,202500000840,A1-ABA-0840,Especial Nestlé Harinas 840,Nestlé,Abarrotes,Harinas,Gramos,Bolsa,5649.46,False,4.27,False,True
+841,202500000841,A1-ENL-0841,Nestlé Frutas 841,Nestlé,Enlatados,Frutas,Unidad,Paquete,13393.69,False,2.18,False,True
+842,202500000842,A1-BEB-0842,Premium P&G Energizantes 842,P&G,Bebidas,Energizantes,Mililitros,Sobre,5868.05,False,1.07,False,True
+843,202500000843,A1-ABA-0843,Clásico Unilever Granos 843,Unilever,Abarrotes,Granos,Litros,Paquete,6008.25,False,1.65,False,True
+844,202500000844,A1-LÁC-0844,Especial Nestlé Mantequillas 844,Nestlé,Lácteos,Mantequillas,Gramos,Sobre,11539.63,False,5.61,True,True
+845,202500000845,A1-PAN-0845,Nestlé Pasteles 845,Nestlé,Panadería,Pasteles,Unidad,Caja,2150.29,False,9.33,True,True
+846,202500000846,A1-LIM-0846,Especial Nestlé Utensilios 846,Nestlé,Limpieza,Utensilios,Kilos,Sobre,14717.22,False,1.67,False,True
+847,202500000847,A1-PAN-0847,Clásico P&G Galletas 847,P&G,Panadería,Galletas,Kilos,Paquete,6007.48,False,1.38,True,True
+848,202500000848,A1-PAN-0848,Tradicional MarcaLocal Galletas 848,MarcaLocal,Panadería,Galletas,Gramos,Bolsa,6750.05,False,1.27,True,True
+849,202500000849,A1-ENL-0849,Clásico Unilever Carnes 849,Unilever,Enlatados,Carnes,Litros,Sobre,7446.45,False,1.02,False,True
+850,202500000850,A1-LIM-0850,Especial MarcaA1 Aromatizantes 850,MarcaA1,Limpieza,Aromatizantes,Gramos,Sobre,10533.6,True,1.12,False,True
+851,202500000851,A1-ABA-0851,Tradicional Nestlé Condimentos 851,Nestlé,Abarrotes,Condimentos,Libras,Botella,13534.63,False,4.4,False,True
+852,202500000852,A1-LÁC-0852,Premium Nestlé Yogures 852,Nestlé,Lácteos,Yogures,Gramos,Sobre,7126.23,False,1.37,True,True
+853,202500000853,A1-BEB-0853,Clásico MarcaA1 Gaseosas 853,MarcaA1,Bebidas,Gaseosas,Kilos,Caja,7050.76,True,2.41,False,True
+854,202500000854,A1-ABA-0854,Premium Unilever Condimentos 854,Unilever,Abarrotes,Condimentos,Litros,Bolsa,11802.54,False,2.46,False,True
+855,202500000855,A1-BEB-0855,Premium P&G Gaseosas 855,P&G,Bebidas,Gaseosas,Kilos,Paquete,7097.52,False,1.38,False,True
+856,202500000856,A1-PAN-0856,Clásico Unilever Repostería 856,Unilever,Panadería,Repostería,Unidad,Paquete,6499.8,False,1.97,True,True
+857,202500000857,A1-LÁC-0857,P&G Yogures 857,P&G,Lácteos,Yogures,Libras,Sobre,7662.96,False,5.72,True,True
+858,202500000858,A1-PAN-0858,Clásico Unilever Pasteles 858,Unilever,Panadería,Pasteles,Kilos,Sobre,3877.82,False,2.46,True,True
+859,202500000859,A1-ENL-0859,Nestlé Carnes 859,Nestlé,Enlatados,Carnes,Kilos,Bolsa,5874.34,False,2.24,False,True
+860,202500000860,A1-ABA-0860,Premium MarcaA1 Conservas 860,MarcaA1,Abarrotes,Conservas,Litros,Caja,7366.39,True,1.41,False,True
+861,202500000861,A1-LIM-0861,Clásico Nestlé Desinfectantes 861,Nestlé,Limpieza,Desinfectantes,Libras,Caja,20144.12,False,1.86,False,True
+862,202500000862,A1-BEB-0862,P&G Jugos 862,P&G,Bebidas,Jugos,Litros,Caja,5398.14,False,2.96,False,True
+863,202500000863,A1-ABA-0863,Premium Unilever Conservas 863,Unilever,Abarrotes,Conservas,Gramos,Lata,14270.1,False,1.9,False,True
+864,202500000864,A1-LÁC-0864,Especial Nestlé Quesos 864,Nestlé,Lácteos,Quesos,Gramos,Bolsa,3097.18,False,1.72,True,True
+865,202500000865,A1-BEB-0865,Especial Unilever Jugos 865,Unilever,Bebidas,Jugos,Libras,Lata,5107.31,False,2.58,False,True
+866,202500000866,A1-BEB-0866,Premium P&G Energizantes 866,P&G,Bebidas,Energizantes,Litros,Botella,7289.31,False,1.32,False,True
+867,202500000867,A1-LIM-0867,P&G Detergentes 867,P&G,Limpieza,Detergentes,Litros,Botella,19074.73,False,1.4,False,True
+868,202500000868,A1-ABA-0868,Unilever Condimentos 868,Unilever,Abarrotes,Condimentos,Gramos,Lata,9943.58,False,1.16,False,True
+869,202500000869,A1-LÁC-0869,Premium MarcaA1 Mantequillas 869,MarcaA1,Lácteos,Mantequillas,Kilos,Botella,5970.32,True,1.67,True,True
+870,202500000870,A1-LIM-0870,Clásico Nestlé Aromatizantes 870,Nestlé,Limpieza,Aromatizantes,Kilos,Lata,24453.48,False,7.19,False,True
+871,202500000871,A1-LIM-0871,Especial P&G Utensilios 871,P&G,Limpieza,Utensilios,Libras,Lata,21344.74,False,4.67,False,True
+872,202500000872,A1-PAN-0872,Clásico MarcaA1 Pan 872,MarcaA1,Panadería,Pan,Libras,Caja,4761.94,True,2.37,True,True
+873,202500000873,A1-ABA-0873,Especial Nestlé Harinas 873,Nestlé,Abarrotes,Harinas,Gramos,Caja,3925.06,False,7.78,False,True
+874,202500000874,A1-LÁC-0874,Nestlé Quesos 874,Nestlé,Lácteos,Quesos,Litros,Bolsa,3994.89,False,1.24,True,True
+875,202500000875,A1-PAN-0875,Especial Unilever Pasteles 875,Unilever,Panadería,Pasteles,Litros,Bolsa,4194.99,False,2.21,True,True
+876,202500000876,A1-PAN-0876,Tradicional MarcaA1 Repostería 876,MarcaA1,Panadería,Repostería,Gramos,Paquete,5888.99,True,1.87,True,True
+877,202500000877,A1-LÁC-0877,Tradicional MarcaLocal Quesos 877,MarcaLocal,Lácteos,Quesos,Unidad,Caja,8648.96,False,1.61,True,True
+878,202500000878,A1-ABA-0878,MarcaA1 Granos 878,MarcaA1,Abarrotes,Granos,Gramos,Caja,4534.62,True,1.3,False,True
+879,202500000879,A1-ABA-0879,Clásico Nestlé Granos 879,Nestlé,Abarrotes,Granos,Unidad,Caja,13689.57,False,10.0,False,True
+880,202500000880,A1-BEB-0880,Nestlé Aguas 880,Nestlé,Bebidas,Aguas,Libras,Paquete,7534.68,False,2.03,False,True
+881,202500000881,A1-LIM-0881,Especial Nestlé Detergentes 881,Nestlé,Limpieza,Detergentes,Unidad,Caja,22570.18,False,1.22,False,True
+882,202500000882,A1-LÁC-0882,Tradicional P&G Mantequillas 882,P&G,Lácteos,Mantequillas,Libras,Caja,8262.0,False,1.24,True,True
+883,202500000883,A1-LIM-0883,P&G Desinfectantes 883,P&G,Limpieza,Desinfectantes,Gramos,Paquete,21607.27,False,1.0,False,True
+884,202500000884,A1-LIM-0884,Unilever Desinfectantes 884,Unilever,Limpieza,Desinfectantes,Mililitros,Caja,17464.23,False,1.16,False,True
+885,202500000885,A1-LIM-0885,Nestlé Utensilios 885,Nestlé,Limpieza,Utensilios,Kilos,Bolsa,23447.04,False,1.77,False,True
+886,202500000886,A1-BEB-0886,Clásico Unilever Jugos 886,Unilever,Bebidas,Jugos,Unidad,Bolsa,4269.27,False,1.09,False,True
+887,202500000887,A1-ABA-0887,P&G Harinas 887,P&G,Abarrotes,Harinas,Litros,Lata,9272.54,False,1.09,False,True
+888,202500000888,A1-LÁC-0888,Clásico Nestlé Quesos 888,Nestlé,Lácteos,Quesos,Libras,Paquete,8252.35,False,3.01,True,True
+889,202500000889,A1-ABA-0889,MarcaA1 Granos 889,MarcaA1,Abarrotes,Granos,Kilos,Bolsa,13533.03,True,1.42,False,True
+890,202500000890,A1-ABA-0890,Clásico MarcaA1 Granos 890,MarcaA1,Abarrotes,Granos,Kilos,Paquete,8786.89,True,2.75,False,True
+891,202500000891,A1-PAN-0891,Tradicional MarcaA1 Pan 891,MarcaA1,Panadería,Pan,Kilos,Lata,7330.3,True,5.49,True,True
+892,202500000892,A1-PAN-0892,P&G Galletas 892,P&G,Panadería,Galletas,Libras,Caja,7186.36,False,1.98,True,True
+893,202500000893,A1-LÁC-0893,Tradicional Nestlé Mantequillas 893,Nestlé,Lácteos,Mantequillas,Mililitros,Paquete,10000.78,False,1.93,True,True
+894,202500000894,A1-ENL-0894,Especial MarcaA1 Verduras 894,MarcaA1,Enlatados,Verduras,Libras,Caja,9956.85,True,4.45,False,True
+895,202500000895,A1-ABA-0895,MarcaLocal Granos 895,MarcaLocal,Abarrotes,Granos,Libras,Botella,6399.2,False,10.0,False,True
+896,202500000896,A1-LÁC-0896,Premium P&G Quesos 896,P&G,Lácteos,Quesos,Kilos,Paquete,2551.96,False,1.51,True,True
+897,202500000897,A1-PAN-0897,Tradicional MarcaA1 Pan 897,MarcaA1,Panadería,Pan,Litros,Caja,4878.45,True,1.79,True,True
+898,202500000898,A1-LIM-0898,Premium Unilever Utensilios 898,Unilever,Limpieza,Utensilios,Gramos,Lata,13176.9,False,1.53,False,True
+899,202500000899,A1-LIM-0899,MarcaA1 Utensilios 899,MarcaA1,Limpieza,Utensilios,Libras,Paquete,10226.06,True,1.03,False,True
+900,202500000900,A1-ABA-0900,Tradicional Unilever Condimentos 900,Unilever,Abarrotes,Condimentos,Gramos,Lata,10342.57,False,1.41,False,True
+901,202500000901,A1-ABA-0901,Unilever Conservas 901,Unilever,Abarrotes,Conservas,Kilos,Lata,5144.64,False,10.0,False,True
+902,202500000902,A1-BEB-0902,MarcaLocal Aguas 902,MarcaLocal,Bebidas,Aguas,Mililitros,Sobre,7931.05,False,1.33,False,True
+903,202500000903,A1-PAN-0903,Premium MarcaA1 Repostería 903,MarcaA1,Panadería,Repostería,Litros,Caja,6282.59,True,10.0,True,True
+904,202500000904,A1-HIG-0904,Clásico P&G Papel Higiénico 904,P&G,Higiene,Papel Higiénico,Unidad,Caja,16312.86,False,2.92,False,True
+905,202500000905,A1-LÁC-0905,Nestlé Mantequillas 905,Nestlé,Lácteos,Mantequillas,Kilos,Sobre,9967.77,False,4.44,True,True
+906,202500000906,A1-LÁC-0906,Premium MarcaLocal Leches 906,MarcaLocal,Lácteos,Leches,Unidad,Caja,4027.01,False,1.17,True,True
+907,202500000907,A1-ABA-0907,Tradicional Unilever Conservas 907,Unilever,Abarrotes,Conservas,Unidad,Bolsa,14110.34,False,1.15,False,True
+908,202500000908,A1-ABA-0908,Premium Nestlé Condimentos 908,Nestlé,Abarrotes,Condimentos,Kilos,Bolsa,5661.24,False,1.97,False,True
+909,202500000909,A1-ABA-0909,Tradicional MarcaA1 Conservas 909,MarcaA1,Abarrotes,Conservas,Kilos,Sobre,14168.22,True,1.15,False,True
+910,202500000910,A1-PAN-0910,Unilever Galletas 910,Unilever,Panadería,Galletas,Unidad,Caja,6125.44,False,1.04,True,True
+911,202500000911,A1-ABA-0911,Clásico Unilever Conservas 911,Unilever,Abarrotes,Conservas,Litros,Paquete,8267.66,False,1.5,False,True
+912,202500000912,A1-BEB-0912,Nestlé Aguas 912,Nestlé,Bebidas,Aguas,Kilos,Paquete,3168.48,False,10.0,False,True
+913,202500000913,A1-LIM-0913,Premium Unilever Desinfectantes 913,Unilever,Limpieza,Desinfectantes,Mililitros,Caja,17303.8,False,1.1,False,True
+914,202500000914,A1-ENL-0914,Premium MarcaLocal Verduras 914,MarcaLocal,Enlatados,Verduras,Mililitros,Lata,17659.04,False,1.47,False,True
+915,202500000915,A1-BEB-0915,Tradicional MarcaA1 Aguas 915,MarcaA1,Bebidas,Aguas,Kilos,Caja,6017.97,True,2.75,False,True
+916,202500000916,A1-LÁC-0916,Premium MarcaA1 Leches 916,MarcaA1,Lácteos,Leches,Unidad,Paquete,9500.79,True,2.03,True,True
+917,202500000917,A1-BEB-0917,P&G Aguas 917,P&G,Bebidas,Aguas,Kilos,Botella,6356.83,False,2.89,False,True
+918,202500000918,A1-LÁC-0918,Especial Unilever Yogures 918,Unilever,Lácteos,Yogures,Gramos,Paquete,11651.23,False,4.53,True,True
+919,202500000919,A1-LIM-0919,Tradicional MarcaA1 Desinfectantes 919,MarcaA1,Limpieza,Desinfectantes,Kilos,Bolsa,14095.18,True,10.0,False,True
+920,202500000920,A1-BEB-0920,Nestlé Aguas 920,Nestlé,Bebidas,Aguas,Unidad,Paquete,3050.21,False,1.09,False,True
+921,202500000921,A1-ABA-0921,Especial Unilever Granos 921,Unilever,Abarrotes,Granos,Unidad,Paquete,9038.03,False,1.24,False,True
+922,202500000922,A1-ABA-0922,P&G Condimentos 922,P&G,Abarrotes,Condimentos,Mililitros,Sobre,13513.36,False,1.38,False,True
+923,202500000923,A1-LIM-0923,Nestlé Aromatizantes 923,Nestlé,Limpieza,Aromatizantes,Libras,Caja,24321.11,False,4.61,False,True
+924,202500000924,A1-LIM-0924,Tradicional P&G Utensilios 924,P&G,Limpieza,Utensilios,Litros,Lata,24224.77,False,6.76,False,True
+925,202500000925,A1-LÁC-0925,Especial Nestlé Leches 925,Nestlé,Lácteos,Leches,Unidad,Lata,7078.72,False,5.82,True,True
+926,202500000926,A1-BEB-0926,Clásico Nestlé Jugos 926,Nestlé,Bebidas,Jugos,Mililitros,Lata,6061.48,False,2.82,False,True
+927,202500000927,A1-LIM-0927,Premium MarcaA1 Utensilios 927,MarcaA1,Limpieza,Utensilios,Litros,Botella,15330.08,True,3.8,False,True
+928,202500000928,A1-ABA-0928,Tradicional Nestlé Harinas 928,Nestlé,Abarrotes,Harinas,Litros,Sobre,6447.47,False,2.14,False,True
+929,202500000929,A1-ENL-0929,Clásico MarcaA1 Carnes 929,MarcaA1,Enlatados,Carnes,Libras,Botella,5064.4,True,1.87,False,True
+930,202500000930,A1-BEB-0930,MarcaA1 Aguas 930,MarcaA1,Bebidas,Aguas,Mililitros,Caja,3311.4,True,2.5,False,True
+931,202500000931,A1-ABA-0931,Clásico MarcaA1 Harinas 931,MarcaA1,Abarrotes,Harinas,Gramos,Sobre,8987.99,True,3.22,False,True
+932,202500000932,A1-BEB-0932,Clásico Nestlé Jugos 932,Nestlé,Bebidas,Jugos,Gramos,Caja,7236.45,False,1.0,False,True
+933,202500000933,A1-ABA-0933,Especial MarcaA1 Harinas 933,MarcaA1,Abarrotes,Harinas,Gramos,Bolsa,13036.02,True,1.76,False,True
+934,202500000934,A1-LIM-0934,Tradicional Nestlé Detergentes 934,Nestlé,Limpieza,Detergentes,Kilos,Bolsa,23403.76,False,1.18,False,True
+935,202500000935,A1-ABA-0935,Especial MarcaLocal Granos 935,MarcaLocal,Abarrotes,Granos,Kilos,Botella,13176.13,False,1.23,False,True
+936,202500000936,A1-ABA-0936,MarcaA1 Conservas 936,MarcaA1,Abarrotes,Conservas,Mililitros,Lata,13777.45,True,2.8,False,True
+937,202500000937,A1-LÁC-0937,Unilever Quesos 937,Unilever,Lácteos,Quesos,Mililitros,Lata,11851.75,False,5.87,True,True
+938,202500000938,A1-ABA-0938,Clásico MarcaLocal Harinas 938,MarcaLocal,Abarrotes,Harinas,Unidad,Paquete,12002.03,False,1.07,False,True
+939,202500000939,A1-LÁC-0939,Nestlé Mantequillas 939,Nestlé,Lácteos,Mantequillas,Unidad,Paquete,7044.04,False,1.29,True,True
+940,202500000940,A1-ENL-0940,Clásico MarcaA1 Carnes 940,MarcaA1,Enlatados,Carnes,Libras,Bolsa,9512.04,True,1.43,False,True
+941,202500000941,A1-HIG-0941,Premium MarcaA1 Papel Higiénico 941,MarcaA1,Higiene,Papel Higiénico,Unidad,Sobre,8366.07,True,10.0,False,True
+942,202500000942,A1-BEB-0942,Premium Unilever Jugos 942,Unilever,Bebidas,Jugos,Mililitros,Botella,4276.57,False,1.13,False,True
+943,202500000943,A1-BEB-0943,Especial Unilever Aguas 943,Unilever,Bebidas,Aguas,Gramos,Botella,3122.91,False,3.32,False,True
+944,202500000944,A1-ABA-0944,Especial MarcaA1 Conservas 944,MarcaA1,Abarrotes,Conservas,Mililitros,Caja,14502.32,True,2.3,False,True
+945,202500000945,A1-ABA-0945,Tradicional Unilever Conservas 945,Unilever,Abarrotes,Conservas,Litros,Botella,8087.31,False,5.05,False,True
+946,202500000946,A1-ABA-0946,Especial Unilever Condimentos 946,Unilever,Abarrotes,Condimentos,Libras,Caja,13251.91,False,1.04,False,True
+947,202500000947,A1-BEB-0947,Clásico Unilever Jugos 947,Unilever,Bebidas,Jugos,Unidad,Sobre,7875.63,False,3.11,False,True
+948,202500000948,A1-LIM-0948,Unilever Utensilios 948,Unilever,Limpieza,Utensilios,Libras,Lata,21081.75,False,2.16,False,True
+949,202500000949,A1-ABA-0949,Clásico Unilever Harinas 949,Unilever,Abarrotes,Harinas,Libras,Bolsa,4750.12,False,2.22,False,True
+950,202500000950,A1-LÁC-0950,Clásico Nestlé Quesos 950,Nestlé,Lácteos,Quesos,Litros,Paquete,6504.45,False,1.47,True,True
+951,202500000951,A1-ABA-0951,Especial MarcaA1 Condimentos 951,MarcaA1,Abarrotes,Condimentos,Mililitros,Paquete,12424.0,True,1.02,False,True
+952,202500000952,A1-HIG-0952,Clásico MarcaA1 Jabones 952,MarcaA1,Higiene,Jabones,Unidad,Caja,9772.83,True,10.0,False,True
+953,202500000953,A1-ABA-0953,Premium MarcaA1 Condimentos 953,MarcaA1,Abarrotes,Condimentos,Libras,Sobre,8718.47,True,1.06,False,True
+954,202500000954,A1-LIM-0954,Especial P&G Utensilios 954,P&G,Limpieza,Utensilios,Kilos,Paquete,10195.38,False,10.0,False,True
+955,202500000955,A1-PAN-0955,Tradicional MarcaA1 Galletas 955,MarcaA1,Panadería,Galletas,Unidad,Botella,3736.91,True,2.31,True,True
+956,202500000956,A1-ABA-0956,MarcaLocal Harinas 956,MarcaLocal,Abarrotes,Harinas,Gramos,Botella,9922.25,False,3.17,False,True
+957,202500000957,A1-LIM-0957,MarcaA1 Utensilios 957,MarcaA1,Limpieza,Utensilios,Libras,Sobre,11501.81,True,1.01,False,True
+958,202500000958,A1-ABA-0958,Tradicional MarcaLocal Conservas 958,MarcaLocal,Abarrotes,Conservas,Kilos,Botella,13675.59,False,1.74,False,True
+959,202500000959,A1-HIG-0959,Clásico MarcaA1 Papel Higiénico 959,MarcaA1,Higiene,Papel Higiénico,Gramos,Sobre,13739.11,True,4.56,False,True
+960,202500000960,A1-LIM-0960,Nestlé Utensilios 960,Nestlé,Limpieza,Utensilios,Kilos,Lata,13436.33,False,1.35,False,True
+961,202500000961,A1-LIM-0961,Especial Unilever Detergentes 961,Unilever,Limpieza,Detergentes,Gramos,Botella,6582.24,False,1.38,False,True
+962,202500000962,A1-BEB-0962,Especial Unilever Aguas 962,Unilever,Bebidas,Aguas,Kilos,Sobre,5918.08,False,1.41,False,True
+963,202500000963,A1-ENL-0963,Tradicional Nestlé Pescados 963,Nestlé,Enlatados,Pescados,Mililitros,Sobre,7797.47,False,3.06,False,True
+964,202500000964,A1-LÁC-0964,Clásico Unilever Mantequillas 964,Unilever,Lácteos,Mantequillas,Unidad,Caja,6432.9,False,3.58,True,True
+965,202500000965,A1-PAN-0965,Premium Unilever Pasteles 965,Unilever,Panadería,Pasteles,Gramos,Caja,5803.15,False,2.09,True,True
+966,202500000966,A1-ABA-0966,Premium Unilever Conservas 966,Unilever,Abarrotes,Conservas,Libras,Paquete,4236.11,False,1.23,False,True
+967,202500000967,A1-ABA-0967,Tradicional MarcaA1 Granos 967,MarcaA1,Abarrotes,Granos,Kilos,Bolsa,3316.38,True,2.07,False,True
+968,202500000968,A1-ABA-0968,Clásico Unilever Granos 968,Unilever,Abarrotes,Granos,Unidad,Sobre,6149.43,False,10.0,False,True
+969,202500000969,A1-PAN-0969,Clásico Nestlé Repostería 969,Nestlé,Panadería,Repostería,Litros,Botella,3510.91,False,1.26,True,True
+970,202500000970,A1-BEB-0970,Clásico Nestlé Energizantes 970,Nestlé,Bebidas,Energizantes,Kilos,Caja,5758.88,False,2.23,False,True
+971,202500000971,A1-ABA-0971,Especial MarcaLocal Granos 971,MarcaLocal,Abarrotes,Granos,Mililitros,Lata,3421.86,False,1.17,False,True
+972,202500000972,A1-PAN-0972,Unilever Repostería 972,Unilever,Panadería,Repostería,Mililitros,Paquete,7837.38,False,1.75,True,True
+973,202500000973,A1-LÁC-0973,MarcaA1 Mantequillas 973,MarcaA1,Lácteos,Mantequillas,Gramos,Paquete,3783.59,True,5.4,True,True
+974,202500000974,A1-BEB-0974,MarcaA1 Energizantes 974,MarcaA1,Bebidas,Energizantes,Libras,Paquete,5786.29,True,1.03,False,True
+975,202500000975,A1-LÁC-0975,Tradicional MarcaA1 Yogures 975,MarcaA1,Lácteos,Yogures,Kilos,Caja,11134.77,True,10.0,True,True
+976,202500000976,A1-LÁC-0976,Especial Unilever Leches 976,Unilever,Lácteos,Leches,Libras,Botella,6697.67,False,1.12,True,True
+977,202500000977,A1-LÁC-0977,Premium MarcaLocal Quesos 977,MarcaLocal,Lácteos,Quesos,Kilos,Caja,5383.94,False,1.06,True,True
+978,202500000978,A1-LIM-0978,MarcaA1 Utensilios 978,MarcaA1,Limpieza,Utensilios,Unidad,Sobre,10735.24,True,6.83,False,True
+979,202500000979,A1-LÁC-0979,Tradicional Nestlé Mantequillas 979,Nestlé,Lácteos,Mantequillas,Mililitros,Bolsa,11496.1,False,3.34,True,True
+980,202500000980,A1-LIM-0980,MarcaA1 Aromatizantes 980,MarcaA1,Limpieza,Aromatizantes,Gramos,Bolsa,20959.3,True,1.98,False,True
+981,202500000981,A1-PAN-0981,Unilever Galletas 981,Unilever,Panadería,Galletas,Libras,Lata,2725.71,False,3.65,True,True
+982,202500000982,A1-PAN-0982,Tradicional MarcaA1 Pasteles 982,MarcaA1,Panadería,Pasteles,Libras,Caja,2561.25,True,1.85,True,True
+983,202500000983,A1-ABA-0983,Clásico MarcaLocal Condimentos 983,MarcaLocal,Abarrotes,Condimentos,Kilos,Paquete,3950.52,False,3.87,False,True
+984,202500000984,A1-LÁC-0984,MarcaA1 Yogures 984,MarcaA1,Lácteos,Yogures,Mililitros,Lata,5204.43,True,1.08,True,True
+985,202500000985,A1-LÁC-0985,Clásico Nestlé Quesos 985,Nestlé,Lácteos,Quesos,Gramos,Botella,10608.08,False,3.21,True,True
+986,202500000986,A1-LÁC-0986,Nestlé Leches 986,Nestlé,Lácteos,Leches,Libras,Botella,8550.48,False,10.0,True,True
+987,202500000987,A1-HIG-0987,Premium Nestlé Papel Higiénico 987,Nestlé,Higiene,Papel Higiénico,Gramos,Bolsa,6192.42,False,1.43,False,True
+988,202500000988,A1-ENL-0988,Premium MarcaA1 Verduras 988,MarcaA1,Enlatados,Verduras,Mililitros,Botella,6603.13,True,5.4,False,True
+989,202500000989,A1-ABA-0989,Premium Unilever Harinas 989,Unilever,Abarrotes,Harinas,Gramos,Bolsa,11582.35,False,3.25,False,True
+990,202500000990,A1-LÁC-0990,Clásico Nestlé Quesos 990,Nestlé,Lácteos,Quesos,Mililitros,Lata,2639.89,False,1.81,True,True
+991,202500000991,A1-ABA-0991,Tradicional MarcaA1 Condimentos 991,MarcaA1,Abarrotes,Condimentos,Mililitros,Lata,12428.7,True,2.01,False,True
+992,202500000992,A1-BEB-0992,Clásico Nestlé Gaseosas 992,Nestlé,Bebidas,Gaseosas,Unidad,Botella,3981.49,False,1.28,False,True
+993,202500000993,A1-PAN-0993,Tradicional Nestlé Repostería 993,Nestlé,Panadería,Repostería,Gramos,Caja,1964.0,False,2.31,True,True
+994,202500000994,A1-BEB-0994,Premium MarcaA1 Aguas 994,MarcaA1,Bebidas,Aguas,Unidad,Sobre,6903.5,True,9.27,False,True
+995,202500000995,A1-BEB-0995,Tradicional MarcaA1 Jugos 995,MarcaA1,Bebidas,Jugos,Gramos,Sobre,4308.79,True,2.61,False,True
+996,202500000996,A1-PAN-0996,Premium Unilever Pan 996,Unilever,Panadería,Pan,Kilos,Sobre,2794.67,False,10.0,True,True
+997,202500000997,A1-ENL-0997,Especial Nestlé Frutas 997,Nestlé,Enlatados,Frutas,Mililitros,Caja,10619.56,False,3.86,False,True
+998,202500000998,A1-LÁC-0998,MarcaA1 Leches 998,MarcaA1,Lácteos,Leches,Kilos,Bolsa,9574.88,True,1.21,True,True
+999,202500000999,A1-ABA-0999,Especial Unilever Condimentos 999,Unilever,Abarrotes,Condimentos,Gramos,Botella,8774.76,False,1.73,False,True
+1000,202500001000,A1-LÁC-1000,Clásico Nestlé Leches 1000,Nestlé,Lácteos,Leches,Unidad,Caja,10704.75,False,1.12,True,True

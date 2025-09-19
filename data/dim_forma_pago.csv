@@ -1,0 +1,5 @@
+FormaPago_key,Forma,ComisionPorcentaje
+1,Efectivo,0.0
+2,Tarjeta Débito,0.015
+3,Tarjeta Crédito,0.035
+4,Transferencia,0.005
